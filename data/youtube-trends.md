@@ -1,7 +1,7 @@
 # YouTube trends — business economics (Hindi niche)
 
-**Updated:** 2026-12-10 16:01 IST  
-**Window:** pichhle 10 din ke videos · Shorts hata diye · kul 211 videos
+**Updated:** 2026-12-10 23:40 IST  
+**Window:** pichhle 10 din ke videos · Shorts hata diye · kul 209 videos
 
 Kaise padhein: *Views/day* = publish se ab tak roz ki average. *Last 24h* = pichhle ~24 ghante mein kitne naye views (ABHI ki speed).
 *Outlier* = video ne channel ke subscribers se kitne guna views liye (1x+ = topic khud kheench raha hai), aur tracked channels ke liye unke normal video se kitne guna.
@@ -10,91 +10,91 @@ Kaise padhein: *Views/day* = publish se ab tak roz ki average. *Last 24h* = pich
 
 | # | Title | Channel (subs) | Views | Views/day | Last 24h | Outlier | Age | Link |
 |---|---|---|---|---|---|---|---|---|
-| 1 | GTA 6 Without Breaking Any Laws! | MrBeast Gaming (6.3 Cr) | 5.4 Cr | 1.1 Cr | 34.4 L | 0.85x subs | 4.7d | https://www.youtube.com/watch?v=YJ6MBae2ODE |
-| 2 | A Poor Boy's Revenge on Mukesh Ambani / JIO vs AIRTEL story  / Business CASE STUDY / ANIMONEY / | AniMoney (13.2K) | 12.1 L | 1.8 L | 1.1 L | 91.84x subs | 6.9d | https://www.youtube.com/watch?v=tTuQeXeMbug |
-| 3 | How movie reviewers actually make money? / ft. @PJExplained | The Creator Room (41.7K) | 6.5 L | 1.1 L | 41.8K | 15.62x subs | 5.8d | https://www.youtube.com/watch?v=BpbbdEb5uUY |
-| 4 | कूड़े में पड़े पुराने टायरों से Sheru ने खड़ा किया करोड़ों का बिजनेस! 😱 / Waste to Wonder Story | Unknown Shivam (20.1K) | 5.6 L | 69.8K | 1.7K | 27.64x subs | 8.0d | https://www.youtube.com/watch?v=wuwDD8U9dS4 |
-| 5 | शादी में Unlimited खाना, फिर भी Profit कैसे? / Business Case Study | Vyapar Unfold (594) | 3.6 L | 69.6K | 68.0K | 609.43x subs | 5.2d | https://www.youtube.com/watch?v=zNo2k37QHnk |
-| 6 | Corporate Is Becoming The Villain For The Youth / Sandeep Das / FO595 Raj Shamani | Raj Shamani (2.3 Cr) | 31.6 L | 3.6 L | 97.1K | 0.13x subs | 8.8d | https://www.youtube.com/watch?v=R3a6Ds5fjbw |
-| 7 | गरीब किसान ने खड़ी कर दी अपनी TRACTOR कंपनी! 😱 ₹0 से शुरू किया करोड़ों का बिजनेस / Business Story | CropHead Tales (2.6K) | 46.0K | 48.3K | 44.9K | 17.61x subs | 1.0d | https://www.youtube.com/watch?v=-BPWdZZDl-M |
-| 8 | खेत खरीदे, बना दिया पूरा Gurgaon! 🏙️ / DLF की असली कहानी | Charchit Pathak Finance (3.3K) | 3.2 L | 34.8K | 98.4K | 98.35x subs | 9.3d | https://www.youtube.com/watch?v=qnINAkggZlM |
-| 9 | Yeh Tin Ka Shed Crore Kaise Kamata Hai? | Paisa Decode (51.5K) | 4.8 L | 60.0K | 31.8K | 9.24x subs | 7.9d | https://www.youtube.com/watch?v=j0dgga80X14 |
-| 10 | एक मटन दुकान महीने में कितना कमाता है? / The Economics Of Mutton shop / Business Case Study | The Paisa Finance (819) | 1.6 L | 31.2K | 27.4K | 190.38x subs | 5.0d | https://www.youtube.com/watch?v=dzyb3kx3unk |
-| 11 | The Dark Reality of Alcohol Business in India ft. Medha / Jist | Jist (29.3 L) | 2.8 L | 1.6 L | 1.4 L | 0.09x subs | 1.7d | https://www.youtube.com/watch?v=Z535CgJo1rM |
-| 12 | IPL टीम हारकर भी अमीर कैसे बनती है? Animation Documentary / DOCube | DOCube (1.4K) | 1.0 L | 25.9K | 28.2K | 71.36x subs | 3.9d | https://www.youtube.com/watch?v=XWyVaIFVhWs |
-| 13 | ₹4 के कमीशन में ₹5 करोड़? Petrol Pump Business Reality | FocusMint (2.7K) | 2.2 L | 23.7K | 28.9K | 80.3x subs | 9.2d | https://www.youtube.com/watch?v=gE5Ctax-viE |
-| 14 | How Fraud Babas are BRAIN WASHING Indians | Surajit Ram (1.8 L) | 3.4 L | 86.0K | 19.9K | 1.93x subs | 4.0d | https://www.youtube.com/watch?v=sDrF73sGmUY |
-| 15 | Why Maruti Killed Its Own Best-Selling Car 😱 / The ALTO 800 Story | Charchit Pathak Finance (3.3K) | 1.7 L | 21.0K | 15.5K | 51.05x subs | 8.0d | https://www.youtube.com/watch?v=N9L0hR-NigY |
-| 16 | Stock Market Live Today / 09 December 2026: Nifty, Bank Nifty & Sensex Analysis / By Ankit Sir | Baaten Bazar Ki (BBK) (10.4 L) | 1.3 L | 1.0 L | 12.3K | 0.12x subs | 1.3d | https://www.youtube.com/watch?v=AJtlAy4eKpo |
-| 17 | India GDP Growth Beats Expectations: How India Is Outpacing China / Indian Economy Ankit Avasthi Sir | Ankit Avasthi Insights (10.3 L) | 7.3 L | 80.5K | 506 | 0.71x subs | 9.1d | https://www.youtube.com/watch?v=igASJQellBE |
-| 18 | Why Most Investors Fail to Make Money Ft. Raamdeo Agrawal | Angel One Podcasts (9.5K) | 1.5 L | 17.1K | 11.9K | 15.97x subs | 8.9d | https://www.youtube.com/watch?v=73WonWUCjcU |
-| 19 | How KFC Make Millions in Pakistan ? The Dark Side of KFC / Business Case Study | Built From Ideas (1.3K) | 18.2K | 19.3K | 18.3K | 13.56x subs | 0.9d | https://www.youtube.com/watch?v=JJAPFDJecrU |
-| 20 | ROJGAR WITH ANKIT OFFICE TOUR कितने करोड़ कमाते है ONLINE पढ़ाकर DEFENDER देंगे सभी टीचर्स को? | Shivam Divakar (2.5 L) | 5.1 L | 55.7K | 11.0K | 2.06x subs | 9.1d | https://www.youtube.com/watch?v=TnIizmQAi5Q |
-| 21 | मेट्रो बिजनेस में इतना घाटा क्यों होता है? / Underground Metro Business Story | CropHead Tales (2.6K) | 65.1K | 13.1K | 737 | 24.92x subs | 5.0d | https://www.youtube.com/watch?v=r0dXMd8bbyI |
-| 22 | First Trade 1st December 2026: Zee Business Live / Share Market Live Updates / Stock Market News | Zee Business (65.0 L) | 6.4 L | 71.5K | 199 | 0.1x subs | 9.0d | https://www.youtube.com/watch?v=TPPZub3QdL4 |
-| 23 | US Fed Rate Hike impact on India, SpiceJet Saved?, Teams Lose Value, Zomato-blinkit / Business News | Lapaas Voice (1.5 L) | 23.2K | 69.5K | 69.5K | 0.15x subs | 0.3d | https://www.youtube.com/watch?v=4cYf55ZetxU |
-| 24 | India's $100 Billion AI Opportunity! / 5 AI Businesses You Can Start With Just ₹10 Lakh | Think School (66.5 L) | 3.4 L | 69.9K | 35.8K | 0.05x subs | 4.8d | https://www.youtube.com/watch?v=zfTUBhA0L4M |
-| 25 | NVIDIA कैसे करती है ₹7,000 करोड़/Day का Profit? Case Study / CA Rahul Malodia | CA Rahul Malodia (69.7 L) | 3.9 L | 66.9K | 23.8K | 0.06x subs | 5.9d | https://www.youtube.com/watch?v=kBPJUUZ3KhY |
-| 26 | 5 पेटी अंडा खरीदा! कितना PROFIT होगा? 😱 / Egg Business | VISHWAKARMA KIRANA STORE (6.3K) | 77.3K | 15.7K | 44.3K | 12.28x subs | 4.9d | https://www.youtube.com/watch?v=3ioYoPVoAls |
-| 27 | चोर बाज़ार का पूरा खेल!😲 The Economics of Chor Bazaar | Kush Finance 2 (1.8K) | 77.1K | 9.4K | 24 | 41.91x subs | 8.2d | https://www.youtube.com/watch?v=SlzJvQMa5K8 |
-| 28 | Khali Plot ₹9 Lakh Se ₹26 Lakh Kaise Banta Hai? / Real Estate Ka Asli Economics / Hindi Documentary | Anoop (83) | 17.8K | 8.8K | 7.5K | 213.98x subs | 2.0d | https://www.youtube.com/watch?v=WfyW4qTPIRI |
-| 29 | I Tried A Faceless AI Side Hustle That Pays in USD (Copy Me) | Aaisha Lately (63.4K) | 2.0 L | 27.8K | 17.4K | 3.12x subs | 7.1d | https://www.youtube.com/watch?v=GG652MbxNmY |
-| 30 | How Daraz Actually Make Money in Pakistan ? The Dark Side of Daraz / Business Case Study | Built From Ideas (1.3K) | 31.9K | 8.1K | 1.9K | 23.82x subs | 3.9d | https://www.youtube.com/watch?v=k8GoXzI4JGg |
+| 1 | GTA 6 Without Breaking Any Laws! | MrBeast Gaming (6.3 Cr) | 5.5 Cr | 1.1 Cr | 32.2 L | 0.87x subs | 5.0d | https://www.youtube.com/watch?v=YJ6MBae2ODE |
+| 2 | A Poor Boy's Revenge on Mukesh Ambani / JIO vs AIRTEL story  / Business CASE STUDY / ANIMONEY / | AniMoney (13.3K) | 12.5 L | 1.7 L | 1.1 L | 93.81x subs | 7.2d | https://www.youtube.com/watch?v=tTuQeXeMbug |
+| 3 | 8 ऐेसे "बोरिंग' Business जो हर महीने लाखों कमाई देते है Recurring income 💰/ 2027 में सोते सोते कमाओ  | Biz Factory X (28.5K) | 1.7 L | 3.2 L | 3.2 L | 6.12x subs | 0.5d | https://www.youtube.com/watch?v=CMBC2CTh2_k |
+| 4 | How movie reviewers actually make money? / ft. @PJExplained | The Creator Room (41.7K) | 6.6 L | 1.1 L | 33.7K | 15.91x subs | 6.1d | https://www.youtube.com/watch?v=BpbbdEb5uUY |
+| 5 | शादी में Unlimited खाना, फिर भी Profit कैसे? / Business Case Study | Vyapar Unfold (617) | 3.9 L | 69.9K | 51.5K | 625.24x subs | 5.5d | https://www.youtube.com/watch?v=zNo2k37QHnk |
+| 6 | कूड़े में पड़े पुराने टायरों से Sheru ने खड़ा किया करोड़ों का बिजनेस! 😱 / Waste to Wonder Story | Unknown Shivam (20.1K) | 5.6 L | 67.2K | 1.8K | 27.69x subs | 8.3d | https://www.youtube.com/watch?v=wuwDD8U9dS4 |
+| 7 | Corporate Is Becoming The Villain For The Youth / Sandeep Das / FO595 Raj Shamani | Raj Shamani (2.3 Cr) | 32.0 L | 3.5 L | 95.5K | 0.14x subs | 9.1d | https://www.youtube.com/watch?v=R3a6Ds5fjbw |
+| 8 | गरीब किसान ने खड़ी कर दी अपनी TRACTOR कंपनी! 😱 ₹0 से शुरू किया करोड़ों का बिजनेस / Business Story | CropHead Tales (2.6K) | 59.5K | 46.9K | 44.2K | 22.54x subs | 1.3d | https://www.youtube.com/watch?v=-BPWdZZDl-M |
+| 9 | खेत खरीदे, बना दिया पूरा Gurgaon! 🏙️ / DLF की असली कहानी | Charchit Pathak Finance (3.4K) | 3.6 L | 37.2K | 94.3K | 105.98x subs | 9.6d | https://www.youtube.com/watch?v=qnINAkggZlM |
+| 10 | Yeh Tin Ka Shed Crore Kaise Kamata Hai? | Paisa Decode (51.6K) | 4.9 L | 58.9K | 28.3K | 9.42x subs | 8.2d | https://www.youtube.com/watch?v=j0dgga80X14 |
+| 11 | एक मटन दुकान महीने में कितना कमाता है? / The Economics Of Mutton shop / Business Case Study | The Paisa Finance (846) | 1.7 L | 31.0K | 17.8K | 195.06x subs | 5.3d | https://www.youtube.com/watch?v=dzyb3kx3unk |
+| 12 | IPL टीम हारकर भी अमीर कैसे बनती है? Animation Documentary / DOCube | DOCube (1.5K) | 1.1 L | 26.4K | 26.2K | 77.05x subs | 4.3d | https://www.youtube.com/watch?v=XWyVaIFVhWs |
+| 13 | The Dark Reality of Alcohol Business in India ft. Medha / Jist | Jist (29.3 L) | 3.0 L | 1.5 L | 1.0 L | 0.1x subs | 2.0d | https://www.youtube.com/watch?v=Z535CgJo1rM |
+| 14 | ₹4 के कमीशन में ₹5 करोड़? Petrol Pump Business Reality | FocusMint (2.8K) | 2.4 L | 25.0K | 37.6K | 86.07x subs | 9.5d | https://www.youtube.com/watch?v=gE5Ctax-viE |
+| 15 | Why Maruti Killed Its Own Best-Selling Car 😱 / The ALTO 800 Story | Charchit Pathak Finance (3.4K) | 1.7 L | 21.1K | 17.1K | 52.04x subs | 8.3d | https://www.youtube.com/watch?v=N9L0hR-NigY |
+| 16 | 🔴 Encube Ethicals IPO Listing Live Today / कितना होगा Profit? / Hold or Sell? / IPO Listing 2026 | Raj invest (21.3K) | 23.6K | 94.4K | 5.1K | 1.11x subs | 0.2d | https://www.youtube.com/watch?v=xaEgn6mT39U |
+| 17 | How Fraud Babas are BRAIN WASHING Indians | Surajit Ram (1.8 L) | 3.5 L | 80.7K | 18.7K | 1.96x subs | 4.3d | https://www.youtube.com/watch?v=sDrF73sGmUY |
+| 18 | How KFC Make Millions in Pakistan ? The Dark Side of KFC / Business Case Study | Built From Ideas (1.4K) | 24.8K | 19.7K | 19.1K | 18.0x subs | 1.3d | https://www.youtube.com/watch?v=JJAPFDJecrU |
+| 19 | 5 पेटी अंडा खरीदा! कितना PROFIT होगा? 😱 / Egg Business | VISHWAKARMA KIRANA STORE (6.3K) | 1.1 L | 20.5K | 55.4K | 16.95x subs | 5.2d | https://www.youtube.com/watch?v=3ioYoPVoAls |
+| 20 | India GDP Growth Beats Expectations: How India Is Outpacing China / Indian Economy Ankit Avasthi Sir | Ankit Avasthi Insights (10.3 L) | 7.3 L | 77.8K | 476 | 0.71x subs | 9.4d | https://www.youtube.com/watch?v=igASJQellBE |
+| 21 | Why Most Investors Fail to Make Money Ft. Raamdeo Agrawal | Angel One Podcasts (9.6K) | 1.6 L | 17.2K | 14.5K | 16.55x subs | 9.2d | https://www.youtube.com/watch?v=73WonWUCjcU |
+| 22 | OYO (PRISM) IPO: Apply Karein Ya Avoid? Full Analysis | Abhishek Kar (21.7 L) | 21.9K | 87.6K | 87.6K | 0.01x subs | 0.2d | https://www.youtube.com/watch?v=cVVLIuMXsyI |
+| 23 | Stock Market Live Today / 09 December 2026: Nifty, Bank Nifty & Sensex Analysis / By Ankit Sir | Baaten Bazar Ki (BBK) (10.4 L) | 1.3 L | 81.4K | 7.1K | 0.13x subs | 1.6d | https://www.youtube.com/watch?v=AJtlAy4eKpo |
+| 24 | ROJGAR WITH ANKIT OFFICE TOUR कितने करोड़ कमाते है ONLINE पढ़ाकर DEFENDER देंगे सभी टीचर्स को? | Shivam Divakar (2.5 L) | 5.1 L | 54.3K | 10.6K | 2.08x subs | 9.4d | https://www.youtube.com/watch?v=TnIizmQAi5Q |
+| 25 | मेट्रो बिजनेस में इतना घाटा क्यों होता है? / Underground Metro Business Story | CropHead Tales (2.6K) | 65.5K | 12.4K | 717 | 24.8x subs | 5.3d | https://www.youtube.com/watch?v=r0dXMd8bbyI |
+| 26 | First Trade 1st December 2026: Zee Business Live / Share Market Live Updates / Stock Market News | Zee Business (65.0 L) | 6.4 L | 69.1K | 158 | 0.1x subs | 9.3d | https://www.youtube.com/watch?v=TPPZub3QdL4 |
+| 27 | India's $100 Billion AI Opportunity! / 5 AI Businesses You Can Start With Just ₹10 Lakh | Think School (66.5 L) | 3.5 L | 68.0K | 29.1K | 0.05x subs | 5.1d | https://www.youtube.com/watch?v=zfTUBhA0L4M |
+| 28 | NVIDIA कैसे करती है ₹7,000 करोड़/Day का Profit? Case Study / CA Rahul Malodia | CA Rahul Malodia (69.7 L) | 4.0 L | 64.8K | 22.8K | 0.06x subs | 6.2d | https://www.youtube.com/watch?v=kBPJUUZ3KhY |
+| 29 | केबल वाला कैसे बर्बाद हुआ? Jio vs Cable TV / Business Case Study | rumanshaikhog (2.6K) | 50.2K | 9.7K | 17.4K | 19.47x subs | 5.2d | https://www.youtube.com/watch?v=5gcPOlCpMWU |
+| 30 | चोर बाज़ार का पूरा खेल!😲 The Economics of Chor Bazaar | Kush Finance 2 (1.9K) | 77.1K | 9.0K | 27 | 41.47x subs | 8.5d | https://www.youtube.com/watch?v=SlzJvQMa5K8 |
 
 ## B. Abhi tezi se badh rahe (pichhle ~24 ghante ki speed se rank)
 
 | # | Title | Channel (subs) | Views | Last 24h | Views/day | Outlier | Age | Link |
 |---|---|---|---|---|---|---|---|---|
-| 1 | GTA 6 Without Breaking Any Laws! | MrBeast Gaming (6.3 Cr) | 5.4 Cr | 34.4 L | 1.1 Cr | 0.85x subs | 4.7d | https://www.youtube.com/watch?v=YJ6MBae2ODE |
-| 2 | A Poor Boy's Revenge on Mukesh Ambani / JIO vs AIRTEL story  / Business CASE STUDY / ANIMONEY / | AniMoney (13.2K) | 12.1 L | 1.1 L | 1.8 L | 91.84x subs | 6.9d | https://www.youtube.com/watch?v=tTuQeXeMbug |
-| 3 | खेत खरीदे, बना दिया पूरा Gurgaon! 🏙️ / DLF की असली कहानी | Charchit Pathak Finance (3.3K) | 3.2 L | 98.4K | 34.8K | 98.35x subs | 9.3d | https://www.youtube.com/watch?v=qnINAkggZlM |
-| 4 | शादी में Unlimited खाना, फिर भी Profit कैसे? / Business Case Study | Vyapar Unfold (594) | 3.6 L | 68.0K | 69.6K | 609.43x subs | 5.2d | https://www.youtube.com/watch?v=zNo2k37QHnk |
-| 5 | गरीब किसान ने खड़ी कर दी अपनी TRACTOR कंपनी! 😱 ₹0 से शुरू किया करोड़ों का बिजनेस / Business Story | CropHead Tales (2.6K) | 46.0K | 44.9K | 48.3K | 17.61x subs | 1.0d | https://www.youtube.com/watch?v=-BPWdZZDl-M |
-| 6 | A Poor Boy's Revenge on Mukesh Ambani / JIO vs AIRTEL story  / Business CASE STUDY / EduVerseIndiaB | EduVerseIndiaB (636) | 39.1K | 37.1K | 5.9K | 61.52x subs | 6.6d | https://www.youtube.com/watch?v=dsOReQtdIAI |
-| 7 | How movie reviewers actually make money? / ft. @PJExplained | The Creator Room (41.7K) | 6.5 L | 41.8K | 1.1 L | 15.62x subs | 5.8d | https://www.youtube.com/watch?v=BpbbdEb5uUY |
-| 8 | 5 पेटी अंडा खरीदा! कितना PROFIT होगा? 😱 / Egg Business | VISHWAKARMA KIRANA STORE (6.3K) | 77.3K | 44.3K | 15.7K | 12.28x subs | 4.9d | https://www.youtube.com/watch?v=3ioYoPVoAls |
-| 9 | ₹4 के कमीशन में ₹5 करोड़? Petrol Pump Business Reality | FocusMint (2.7K) | 2.2 L | 28.9K | 23.7K | 80.3x subs | 9.2d | https://www.youtube.com/watch?v=gE5Ctax-viE |
-| 10 | IPL टीम हारकर भी अमीर कैसे बनती है? Animation Documentary / DOCube | DOCube (1.4K) | 1.0 L | 28.2K | 25.9K | 71.36x subs | 3.9d | https://www.youtube.com/watch?v=XWyVaIFVhWs |
-| 11 | एक मटन दुकान महीने में कितना कमाता है? / The Economics Of Mutton shop / Business Case Study | The Paisa Finance (819) | 1.6 L | 27.4K | 31.2K | 190.38x subs | 5.0d | https://www.youtube.com/watch?v=dzyb3kx3unk |
-| 12 | The Dark Reality of Alcohol Business in India ft. Medha / Jist | Jist (29.3 L) | 2.8 L | 1.4 L | 1.6 L | 0.09x subs | 1.7d | https://www.youtube.com/watch?v=Z535CgJo1rM |
-| 13 | Why Maruti Killed the Omni But Kept the Eeco / Business Case Study | Business Explained (245) | 37.2K | 18.5K | 6.0K | 151.8x subs | 6.2d | https://www.youtube.com/watch?v=FW6lkQi23Uc |
-| 14 | Yeh Tin Ka Shed Crore Kaise Kamata Hai? | Paisa Decode (51.5K) | 4.8 L | 31.8K | 60.0K | 9.24x subs | 7.9d | https://www.youtube.com/watch?v=j0dgga80X14 |
-| 15 | Corporate Is Becoming The Villain For The Youth / Sandeep Das / FO595 Raj Shamani | Raj Shamani (2.3 Cr) | 31.6 L | 97.1K | 3.6 L | 0.13x subs | 8.8d | https://www.youtube.com/watch?v=R3a6Ds5fjbw |
-| 16 | Why Maruti Killed Its Own Best-Selling Car 😱 / The ALTO 800 Story | Charchit Pathak Finance (3.3K) | 1.7 L | 15.5K | 21.0K | 51.05x subs | 8.0d | https://www.youtube.com/watch?v=N9L0hR-NigY |
-| 17 | How KFC Make Millions in Pakistan ? The Dark Side of KFC / Business Case Study | Built From Ideas (1.3K) | 18.2K | 18.3K | 19.3K | 13.56x subs | 0.9d | https://www.youtube.com/watch?v=JJAPFDJecrU |
-| 18 | केबल वाला कैसे बर्बाद हुआ? Jio vs Cable TV / Business Case Study | rumanshaikhog (2.6K) | 41.8K | 15.1K | 8.6K | 16.33x subs | 4.9d | https://www.youtube.com/watch?v=5gcPOlCpMWU |
-| 19 | US Fed Rate Hike impact on India, SpiceJet Saved?, Teams Lose Value, Zomato-blinkit / Business News | Lapaas Voice (1.5 L) | 23.2K | 69.5K | 69.5K | 0.15x subs | 0.3d | https://www.youtube.com/watch?v=4cYf55ZetxU |
-| 20 | सूरत और चांदनी चौक के बड़े व्यापारी बिना बैंक लोन के अरबों का खेल कैसे खेलते हैं? | Silent Wealth  (168) | 27.9K | 10.3K | 6.7K | 166.29x subs | 4.2d | https://www.youtube.com/watch?v=VBYWDZ0tmGk |
-| 21 | Why Most Investors Fail to Make Money Ft. Raamdeo Agrawal | Angel One Podcasts (9.5K) | 1.5 L | 11.9K | 17.1K | 15.97x subs | 8.9d | https://www.youtube.com/watch?v=73WonWUCjcU |
-| 22 | BAJAJ CT-100 Lost Everything… What Went Wrong? | FinXplain Hindi (10.3K) | 53.2K | 20.7K | 8.8K | 5.16x subs | 6.1d | https://www.youtube.com/watch?v=FXBFBhHaDu8 |
-| 23 | नौकरी छोड़ने की जरूरत नहीं ! शुरू करो ये 8 बिजनेस / 8 Small Business Ideas 2027 🤑 | Karobar Factory (1.6K) | 30.8K | 8.0K | 5.9K | 18.65x subs | 5.2d | https://www.youtube.com/watch?v=VK0cyP1krqQ |
-| 24 | Khali Plot ₹9 Lakh Se ₹26 Lakh Kaise Banta Hai? / Real Estate Ka Asli Economics / Hindi Documentary | Anoop (83) | 17.8K | 7.5K | 8.8K | 213.98x subs | 2.0d | https://www.youtube.com/watch?v=WfyW4qTPIRI |
-| 25 | India's Economy Is Changing Faster Than the World Realizes 🇮🇳 | Travel Tour (103) | 17.1K | 7.4K | 4.5K | 165.88x subs | 3.8d | https://www.youtube.com/watch?v=AWmPkSgfzlc |
-| 26 | Parle-G का साम्राज्य हिलाने आ रहे हैं Mukesh Ambani / जानें पूरा मास्टरप्लान! | Money Mart  (48) | 21.8K | 6.8K | 4.2K | 454.88x subs | 5.2d | https://www.youtube.com/watch?v=5983_h5JdbY |
-| 27 | The Only 4 Ways to Make Money with AI in 2027 (For Beginners) | Sanji Nai-Chien (1.2 L) | 1.8 L | 26.5K | 30.9K | 1.47x subs | 5.9d | https://www.youtube.com/watch?v=sAo4Ind8REw |
-| 28 | India's $100 Billion AI Opportunity! / 5 AI Businesses You Can Start With Just ₹10 Lakh | Think School (66.5 L) | 3.4 L | 35.8K | 69.9K | 0.05x subs | 4.8d | https://www.youtube.com/watch?v=zfTUBhA0L4M |
-| 29 | Ambani vs Bisleri: क्या ₹20 वाला पानी बच पाएगा? 😱 | Charchit Pathak Finance (3.3K) | 28.9K | 10.2K | 10.0K | 8.84x subs | 2.9d | https://www.youtube.com/watch?v=jnOyVKo2KHk |
-| 30 | I Tried A Faceless AI Side Hustle That Pays in USD (Copy Me) | Aaisha Lately (63.4K) | 2.0 L | 17.4K | 27.8K | 3.12x subs | 7.1d | https://www.youtube.com/watch?v=GG652MbxNmY |
+| 1 | GTA 6 Without Breaking Any Laws! | MrBeast Gaming (6.3 Cr) | 5.5 Cr | 32.2 L | 1.1 Cr | 0.87x subs | 5.0d | https://www.youtube.com/watch?v=YJ6MBae2ODE |
+| 2 | 8 ऐेसे "बोरिंग' Business जो हर महीने लाखों कमाई देते है Recurring income 💰/ 2027 में सोते सोते कमाओ  | Biz Factory X (28.5K) | 1.7 L | 3.2 L | 3.2 L | 6.12x subs | 0.5d | https://www.youtube.com/watch?v=CMBC2CTh2_k |
+| 3 | A Poor Boy's Revenge on Mukesh Ambani / JIO vs AIRTEL story  / Business CASE STUDY / ANIMONEY / | AniMoney (13.3K) | 12.5 L | 1.1 L | 1.7 L | 93.81x subs | 7.2d | https://www.youtube.com/watch?v=tTuQeXeMbug |
+| 4 | खेत खरीदे, बना दिया पूरा Gurgaon! 🏙️ / DLF की असली कहानी | Charchit Pathak Finance (3.4K) | 3.6 L | 94.3K | 37.2K | 105.98x subs | 9.6d | https://www.youtube.com/watch?v=qnINAkggZlM |
+| 5 | शादी में Unlimited खाना, फिर भी Profit कैसे? / Business Case Study | Vyapar Unfold (617) | 3.9 L | 51.5K | 69.9K | 625.24x subs | 5.5d | https://www.youtube.com/watch?v=zNo2k37QHnk |
+| 6 | 5 पेटी अंडा खरीदा! कितना PROFIT होगा? 😱 / Egg Business | VISHWAKARMA KIRANA STORE (6.3K) | 1.1 L | 55.4K | 20.5K | 16.95x subs | 5.2d | https://www.youtube.com/watch?v=3ioYoPVoAls |
+| 7 | गरीब किसान ने खड़ी कर दी अपनी TRACTOR कंपनी! 😱 ₹0 से शुरू किया करोड़ों का बिजनेस / Business Story | CropHead Tales (2.6K) | 59.5K | 44.2K | 46.9K | 22.54x subs | 1.3d | https://www.youtube.com/watch?v=-BPWdZZDl-M |
+| 8 | ₹4 के कमीशन में ₹5 करोड़? Petrol Pump Business Reality | FocusMint (2.8K) | 2.4 L | 37.6K | 25.0K | 86.07x subs | 9.5d | https://www.youtube.com/watch?v=gE5Ctax-viE |
+| 9 | A Poor Boy's Revenge on Mukesh Ambani / JIO vs AIRTEL story  / Business CASE STUDY / EduVerseIndiaB | EduVerseIndiaB (648) | 51.3K | 37.5K | 7.4K | 79.22x subs | 6.9d | https://www.youtube.com/watch?v=dsOReQtdIAI |
+| 10 | How movie reviewers actually make money? / ft. @PJExplained | The Creator Room (41.7K) | 6.6 L | 33.7K | 1.1 L | 15.91x subs | 6.1d | https://www.youtube.com/watch?v=BpbbdEb5uUY |
+| 11 | IPL टीम हारकर भी अमीर कैसे बनती है? Animation Documentary / DOCube | DOCube (1.5K) | 1.1 L | 26.2K | 26.4K | 77.05x subs | 4.3d | https://www.youtube.com/watch?v=XWyVaIFVhWs |
+| 12 | Why Maruti Killed the Omni But Kept the Eeco / Business Case Study | Business Explained (261) | 49.4K | 23.2K | 7.6K | 189.13x subs | 6.5d | https://www.youtube.com/watch?v=FW6lkQi23Uc |
+| 13 | एक मटन दुकान महीने में कितना कमाता है? / The Economics Of Mutton shop / Business Case Study | The Paisa Finance (846) | 1.7 L | 17.8K | 31.0K | 195.06x subs | 5.3d | https://www.youtube.com/watch?v=dzyb3kx3unk |
+| 14 | How KFC Make Millions in Pakistan ? The Dark Side of KFC / Business Case Study | Built From Ideas (1.4K) | 24.8K | 19.1K | 19.7K | 18.0x subs | 1.3d | https://www.youtube.com/watch?v=JJAPFDJecrU |
+| 15 | The Dark Reality of Alcohol Business in India ft. Medha / Jist | Jist (29.3 L) | 3.0 L | 1.0 L | 1.5 L | 0.1x subs | 2.0d | https://www.youtube.com/watch?v=Z535CgJo1rM |
+| 16 | Why Maruti Killed Its Own Best-Selling Car 😱 / The ALTO 800 Story | Charchit Pathak Finance (3.4K) | 1.7 L | 17.1K | 21.1K | 52.04x subs | 8.3d | https://www.youtube.com/watch?v=N9L0hR-NigY |
+| 17 | केबल वाला कैसे बर्बाद हुआ? Jio vs Cable TV / Business Case Study | rumanshaikhog (2.6K) | 50.2K | 17.4K | 9.7K | 19.47x subs | 5.2d | https://www.youtube.com/watch?v=5gcPOlCpMWU |
+| 18 | Corporate Is Becoming The Villain For The Youth / Sandeep Das / FO595 Raj Shamani | Raj Shamani (2.3 Cr) | 32.0 L | 95.5K | 3.5 L | 0.14x subs | 9.1d | https://www.youtube.com/watch?v=R3a6Ds5fjbw |
+| 19 | Yeh Tin Ka Shed Crore Kaise Kamata Hai? | Paisa Decode (51.6K) | 4.9 L | 28.3K | 58.9K | 9.42x subs | 8.2d | https://www.youtube.com/watch?v=j0dgga80X14 |
+| 20 | OYO (PRISM) IPO: Apply Karein Ya Avoid? Full Analysis | Abhishek Kar (21.7 L) | 21.9K | 87.6K | 87.6K | 0.01x subs | 0.2d | https://www.youtube.com/watch?v=cVVLIuMXsyI |
+| 21 | Why Most Investors Fail to Make Money Ft. Raamdeo Agrawal | Angel One Podcasts (9.6K) | 1.6 L | 14.5K | 17.2K | 16.55x subs | 9.2d | https://www.youtube.com/watch?v=73WonWUCjcU |
+| 22 | सूरत और चांदनी चौक के बड़े व्यापारी बिना बैंक लोन के अरबों का खेल कैसे खेलते हैं? | Silent Wealth  (207) | 32.8K | 11.9K | 7.3K | 158.57x subs | 4.5d | https://www.youtube.com/watch?v=VBYWDZ0tmGk |
+| 23 | BAJAJ CT-100 Lost Everything… What Went Wrong? | FinXplain Hindi (10.4K) | 65.0K | 24.0K | 10.2K | 6.25x subs | 6.4d | https://www.youtube.com/watch?v=FXBFBhHaDu8 |
+| 24 | Parle-G का साम्राज्य हिलाने आ रहे हैं Mukesh Ambani / जानें पूरा मास्टरप्लान! | Money Mart  (53) | 26.8K | 9.6K | 4.9K | 505.02x subs | 5.5d | https://www.youtube.com/watch?v=5983_h5JdbY |
+| 25 | नौकरी छोड़ने की जरूरत नहीं ! शुरू करो ये 8 बिजनेस / 8 Small Business Ideas 2027 🤑 | Karobar Factory (1.8K) | 34.2K | 9.3K | 6.2K | 19.45x subs | 5.5d | https://www.youtube.com/watch?v=VK0cyP1krqQ |
+| 26 | Ambani vs Bisleri: क्या ₹20 वाला पानी बच पाएगा? 😱 | Charchit Pathak Finance (3.4K) | 36.6K | 12.2K | 11.4K | 10.89x subs | 3.2d | https://www.youtube.com/watch?v=jnOyVKo2KHk |
+| 27 | The Only 4 Ways to Make Money with AI in 2027 (For Beginners) | Sanji Nai-Chien (1.2 L) | 1.9 L | 26.7K | 30.7K | 1.54x subs | 6.3d | https://www.youtube.com/watch?v=sAo4Ind8REw |
+| 28 | Khali Plot ₹9 Lakh Se ₹26 Lakh Kaise Banta Hai? / Real Estate Ka Asli Economics / Hindi Documentary | Anoop (92) | 19.4K | 5.3K | 8.3K | 210.9x subs | 2.3d | https://www.youtube.com/watch?v=WfyW4qTPIRI |
+| 29 | India's Economy Is Changing Faster Than the World Realizes 🇮🇳 | Travel Tour (107) | 18.9K | 4.9K | 4.6K | 176.99x subs | 4.1d | https://www.youtube.com/watch?v=AWmPkSgfzlc |
+| 30 | India's $100 Billion AI Opportunity! / 5 AI Businesses You Can Start With Just ₹10 Lakh | Think School (66.5 L) | 3.5 L | 29.1K | 68.0K | 0.05x subs | 5.1d | https://www.youtube.com/watch?v=zfTUBhA0L4M |
 
 ## C. Bilkul naye (48 ghante ke andar publish)
 
 | # | Title | Channel (subs) | Views | Views/day | Outlier | Age | Link |
 |---|---|---|---|---|---|---|---|
-| 1 | The Dark Reality of Alcohol Business in India ft. Medha / Jist | Jist (29.3 L) | 2.8 L | 1.6 L | 0.09x subs | 1.7d | https://www.youtube.com/watch?v=Z535CgJo1rM |
-| 2 | Stock Market Live Today / 09 December 2026: Nifty, Bank Nifty & Sensex Analysis / By Ankit Sir | Baaten Bazar Ki (BBK) (10.4 L) | 1.3 L | 1.0 L | 0.12x subs | 1.3d | https://www.youtube.com/watch?v=AJtlAy4eKpo |
-| 3 | US Fed Rate Hike impact on India, SpiceJet Saved?, Teams Lose Value, Zomato-blinkit / Business News | Lapaas Voice (1.5 L) | 23.2K | 69.5K | 0.15x subs | 0.3d | https://www.youtube.com/watch?v=4cYf55ZetxU |
-| 4 | गरीब किसान ने खड़ी कर दी अपनी TRACTOR कंपनी! 😱 ₹0 से शुरू किया करोड़ों का बिजनेस / Business Story | CropHead Tales (2.6K) | 46.0K | 48.3K | 17.61x subs | 1.0d | https://www.youtube.com/watch?v=-BPWdZZDl-M |
-| 5 | Stock Market News: Indian Markets, US Fed Rate Decision, Rupee And India-US Trade Deal / India Today | India Today (1.1 Cr) | 24.4K | 19.4K | 0.0x subs | 1.3d | https://www.youtube.com/watch?v=a5-b5Kh4JW4 |
-| 6 | How KFC Make Millions in Pakistan ? The Dark Side of KFC / Business Case Study | Built From Ideas (1.3K) | 18.2K | 19.3K | 13.56x subs | 0.9d | https://www.youtube.com/watch?v=JJAPFDJecrU |
-| 7 | The Economic Times CEO Roundtable 2026 / The New Rules of Excellence | ET Digital (57.9K) | 33.4K | 18.5K | 0.58x subs | 1.8d | https://www.youtube.com/watch?v=5zMKVOyGf-g |
-| 8 | पत्तल, ग्लास, कपटी और दोना बनाने का पूरा बिजनेस / The Economics of Disposable Plate Business  | Money Code (83.5K) | 16.0K | 18.5K | 0.19x subs | 0.9d | https://www.youtube.com/watch?v=hy9u2EJaOn0 |
-| 9 | 🔴 Encube Ethicals IPO Listing Live Today / कितना होगा Profit? / Hold or Sell? / IPO Listing 2026 | Raj invest (21.3K) | 22.0K | 17.8K | 1.03x subs | 1.2d | https://www.youtube.com/watch?v=xaEgn6mT39U |
-| 10 | India Will Be the #3 Economy Soon. Here is Why. | Dalibor Cicman (3.0 L) | 28.9K | 16.3K | 0.1x subs | 1.8d | https://www.youtube.com/watch?v=Y1y8zRd9teo |
-| 11 | NEW EARNING APP TODAY / Earn Money Online As student / MONEY EARNING APPS / Make Money Online 2026 | Blackflash (22.7 L) | 11.8K | 10.7K | 0.01x subs | 1.1d | https://www.youtube.com/watch?v=m9_WVnP1Ht0 |
-| 12 | Khali Plot ₹9 Lakh Se ₹26 Lakh Kaise Banta Hai? / Real Estate Ka Asli Economics / Hindi Documentary | Anoop (83) | 17.8K | 8.8K | 213.98x subs | 2.0d | https://www.youtube.com/watch?v=WfyW4qTPIRI |
-| 13 | PPE से Smart Homes तक, किस Pitch पर होगी Deal? / Shark Tank India / Season 1 / Ep 27 | Sony Pictures Entertainment - Hindi (6.7 L) | 4.8K | 6.0K | 0.01x subs | 0.8d | https://www.youtube.com/watch?v=V4VDpboVa98 |
-| 14 | Canada-India Relations: कनाडा को भारत से क्या चाहिए और भारत को कनाडा से क्या मिलेगा? | CNBC Awaaz. (64.7 L) | 8.0K | 4.4K | 0.0x subs | 1.8d | https://www.youtube.com/watch?v=oO5DVj20uPY |
-| 15 | कबाड़ी वाला कितना कमाता है? ₹7 के कबाड़ से लाखों का खेल! / Scrap Business / business idea | MindRise Inspired (2.0K) | 3.8K | 2.1K | 1.87x subs | 1.8d | https://www.youtube.com/watch?v=RSy_yYzdaK8 |
+| 1 | 8 ऐेसे "बोरिंग' Business जो हर महीने लाखों कमाई देते है Recurring income 💰/ 2027 में सोते सोते कमाओ  | Biz Factory X (28.5K) | 1.7 L | 3.2 L | 6.12x subs | 0.5d | https://www.youtube.com/watch?v=CMBC2CTh2_k |
+| 2 | The Dark Reality of Alcohol Business in India ft. Medha / Jist | Jist (29.3 L) | 3.0 L | 1.5 L | 0.1x subs | 2.0d | https://www.youtube.com/watch?v=Z535CgJo1rM |
+| 3 | 🔴 Encube Ethicals IPO Listing Live Today / कितना होगा Profit? / Hold or Sell? / IPO Listing 2026 | Raj invest (21.3K) | 23.6K | 94.4K | 1.11x subs | 0.2d | https://www.youtube.com/watch?v=xaEgn6mT39U |
+| 4 | OYO (PRISM) IPO: Apply Karein Ya Avoid? Full Analysis | Abhishek Kar (21.7 L) | 21.9K | 87.6K | 0.01x subs | 0.2d | https://www.youtube.com/watch?v=cVVLIuMXsyI |
+| 5 | Stock Market Live Today / 09 December 2026: Nifty, Bank Nifty & Sensex Analysis / By Ankit Sir | Baaten Bazar Ki (BBK) (10.4 L) | 1.3 L | 81.4K | 0.13x subs | 1.6d | https://www.youtube.com/watch?v=AJtlAy4eKpo |
+| 6 | US Fed Rate Hike impact on India, SpiceJet Saved?, Teams Lose Value, Zomato-blinkit / Business News | Lapaas Voice (1.5 L) | 31.7K | 48.5K | 0.21x subs | 0.7d | https://www.youtube.com/watch?v=4cYf55ZetxU |
+| 7 | गरीब किसान ने खड़ी कर दी अपनी TRACTOR कंपनी! 😱 ₹0 से शुरू किया करोड़ों का बिजनेस / Business Story | CropHead Tales (2.6K) | 59.5K | 46.9K | 22.54x subs | 1.3d | https://www.youtube.com/watch?v=-BPWdZZDl-M |
+| 8 | How KFC Make Millions in Pakistan ? The Dark Side of KFC / Business Case Study | Built From Ideas (1.4K) | 24.8K | 19.7K | 18.0x subs | 1.3d | https://www.youtube.com/watch?v=JJAPFDJecrU |
+| 9 | पत्तल, ग्लास, कपटी और दोना बनाने का पूरा बिजनेस / The Economics of Disposable Plate Business  | Money Code (83.8K) | 22.8K | 19.2K | 0.27x subs | 1.2d | https://www.youtube.com/watch?v=hy9u2EJaOn0 |
+| 10 | Stock Market News: Indian Markets, US Fed Rate Decision, Rupee And India-US Trade Deal / India Today | India Today (1.1 Cr) | 26.3K | 16.7K | 0.0x subs | 1.6d | https://www.youtube.com/watch?v=a5-b5Kh4JW4 |
+| 11 | NEW EARNING APP TODAY / Earn Money Online As student / MONEY EARNING APPS / Make Money Online 2026 | Blackflash (22.7 L) | 13.7K | 9.6K | 0.01x subs | 1.4d | https://www.youtube.com/watch?v=m9_WVnP1Ht0 |
+| 12 | PPE से Smart Homes तक, किस Pitch पर होगी Deal? / Shark Tank India / Season 1 / Ep 27 | Sony Pictures Entertainment - Hindi (6.7 L) | 7.3K | 6.5K | 0.01x subs | 1.1d | https://www.youtube.com/watch?v=V4VDpboVa98 |
+| 13 | The Farming Box Pvt Ltd कैसे काम करता है? 😱 Passive Income Program, Full Demo & Business Model  | Delhi Ncr Ranjeet (22.7 L) | 737 | 1.5K | 0.0x subs | 0.5d | https://www.youtube.com/watch?v=DACiU3arWzw |
+| 14 | ₹50 में Unlimited Panipuri 😱 फिर भी ठेले वाले की कमाई लाखों में कैसे? / Business Case Study | FinanceVero (14) | 176 | 605 | 12.57x subs | 0.3d | https://www.youtube.com/watch?v=24b2QTJgG2Q |
+| 15 | Bank Loan: बैंक पैसे कैसे कमाता है? / How Banks Make Money / Banking System Explained / RWA IAS | RWA IAS (55.2K) | 839 | 496 | 0.02x subs | 1.7d | https://www.youtube.com/watch?v=w-n5FAOI3CM |
 
 ---
 Queries: business case study hindi, business kaise kamata hai, owner kitna kamata hai, business model explained hindi, kitna profit hota hai business, startup business idea hindi, economics of business india, how does business make money india  
