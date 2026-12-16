@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:00:34.677035+00:00",
+ "updated": "2026-12-16T01:47:12.583331+00:00",
  "days": 10,
  "viral": [
   {
@@ -9,61 +9,81 @@
    "subs": 32300,
    "url": "https://www.youtube.com/watch?v=CMBC2CTh2_k",
    "published": "2026-12-10",
-   "age_days": 5.5,
+   "age_days": 5.9,
    "minutes": 17.8,
-   "views": 1730782,
-   "views_per_day": 312910,
-   "views_last_24h": 55005,
-   "outlier_x_subs": 53.58,
+   "views": 1750960,
+   "views_per_day": 299039,
+   "views_last_24h": 54788,
+   "outlier_x_subs": 54.21,
    "x_channel_normal": null,
    "found_by": [
     "search: business model explained hindi",
     "search: kitna profit hota hai business",
     "search: startup business idea hindi"
    ],
-   "viral_score": 1877460,
-   "rising_score": 330030
+   "viral_score": 1794234,
+   "rising_score": 328728
   },
   {
    "id": "0L6Q_2XH54w",
    "title": "बिना दुकान खोले, बिना पैसे लगाए, सीधा कमीशन कमाओ ! 5 'कमीशन' वाले धंधे। 2027🤑",
    "channel": "Karobar Factory",
-   "subs": 4550,
+   "subs": 4580,
    "url": "https://www.youtube.com/watch?v=0L6Q_2XH54w",
    "published": "2026-12-10",
-   "age_days": 5.5,
+   "age_days": 5.9,
    "minutes": 13.6,
-   "views": 693688,
-   "views_per_day": 125410,
-   "views_last_24h": 39761,
-   "outlier_x_subs": 152.46,
+   "views": 700016,
+   "views_per_day": 119550,
+   "views_last_24h": 35372,
+   "outlier_x_subs": 152.84,
    "x_channel_normal": null,
    "found_by": [
     "search: kitna profit hota hai business"
    ],
-   "viral_score": 752460,
-   "rising_score": 238566
+   "viral_score": 717300,
+   "rising_score": 212232
   },
   {
    "id": "-lQRWW7fHjI",
    "title": "₹35 लाख लगाकर ₹10 करोड़ का Project बनाने वाला Builder कितना कमाता है? Real Estate Business Model",
    "channel": "Money Exposed",
-   "subs": 3380,
+   "subs": 3410,
    "url": "https://www.youtube.com/watch?v=-lQRWW7fHjI",
    "published": "2026-12-06",
-   "age_days": 9.2,
+   "age_days": 9.6,
    "minutes": 14.3,
-   "views": 954243,
-   "views_per_day": 103390,
-   "views_last_24h": 38207,
-   "outlier_x_subs": 282.32,
+   "views": 968822,
+   "views_per_day": 101409,
+   "views_last_24h": 44265,
+   "outlier_x_subs": 284.11,
    "x_channel_normal": null,
    "found_by": [
     "search: business kaise kamata hai",
     "search: kitna profit hota hai business"
    ],
-   "viral_score": 620340,
-   "rising_score": 229242
+   "viral_score": 608454,
+   "rising_score": 265590
+  },
+  {
+   "id": "68u3pth5og8",
+   "title": "चोर बाजार का छुपा हुआ खेल | The Economics of चोर बाजार | Business Case Study",
+   "channel": "Ani Explainer Hindi",
+   "subs": 16000,
+   "url": "https://www.youtube.com/watch?v=68u3pth5og8",
+   "published": "2026-12-10",
+   "age_days": 5.7,
+   "minutes": 17.6,
+   "views": 499850,
+   "views_per_day": 87393,
+   "views_last_24h": 144478,
+   "outlier_x_subs": 31.24,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 524358,
+   "rising_score": 866868
   },
   {
    "id": "24b2QTJgG2Q",
@@ -72,12 +92,12 @@
    "subs": 685,
    "url": "https://www.youtube.com/watch?v=24b2QTJgG2Q",
    "published": "2026-12-10",
-   "age_days": 5.3,
+   "age_days": 5.6,
    "minutes": 10.3,
-   "views": 483907,
-   "views_per_day": 91586,
-   "views_last_24h": 24528,
-   "outlier_x_subs": 706.43,
+   "views": 489405,
+   "views_per_day": 87274,
+   "views_last_24h": 26665,
+   "outlier_x_subs": 714.46,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi",
@@ -87,48 +107,28 @@
     "search: kitna profit hota hai business",
     "search: startup business idea hindi"
    ],
-   "viral_score": 549516,
-   "rising_score": 147168
-  },
-  {
-   "id": "68u3pth5og8",
-   "title": "चोर बाजार का छुपा हुआ खेल | The Economics of चोर बाजार | Business Case Study",
-   "channel": "Ani Explainer Hindi",
-   "subs": 15900,
-   "url": "https://www.youtube.com/watch?v=68u3pth5og8",
-   "published": "2026-12-10",
-   "age_days": 5.4,
-   "minutes": 17.6,
-   "views": 458365,
-   "views_per_day": 84953,
-   "views_last_24h": 131781,
-   "outlier_x_subs": 28.83,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 509718,
-   "rising_score": 790686
+   "viral_score": 523644,
+   "rising_score": 159990
   },
   {
    "id": "XhunCKYAdR8",
    "title": "केबल वाला कैसे खत्म हुआ ? | Business Case Study",
    "channel": "Hindi Upgrade",
-   "subs": 375,
+   "subs": 392,
    "url": "https://www.youtube.com/watch?v=XhunCKYAdR8",
    "published": "2026-12-11",
-   "age_days": 4.3,
+   "age_days": 4.6,
    "minutes": 18.6,
-   "views": 335960,
-   "views_per_day": 77953,
-   "views_last_24h": 39270,
-   "outlier_x_subs": 895.89,
+   "views": 355725,
+   "views_per_day": 76767,
+   "views_last_24h": 44915,
+   "outlier_x_subs": 907.46,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 467718,
-   "rising_score": 235620
+   "viral_score": 460602,
+   "rising_score": 269490
   },
   {
    "id": "SPv9oKQiMT4",
@@ -137,18 +137,18 @@
    "subs": 258,
    "url": "https://www.youtube.com/watch?v=SPv9oKQiMT4",
    "published": "2026-12-11",
-   "age_days": 4.9,
+   "age_days": 5.2,
    "minutes": 10.0,
-   "views": 242738,
-   "views_per_day": 49832,
-   "views_last_24h": 48662,
-   "outlier_x_subs": 940.84,
+   "views": 253083,
+   "views_per_day": 48715,
+   "views_last_24h": 44794,
+   "outlier_x_subs": 980.94,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india"
    ],
-   "viral_score": 298992,
-   "rising_score": 291972
+   "viral_score": 292290,
+   "rising_score": 268764
   },
   {
    "id": "zpxoeTDMmXQ",
@@ -157,18 +157,18 @@
    "subs": 15100,
    "url": "https://www.youtube.com/watch?v=zpxoeTDMmXQ",
    "published": "2026-12-10",
-   "age_days": 5.2,
+   "age_days": 5.5,
    "minutes": 19.1,
-   "views": 271317,
-   "views_per_day": 52069,
-   "views_last_24h": 21342,
-   "outlier_x_subs": 17.97,
+   "views": 275265,
+   "views_per_day": 49733,
+   "views_last_24h": 22127,
+   "outlier_x_subs": 18.23,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 285988,
-   "rising_score": 117220
+   "viral_score": 276391,
+   "rising_score": 122970
   },
   {
    "id": "8XAN_LmliG0",
@@ -177,19 +177,39 @@
    "subs": 9570000,
    "url": "https://www.youtube.com/watch?v=8XAN_LmliG0",
    "published": "2026-12-12",
-   "age_days": 3.3,
+   "age_days": 3.6,
    "minutes": 24.1,
-   "views": 844729,
-   "views_per_day": 255540,
-   "views_last_24h": 111128,
+   "views": 880818,
+   "views_per_day": 242669,
+   "views_last_24h": 97100,
    "outlier_x_subs": 0.09,
    "x_channel_normal": null,
    "found_by": [
     "search: how does business make money india",
     "search: kitna profit hota hai business"
    ],
-   "viral_score": 261289,
-   "rising_score": 113628
+   "viral_score": 248129,
+   "rising_score": 99284
+  },
+  {
+   "id": "eyfB3sjBQlo",
+   "title": "मोबाइल रिचार्ज दुकान कैसे बर्बाद हुई? Jio & UPI | Business Case Study",
+   "channel": "rumanshaikhog",
+   "subs": 2850,
+   "url": "https://www.youtube.com/watch?v=eyfB3sjBQlo",
+   "published": "2026-12-10",
+   "age_days": 5.5,
+   "minutes": 9.1,
+   "views": 212474,
+   "views_per_day": 38468,
+   "views_last_24h": 18656,
+   "outlier_x_subs": 74.55,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 230808,
+   "rising_score": 111936
   },
   {
    "id": "HwfooM8GpeA",
@@ -198,38 +218,18 @@
    "subs": 3010000,
    "url": "https://www.youtube.com/watch?v=HwfooM8GpeA",
    "published": "2026-12-15",
-   "age_days": 0.2,
+   "age_days": 0.5,
    "minutes": 16.8,
-   "views": 60919,
-   "views_per_day": 243676,
-   "views_last_24h": 243676,
-   "outlier_x_subs": 0.02,
+   "views": 108682,
+   "views_per_day": 214726,
+   "views_last_24h": 147393,
+   "outlier_x_subs": 0.04,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india"
    ],
-   "viral_score": 244894,
-   "rising_score": 244894
-  },
-  {
-   "id": "eyfB3sjBQlo",
-   "title": "मोबाइल रिचार्ज दुकान कैसे बर्बाद हुई? Jio & UPI | Business Case Study",
-   "channel": "rumanshaikhog",
-   "subs": 2840,
-   "url": "https://www.youtube.com/watch?v=eyfB3sjBQlo",
-   "published": "2026-12-10",
-   "age_days": 5.2,
-   "minutes": 9.1,
-   "views": 208462,
-   "views_per_day": 40094,
-   "views_last_24h": 21398,
-   "outlier_x_subs": 73.4,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 240564,
-   "rising_score": 128388
+   "viral_score": 216873,
+   "rising_score": 148866
   },
   {
    "id": "jrb8kR-Uw7c",
@@ -238,119 +238,118 @@
    "subs": 23600000,
    "url": "https://www.youtube.com/watch?v=jrb8kR-Uw7c",
    "published": "2026-12-08",
-   "age_days": 7.1,
+   "age_days": 7.4,
    "minutes": 145.9,
-   "views": 1497821,
-   "views_per_day": 211020,
-   "views_last_24h": 13050,
+   "views": 1501027,
+   "views_per_day": 202239,
+   "views_last_24h": 12814,
    "outlier_x_subs": 0.06,
    "x_channel_normal": null,
    "found_by": [
     "search: how does business make money india"
    ],
-   "viral_score": 214185,
-   "rising_score": 13245
+   "viral_score": 205272,
+   "rising_score": 13006
   },
   {
    "id": "aGJMn-8dZ8w",
    "title": "Bike Showroom కి అసలు Profit ఎక్కడ నుంచి వస్తుంది? | Bike Showroom Business in India",
    "channel": "Santosh Business Talks",
-   "subs": 13100,
+   "subs": 13200,
    "url": "https://www.youtube.com/watch?v=aGJMn-8dZ8w",
    "published": "2026-12-12",
-   "age_days": 3.2,
+   "age_days": 3.6,
    "minutes": 15.4,
-   "views": 148855,
-   "views_per_day": 46097,
-   "views_last_24h": 45571,
-   "outlier_x_subs": 11.36,
+   "views": 160636,
+   "views_per_day": 45209,
+   "views_last_24h": 45427,
+   "outlier_x_subs": 12.17,
    "x_channel_normal": null,
    "found_by": [
     "search: how does business make money india"
    ],
-   "viral_score": 177012,
-   "rising_score": 174992
+   "viral_score": 182757,
+   "rising_score": 183638
   },
   {
    "id": "vxt6ogceZW0",
    "title": "नौकरी के साथ सुबह 5-9 बजे करो ये 5 Side Business! | MORNING SIDE INCOME",
    "channel": "iMZE DECODE",
-   "subs": 807,
+   "subs": 814,
    "url": "https://www.youtube.com/watch?v=vxt6ogceZW0",
    "published": "2026-12-08",
-   "age_days": 7.2,
+   "age_days": 7.5,
    "minutes": 9.9,
-   "views": 167249,
-   "views_per_day": 23151,
-   "views_last_24h": 19367,
-   "outlier_x_subs": 207.25,
+   "views": 173648,
+   "views_per_day": 23005,
+   "views_last_24h": 19316,
+   "outlier_x_subs": 213.33,
    "x_channel_normal": null,
    "found_by": [
     "search: kitna profit hota hai business"
    ],
-   "viral_score": 138906,
-   "rising_score": 116202
+   "viral_score": 138030,
+   "rising_score": 115896
+  },
+  {
+   "id": "yHGQODmAn90",
+   "title": "India-US Trade Deal: Is 17% Tariff High or Low? Nilesh Shah with Anil Singhvi",
+   "channel": "Zee Business",
+   "subs": 6510000,
+   "url": "https://www.youtube.com/watch?v=yHGQODmAn90",
+   "published": "2026-12-15",
+   "age_days": 0.8,
+   "minutes": 9.6,
+   "views": 96375,
+   "views_per_day": 123021,
+   "views_last_24h": 123021,
+   "outlier_x_subs": 0.01,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 123328,
+   "rising_score": 123328
   },
   {
    "id": "-kDnjWf8oeg",
    "title": "सिर्फ 20 किलो काला नमक से रोज़ ₹3000 मुनाफा 🤑| Black Salt Business Idea | new small business idea 😱",
    "channel": "Babu bhaiya growth ",
-   "subs": 427,
+   "subs": 437,
    "url": "https://www.youtube.com/watch?v=-kDnjWf8oeg",
    "published": "2026-12-14",
-   "age_days": 1.2,
+   "age_days": 1.5,
    "minutes": 17.6,
-   "views": 26511,
-   "views_per_day": 22750,
-   "views_last_24h": 31298,
-   "outlier_x_subs": 62.09,
+   "views": 29434,
+   "views_per_day": 19762,
+   "views_last_24h": 20030,
+   "outlier_x_subs": 67.35,
    "x_channel_normal": null,
    "found_by": [
     "search: startup business idea hindi"
    ],
-   "viral_score": 136500,
-   "rising_score": 187788
+   "viral_score": 118572,
+   "rising_score": 120180
   },
   {
    "id": "gvgIfXjsz2k",
    "title": "The Economics of Owning an EV in India (EV vs Petrol Math)",
    "channel": "The Unit Economics",
-   "subs": 381,
+   "subs": 382,
    "url": "https://www.youtube.com/watch?v=gvgIfXjsz2k",
    "published": "2026-12-07",
-   "age_days": 8.3,
+   "age_days": 8.6,
    "minutes": 9.3,
-   "views": 169161,
-   "views_per_day": 20323,
-   "views_last_24h": 5441,
-   "outlier_x_subs": 443.99,
+   "views": 170741,
+   "views_per_day": 19744,
+   "views_last_24h": 5155,
+   "outlier_x_subs": 446.97,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india"
    ],
-   "viral_score": 121938,
-   "rising_score": 32646
-  },
-  {
-   "id": "wvO0E8XIbGk",
-   "title": "Mumbai कैसे बना India का सबसे Powerful Business Hub? Case Study | CA Rahul Malodia",
-   "channel": "CA Rahul Malodia",
-   "subs": 6970000,
-   "url": "https://www.youtube.com/watch?v=wvO0E8XIbGk",
-   "published": "2026-12-14",
-   "age_days": 1.2,
-   "minutes": 25.6,
-   "views": 141024,
-   "views_per_day": 120851,
-   "views_last_24h": 102469,
-   "outlier_x_subs": 0.02,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi",
-    "search: economics of business india"
-   ],
-   "viral_score": 121455,
-   "rising_score": 102981
+   "viral_score": 118464,
+   "rising_score": 30930
   },
   {
    "id": "XWyVaIFVhWs",
@@ -359,99 +358,80 @@
    "subs": 1640,
    "url": "https://www.youtube.com/watch?v=XWyVaIFVhWs",
    "published": "2026-12-06",
-   "age_days": 9.3,
+   "age_days": 9.6,
    "minutes": 11.2,
-   "views": 183985,
-   "views_per_day": 19881,
-   "views_last_24h": 7575,
-   "outlier_x_subs": 112.19,
+   "views": 185862,
+   "views_per_day": 19404,
+   "views_last_24h": 7497,
+   "outlier_x_subs": 113.33,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india",
     "search: how does business make money india"
    ],
-   "viral_score": 119286,
-   "rising_score": 45450
+   "viral_score": 116424,
+   "rising_score": 44982
   },
   {
    "id": "jnOyVKo2KHk",
    "title": "Ambani vs Bisleri: क्या ₹20 वाला पानी बच पाएगा? 😱",
    "channel": "Charchit Pathak Finance",
-   "subs": 4510,
+   "subs": 4550,
    "url": "https://www.youtube.com/watch?v=jnOyVKo2KHk",
    "published": "2026-12-07",
-   "age_days": 8.2,
+   "age_days": 8.5,
    "minutes": 17.8,
-   "views": 157704,
-   "views_per_day": 19195,
-   "views_last_24h": 15927,
-   "outlier_x_subs": 34.97,
+   "views": 160838,
+   "views_per_day": 18834,
+   "views_last_24h": 14617,
+   "outlier_x_subs": 35.35,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 115170,
-   "rising_score": 95562
+   "viral_score": 113004,
+   "rising_score": 87702
+  },
+  {
+   "id": "wvO0E8XIbGk",
+   "title": "Mumbai कैसे बना India का सबसे Powerful Business Hub? Case Study | CA Rahul Malodia",
+   "channel": "CA Rahul Malodia",
+   "subs": 6970000,
+   "url": "https://www.youtube.com/watch?v=wvO0E8XIbGk",
+   "published": "2026-12-14",
+   "age_days": 1.5,
+   "minutes": 25.6,
+   "views": 159383,
+   "views_per_day": 106899,
+   "views_last_24h": 79296,
+   "outlier_x_subs": 0.02,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi",
+    "search: economics of business india"
+   ],
+   "viral_score": 107433,
+   "rising_score": 79692
   },
   {
    "id": "jLrHq2JF1pI",
    "title": "Why Single-Screen Theatres Are Dying in India | Movie Theatre Business",
    "channel": "Vyuham | వ్యూహం",
-   "subs": 2280,
+   "subs": 2290,
    "url": "https://www.youtube.com/watch?v=jLrHq2JF1pI",
    "published": "2026-12-12",
-   "age_days": 3.3,
+   "age_days": 3.6,
    "minutes": 10.0,
-   "views": 56949,
-   "views_per_day": 17336,
-   "views_last_24h": 44639,
-   "outlier_x_subs": 24.98,
+   "views": 63485,
+   "views_per_day": 17590,
+   "views_last_24h": 36512,
+   "outlier_x_subs": 27.72,
    "x_channel_normal": null,
    "found_by": [
     "search: how does business make money india"
    ],
-   "viral_score": 104016,
-   "rising_score": 267834
-  },
-  {
-   "id": "Z3mwj5ItJT0",
-   "title": "रात के 2 घंटे में शुरू करो ये 5 Side Business! | JOB + SIDE BUSINESS 2027 💰",
-   "channel": "Karobar Factory",
-   "subs": 4550,
-   "url": "https://www.youtube.com/watch?v=Z3mwj5ItJT0",
-   "published": "2026-12-06",
-   "age_days": 9.5,
-   "minutes": 10.7,
-   "views": 152997,
-   "views_per_day": 16104,
-   "views_last_24h": 1060,
-   "outlier_x_subs": 33.63,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 96624,
-   "rising_score": 6360
-  },
-  {
-   "id": "QoQulh78pyM",
-   "title": "77 साल दुनिया की No.1 CHEVROLET भारत में कैसे बर्बाद हुई? | ₹10,000 Cr Case Study | True Arc Hindi |",
-   "channel": "True Arc Hindi ",
-   "subs": 1140,
-   "url": "https://www.youtube.com/watch?v=QoQulh78pyM",
-   "published": "2026-12-10",
-   "age_days": 5.2,
-   "minutes": 15.2,
-   "views": 82845,
-   "views_per_day": 15969,
-   "views_last_24h": null,
-   "outlier_x_subs": 72.67,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 95814,
-   "rising_score": 0
+   "viral_score": 105540,
+   "rising_score": 219072
   },
   {
    "id": "y_nJ0iXIfW8",
@@ -460,18 +440,58 @@
    "subs": 1030000,
    "url": "https://www.youtube.com/watch?v=y_nJ0iXIfW8",
    "published": "2026-12-14",
-   "age_days": 1.2,
+   "age_days": 1.5,
    "minutes": 17.2,
-   "views": 108581,
-   "views_per_day": 88585,
-   "views_last_24h": 95726,
-   "outlier_x_subs": 0.11,
+   "views": 153247,
+   "views_per_day": 98884,
+   "views_last_24h": 117025,
+   "outlier_x_subs": 0.15,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 91021,
-   "rising_score": 98358
+   "viral_score": 102592,
+   "rising_score": 121413
+  },
+  {
+   "id": "QoQulh78pyM",
+   "title": "77 साल दुनिया की No.1 CHEVROLET भारत में कैसे बर्बाद हुई? | ₹10,000 Cr Case Study | True Arc Hindi |",
+   "channel": "True Arc Hindi ",
+   "subs": 1150,
+   "url": "https://www.youtube.com/watch?v=QoQulh78pyM",
+   "published": "2026-12-10",
+   "age_days": 5.5,
+   "minutes": 15.2,
+   "views": 86427,
+   "views_per_day": 15680,
+   "views_last_24h": 11053,
+   "outlier_x_subs": 75.15,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 94080,
+   "rising_score": 66318
+  },
+  {
+   "id": "Z3mwj5ItJT0",
+   "title": "रात के 2 घंटे में शुरू करो ये 5 Side Business! | JOB + SIDE BUSINESS 2027 💰",
+   "channel": "Karobar Factory",
+   "subs": 4580,
+   "url": "https://www.youtube.com/watch?v=Z3mwj5ItJT0",
+   "published": "2026-12-06",
+   "age_days": 9.8,
+   "minutes": 10.7,
+   "views": 153258,
+   "views_per_day": 15599,
+   "views_last_24h": 975,
+   "outlier_x_subs": 33.46,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 93594,
+   "rising_score": 5850
   },
   {
    "id": "laNDDkq0Qwc",
@@ -480,78 +500,38 @@
    "subs": 6510000,
    "url": "https://www.youtube.com/watch?v=laNDDkq0Qwc",
    "published": "2026-12-08",
-   "age_days": 7.3,
+   "age_days": 7.6,
    "minutes": 540.9,
-   "views": 644849,
-   "views_per_day": 88299,
-   "views_last_24h": 213,
+   "views": 644877,
+   "views_per_day": 84552,
+   "views_last_24h": 171,
    "outlier_x_subs": 0.1,
    "x_channel_normal": null,
    "found_by": [
     "search: kitna profit hota hai business"
    ],
-   "viral_score": 90506,
-   "rising_score": 218
-  },
-  {
-   "id": "yzl9xmi1rsE",
-   "title": "The Dark Reality of Private Hospitals in India ft. Medha | Jist",
-   "channel": "Jist",
-   "subs": 2930000,
-   "url": "https://www.youtube.com/watch?v=yzl9xmi1rsE",
-   "published": "2026-12-13",
-   "age_days": 2.3,
-   "minutes": 28.5,
-   "views": 191197,
-   "views_per_day": 84968,
-   "views_last_24h": 35873,
-   "outlier_x_subs": 0.07,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: how does business make money india"
-   ],
-   "viral_score": 86454,
-   "rising_score": 36500
-  },
-  {
-   "id": "uf8Hyvbznww",
-   "title": "India-US Trade Deal: How Positive for the Market? Nifty 26,000 Levels with Anil Singhvi",
-   "channel": "Zee Business",
-   "subs": 6510000,
-   "url": "https://www.youtube.com/watch?v=uf8Hyvbznww",
-   "published": "2026-12-15",
-   "age_days": 0.7,
-   "minutes": 5.5,
-   "views": 57098,
-   "views_per_day": 85878,
-   "views_last_24h": 16782,
-   "outlier_x_subs": 0.01,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 86092,
-   "rising_score": 16823
+   "viral_score": 86665,
+   "rising_score": 175
   },
   {
    "id": "NdoT-FZpHBY",
    "title": "₹10,000 से कमाई का SYSTEM बनाओ! 🤑💵💰",
    "channel": "Karobar Factory",
-   "subs": 4550,
+   "subs": 4580,
    "url": "https://www.youtube.com/watch?v=NdoT-FZpHBY",
    "published": "2026-12-12",
-   "age_days": 3.5,
+   "age_days": 3.9,
    "minutes": 11.2,
-   "views": 65166,
-   "views_per_day": 18452,
-   "views_last_24h": 12091,
-   "outlier_x_subs": 14.32,
+   "views": 68700,
+   "views_per_day": 17818,
+   "views_last_24h": 11089,
+   "outlier_x_subs": 15.0,
    "x_channel_normal": null,
    "found_by": [
     "search: startup business idea hindi"
    ],
-   "viral_score": 84510,
-   "rising_score": 55376
+   "viral_score": 84635,
+   "rising_score": 52672
   },
   {
    "id": "HsnovJlj0rQ",
@@ -560,612 +540,39 @@
    "subs": 6510000,
    "url": "https://www.youtube.com/watch?v=HsnovJlj0rQ",
    "published": "2026-12-07",
-   "age_days": 8.3,
+   "age_days": 8.6,
    "minutes": 557.2,
-   "views": 681708,
-   "views_per_day": 82189,
-   "views_last_24h": 205,
+   "views": 681738,
+   "views_per_day": 79102,
+   "views_last_24h": 148,
    "outlier_x_subs": 0.1,
    "x_channel_normal": null,
    "found_by": [
     "search: kitna profit hota hai business"
    ],
-   "viral_score": 84243,
-   "rising_score": 210
+   "viral_score": 81079,
+   "rising_score": 151
   },
   {
    "id": "HIbQlx9zrcE",
    "title": "ग्राहक पहले पैसे देता है, काम बाद में होता है: बिना उधारी के चलने वाले 7 ‘एडवांस-कैश’ बिज़नेस ",
    "channel": "Dhanova Hindi",
-   "subs": 862,
+   "subs": 871,
    "url": "https://www.youtube.com/watch?v=HIbQlx9zrcE",
    "published": "2026-12-10",
-   "age_days": 5.5,
+   "age_days": 5.8,
    "minutes": 13.4,
-   "views": 76133,
-   "views_per_day": 13833,
-   "views_last_24h": 4126,
-   "outlier_x_subs": 88.32,
+   "views": 76983,
+   "views_per_day": 13210,
+   "views_last_24h": 3870,
+   "outlier_x_subs": 88.38,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi",
     "search: business model explained hindi"
    ],
-   "viral_score": 82998,
-   "rising_score": 24756
-  },
-  {
-   "id": "E4Vr1vA5yHk",
-   "title": "बंद दुकान से ₹2.30 लाख महीना कमाई! 😱 | Unique Economic Business Idea 2026 | Low Investment Business",
-   "channel": "WHY SMART MONEY",
-   "subs": 2410,
-   "url": "https://www.youtube.com/watch?v=E4Vr1vA5yHk",
-   "published": "2026-12-06",
-   "age_days": 9.3,
-   "minutes": 13.1,
-   "views": 116167,
-   "views_per_day": 12515,
-   "views_last_24h": 6614,
-   "outlier_x_subs": 48.2,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 75090,
-   "rising_score": 39684
-  }
- ],
- "rising": [
-  {
-   "id": "68u3pth5og8",
-   "title": "चोर बाजार का छुपा हुआ खेल | The Economics of चोर बाजार | Business Case Study",
-   "channel": "Ani Explainer Hindi",
-   "subs": 15900,
-   "url": "https://www.youtube.com/watch?v=68u3pth5og8",
-   "published": "2026-12-10",
-   "age_days": 5.4,
-   "minutes": 17.6,
-   "views": 458365,
-   "views_per_day": 84953,
-   "views_last_24h": 131781,
-   "outlier_x_subs": 28.83,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 509718,
-   "rising_score": 790686
-  },
-  {
-   "id": "CMBC2CTh2_k",
-   "title": "8 ऐेसे \"बोरिंग' Business जो हर महीने लाखों कमाई देते है Recurring income 💰| 2027 में सोते सोते कमाओ ",
-   "channel": "Biz Factory X",
-   "subs": 32300,
-   "url": "https://www.youtube.com/watch?v=CMBC2CTh2_k",
-   "published": "2026-12-10",
-   "age_days": 5.5,
-   "minutes": 17.8,
-   "views": 1730782,
-   "views_per_day": 312910,
-   "views_last_24h": 55005,
-   "outlier_x_subs": 53.58,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business model explained hindi",
-    "search: kitna profit hota hai business",
-    "search: startup business idea hindi"
-   ],
-   "viral_score": 1877460,
-   "rising_score": 330030
-  },
-  {
-   "id": "SPv9oKQiMT4",
-   "title": "Return किया हुआ सामान आखिर कहाँ जाता है? The Economics of Return Products",
-   "channel": "Business Toolkit Tutorial",
-   "subs": 258,
-   "url": "https://www.youtube.com/watch?v=SPv9oKQiMT4",
-   "published": "2026-12-11",
-   "age_days": 4.9,
-   "minutes": 10.0,
-   "views": 242738,
-   "views_per_day": 49832,
-   "views_last_24h": 48662,
-   "outlier_x_subs": 940.84,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 298992,
-   "rising_score": 291972
-  },
-  {
-   "id": "jLrHq2JF1pI",
-   "title": "Why Single-Screen Theatres Are Dying in India | Movie Theatre Business",
-   "channel": "Vyuham | వ్యూహం",
-   "subs": 2280,
-   "url": "https://www.youtube.com/watch?v=jLrHq2JF1pI",
-   "published": "2026-12-12",
-   "age_days": 3.3,
-   "minutes": 10.0,
-   "views": 56949,
-   "views_per_day": 17336,
-   "views_last_24h": 44639,
-   "outlier_x_subs": 24.98,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: how does business make money india"
-   ],
-   "viral_score": 104016,
-   "rising_score": 267834
-  },
-  {
-   "id": "HwfooM8GpeA",
-   "title": "ಡೀಲ್ ಡನ್ ಬ್ರೋ.! 500 ಬಿಲಿಯನ್ ವ್ಯಾಪಾರ ಒಪ್ಪಂದ..ರೈತರ ಕತೆ ಏನು..? India-US Trade Deal:Who Wins, Who Loses?",
-   "channel": "Media Masters",
-   "subs": 3010000,
-   "url": "https://www.youtube.com/watch?v=HwfooM8GpeA",
-   "published": "2026-12-15",
-   "age_days": 0.2,
-   "minutes": 16.8,
-   "views": 60919,
-   "views_per_day": 243676,
-   "views_last_24h": 243676,
-   "outlier_x_subs": 0.02,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 244894,
-   "rising_score": 244894
-  },
-  {
-   "id": "0L6Q_2XH54w",
-   "title": "बिना दुकान खोले, बिना पैसे लगाए, सीधा कमीशन कमाओ ! 5 'कमीशन' वाले धंधे। 2027🤑",
-   "channel": "Karobar Factory",
-   "subs": 4550,
-   "url": "https://www.youtube.com/watch?v=0L6Q_2XH54w",
-   "published": "2026-12-10",
-   "age_days": 5.5,
-   "minutes": 13.6,
-   "views": 693688,
-   "views_per_day": 125410,
-   "views_last_24h": 39761,
-   "outlier_x_subs": 152.46,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 752460,
-   "rising_score": 238566
-  },
-  {
-   "id": "XhunCKYAdR8",
-   "title": "केबल वाला कैसे खत्म हुआ ? | Business Case Study",
-   "channel": "Hindi Upgrade",
-   "subs": 375,
-   "url": "https://www.youtube.com/watch?v=XhunCKYAdR8",
-   "published": "2026-12-11",
-   "age_days": 4.3,
-   "minutes": 18.6,
-   "views": 335960,
-   "views_per_day": 77953,
-   "views_last_24h": 39270,
-   "outlier_x_subs": 895.89,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 467718,
-   "rising_score": 235620
-  },
-  {
-   "id": "-lQRWW7fHjI",
-   "title": "₹35 लाख लगाकर ₹10 करोड़ का Project बनाने वाला Builder कितना कमाता है? Real Estate Business Model",
-   "channel": "Money Exposed",
-   "subs": 3380,
-   "url": "https://www.youtube.com/watch?v=-lQRWW7fHjI",
-   "published": "2026-12-06",
-   "age_days": 9.2,
-   "minutes": 14.3,
-   "views": 954243,
-   "views_per_day": 103390,
-   "views_last_24h": 38207,
-   "outlier_x_subs": 282.32,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business kaise kamata hai",
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 620340,
-   "rising_score": 229242
-  },
-  {
-   "id": "-kDnjWf8oeg",
-   "title": "सिर्फ 20 किलो काला नमक से रोज़ ₹3000 मुनाफा 🤑| Black Salt Business Idea | new small business idea 😱",
-   "channel": "Babu bhaiya growth ",
-   "subs": 427,
-   "url": "https://www.youtube.com/watch?v=-kDnjWf8oeg",
-   "published": "2026-12-14",
-   "age_days": 1.2,
-   "minutes": 17.6,
-   "views": 26511,
-   "views_per_day": 22750,
-   "views_last_24h": 31298,
-   "outlier_x_subs": 62.09,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: startup business idea hindi"
-   ],
-   "viral_score": 136500,
-   "rising_score": 187788
-  },
-  {
-   "id": "aGJMn-8dZ8w",
-   "title": "Bike Showroom కి అసలు Profit ఎక్కడ నుంచి వస్తుంది? | Bike Showroom Business in India",
-   "channel": "Santosh Business Talks",
-   "subs": 13100,
-   "url": "https://www.youtube.com/watch?v=aGJMn-8dZ8w",
-   "published": "2026-12-12",
-   "age_days": 3.2,
-   "minutes": 15.4,
-   "views": 148855,
-   "views_per_day": 46097,
-   "views_last_24h": 45571,
-   "outlier_x_subs": 11.36,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: how does business make money india"
-   ],
-   "viral_score": 177012,
-   "rising_score": 174992
-  },
-  {
-   "id": "24b2QTJgG2Q",
-   "title": "₹50 में Unlimited Panipuri 😱 फिर भी ठेले वाले की कमाई लाखों में कैसे? | Business Case Study",
-   "channel": "FinanceVero",
-   "subs": 685,
-   "url": "https://www.youtube.com/watch?v=24b2QTJgG2Q",
-   "published": "2026-12-10",
-   "age_days": 5.3,
-   "minutes": 10.3,
-   "views": 483907,
-   "views_per_day": 91586,
-   "views_last_24h": 24528,
-   "outlier_x_subs": 706.43,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi",
-    "search: business model explained hindi",
-    "search: economics of business india",
-    "search: how does business make money india",
-    "search: kitna profit hota hai business",
-    "search: startup business idea hindi"
-   ],
-   "viral_score": 549516,
-   "rising_score": 147168
-  },
-  {
-   "id": "eyfB3sjBQlo",
-   "title": "मोबाइल रिचार्ज दुकान कैसे बर्बाद हुई? Jio & UPI | Business Case Study",
-   "channel": "rumanshaikhog",
-   "subs": 2840,
-   "url": "https://www.youtube.com/watch?v=eyfB3sjBQlo",
-   "published": "2026-12-10",
-   "age_days": 5.2,
-   "minutes": 9.1,
-   "views": 208462,
-   "views_per_day": 40094,
-   "views_last_24h": 21398,
-   "outlier_x_subs": 73.4,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 240564,
-   "rising_score": 128388
-  },
-  {
-   "id": "zpxoeTDMmXQ",
-   "title": "How Poor Vegetable Sellers Defeated Mukesh Ambani |  RELIANCE FRESH | BUSINESS CASE STUDY | ANIMONEY",
-   "channel": "AniMoney",
-   "subs": 15100,
-   "url": "https://www.youtube.com/watch?v=zpxoeTDMmXQ",
-   "published": "2026-12-10",
-   "age_days": 5.2,
-   "minutes": 19.1,
-   "views": 271317,
-   "views_per_day": 52069,
-   "views_last_24h": 21342,
-   "outlier_x_subs": 17.97,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 285988,
-   "rising_score": 117220
-  },
-  {
-   "id": "vxt6ogceZW0",
-   "title": "नौकरी के साथ सुबह 5-9 बजे करो ये 5 Side Business! | MORNING SIDE INCOME",
-   "channel": "iMZE DECODE",
-   "subs": 807,
-   "url": "https://www.youtube.com/watch?v=vxt6ogceZW0",
-   "published": "2026-12-08",
-   "age_days": 7.2,
-   "minutes": 9.9,
-   "views": 167249,
-   "views_per_day": 23151,
-   "views_last_24h": 19367,
-   "outlier_x_subs": 207.25,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 138906,
-   "rising_score": 116202
-  },
-  {
-   "id": "8XAN_LmliG0",
-   "title": "The EASIEST Ways to Make Money With AI in 2027",
-   "channel": "Mark Tilbury",
-   "subs": 9570000,
-   "url": "https://www.youtube.com/watch?v=8XAN_LmliG0",
-   "published": "2026-12-12",
-   "age_days": 3.3,
-   "minutes": 24.1,
-   "views": 844729,
-   "views_per_day": 255540,
-   "views_last_24h": 111128,
-   "outlier_x_subs": 0.09,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: how does business make money india",
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 261289,
-   "rising_score": 113628
-  },
-  {
-   "id": "NuSrj_9rWlI",
-   "title": "ट्रैक्टर से लाखों कैसे कमाएं? बैंक EMI के बावजूद कौन फंसता है और कौन बचता है",
-   "channel": "stack talks",
-   "subs": 327,
-   "url": "https://www.youtube.com/watch?v=NuSrj_9rWlI",
-   "published": "2026-12-07",
-   "age_days": 8.2,
-   "minutes": 17.8,
-   "views": 99493,
-   "views_per_day": 12116,
-   "views_last_24h": 18251,
-   "outlier_x_subs": 304.26,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 72696,
-   "rising_score": 109506
-  },
-  {
-   "id": "wvO0E8XIbGk",
-   "title": "Mumbai कैसे बना India का सबसे Powerful Business Hub? Case Study | CA Rahul Malodia",
-   "channel": "CA Rahul Malodia",
-   "subs": 6970000,
-   "url": "https://www.youtube.com/watch?v=wvO0E8XIbGk",
-   "published": "2026-12-14",
-   "age_days": 1.2,
-   "minutes": 25.6,
-   "views": 141024,
-   "views_per_day": 120851,
-   "views_last_24h": 102469,
-   "outlier_x_subs": 0.02,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi",
-    "search: economics of business india"
-   ],
-   "viral_score": 121455,
-   "rising_score": 102981
-  },
-  {
-   "id": "y_nJ0iXIfW8",
-   "title": "Outside Japanese, Inside Chinese? 😱 Sony vs TCL Case Study | By Sahil Verma",
-   "channel": "Live Hindi Facts",
-   "subs": 1030000,
-   "url": "https://www.youtube.com/watch?v=y_nJ0iXIfW8",
-   "published": "2026-12-14",
-   "age_days": 1.2,
-   "minutes": 17.2,
-   "views": 108581,
-   "views_per_day": 88585,
-   "views_last_24h": 95726,
-   "outlier_x_subs": 0.11,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 91021,
-   "rising_score": 98358
-  },
-  {
-   "id": "jnOyVKo2KHk",
-   "title": "Ambani vs Bisleri: क्या ₹20 वाला पानी बच पाएगा? 😱",
-   "channel": "Charchit Pathak Finance",
-   "subs": 4510,
-   "url": "https://www.youtube.com/watch?v=jnOyVKo2KHk",
-   "published": "2026-12-07",
-   "age_days": 8.2,
-   "minutes": 17.8,
-   "views": 157704,
-   "views_per_day": 19195,
-   "views_last_24h": 15927,
-   "outlier_x_subs": 34.97,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 115170,
-   "rising_score": 95562
-  },
-  {
-   "id": "zKbk8qZU4go",
-   "title": "Why Most Trendy Cafés Shut Down in 18 Months",
-   "channel": "The Data Behind",
-   "subs": 815,
-   "url": "https://www.youtube.com/watch?v=zKbk8qZU4go",
-   "published": "2026-12-08",
-   "age_days": 7.4,
-   "minutes": 12.5,
-   "views": 63912,
-   "views_per_day": 8580,
-   "views_last_24h": 12377,
-   "outlier_x_subs": 78.42,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 51480,
-   "rising_score": 74262
-  },
-  {
-   "id": "NdoT-FZpHBY",
-   "title": "₹10,000 से कमाई का SYSTEM बनाओ! 🤑💵💰",
-   "channel": "Karobar Factory",
-   "subs": 4550,
-   "url": "https://www.youtube.com/watch?v=NdoT-FZpHBY",
-   "published": "2026-12-12",
-   "age_days": 3.5,
-   "minutes": 11.2,
-   "views": 65166,
-   "views_per_day": 18452,
-   "views_last_24h": 12091,
-   "outlier_x_subs": 14.32,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: startup business idea hindi"
-   ],
-   "viral_score": 84510,
-   "rising_score": 55376
-  },
-  {
-   "id": "Pp_1VndBnMQ",
-   "title": "सिर्फ ₹2-₹5 के मार्जिन से करोड़ों का बिजनेस! 7 छोटे बिजनेस का बड़ा गणित",
-   "channel": "Dhanova Hindi",
-   "subs": 862,
-   "url": "https://www.youtube.com/watch?v=Pp_1VndBnMQ",
-   "published": "2026-12-08",
-   "age_days": 7.5,
-   "minutes": 15.7,
-   "views": 75239,
-   "views_per_day": 9977,
-   "views_last_24h": 8916,
-   "outlier_x_subs": 87.28,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 59862,
-   "rising_score": 53496
-  },
-  {
-   "id": "NAB6TJem6UY",
-   "title": "पिग फार्मिंग में असली मुनाफ़ा कितना? ₹16,000 नहीं, सिर्फ़ ₹6,000 | Pig Farming Business case study",
-   "channel": "GrowGullak",
-   "subs": 154,
-   "url": "https://www.youtube.com/watch?v=NAB6TJem6UY",
-   "published": "2026-12-09",
-   "age_days": 6.2,
-   "minutes": 11.2,
-   "views": 39180,
-   "views_per_day": 6289,
-   "views_last_24h": 8849,
-   "outlier_x_subs": 254.42,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 37734,
-   "rising_score": 53094
-  },
-  {
-   "id": "VBYWDZ0tmGk",
-   "title": "सूरत और चांदनी चौक के बड़े व्यापारी बिना बैंक लोन के अरबों का खेल कैसे खेलते हैं?",
-   "channel": "Silent Wealth ",
-   "subs": 453,
-   "url": "https://www.youtube.com/watch?v=VBYWDZ0tmGk",
-   "published": "2026-12-06",
-   "age_days": 9.5,
-   "minutes": 10.5,
-   "views": 91707,
-   "views_per_day": 9679,
-   "views_last_24h": 8063,
-   "outlier_x_subs": 202.44,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: how does business make money india"
-   ],
-   "viral_score": 58074,
-   "rising_score": 48378
-  },
-  {
-   "id": "XWyVaIFVhWs",
-   "title": "IPL टीम हारकर भी अमीर कैसे बनती है?",
-   "channel": "DOCube",
-   "subs": 1640,
-   "url": "https://www.youtube.com/watch?v=XWyVaIFVhWs",
-   "published": "2026-12-06",
-   "age_days": 9.3,
-   "minutes": 11.2,
-   "views": 183985,
-   "views_per_day": 19881,
-   "views_last_24h": 7575,
-   "outlier_x_subs": 112.19,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india",
-    "search: how does business make money india"
-   ],
-   "viral_score": 119286,
-   "rising_score": 45450
-  },
-  {
-   "id": "WfyW4qTPIRI",
-   "title": "Khali Plot ₹9 Lakh Se ₹26 Lakh Kaise Banta Hai? | Real Estate Ka Asli Economics | Hindi Documentary",
-   "channel": "Finvestory",
-   "subs": 217,
-   "url": "https://www.youtube.com/watch?v=WfyW4qTPIRI",
-   "published": "2026-12-08",
-   "age_days": 7.3,
-   "minutes": 15.4,
-   "views": 39418,
-   "views_per_day": 5385,
-   "views_last_24h": 6812,
-   "outlier_x_subs": 181.65,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 32310,
-   "rising_score": 40872
-  },
-  {
-   "id": "E4Vr1vA5yHk",
-   "title": "बंद दुकान से ₹2.30 लाख महीना कमाई! 😱 | Unique Economic Business Idea 2026 | Low Investment Business",
-   "channel": "WHY SMART MONEY",
-   "subs": 2410,
-   "url": "https://www.youtube.com/watch?v=E4Vr1vA5yHk",
-   "published": "2026-12-06",
-   "age_days": 9.3,
-   "minutes": 13.1,
-   "views": 116167,
-   "views_per_day": 12515,
-   "views_last_24h": 6614,
-   "outlier_x_subs": 48.2,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 75090,
-   "rising_score": 39684
+   "viral_score": 79260,
+   "rising_score": 23220
   },
   {
    "id": "yzl9xmi1rsE",
@@ -1174,58 +581,651 @@
    "subs": 2930000,
    "url": "https://www.youtube.com/watch?v=yzl9xmi1rsE",
    "published": "2026-12-13",
-   "age_days": 2.3,
+   "age_days": 2.6,
    "minutes": 28.5,
-   "views": 191197,
-   "views_per_day": 84968,
-   "views_last_24h": 35873,
+   "views": 197402,
+   "views_per_day": 76683,
+   "views_last_24h": 33740,
    "outlier_x_subs": 0.07,
    "x_channel_normal": null,
    "found_by": [
     "search: how does business make money india"
    ],
-   "viral_score": 86454,
-   "rising_score": 36500
+   "viral_score": 78024,
+   "rising_score": 34330
   },
   {
-   "id": "gvgIfXjsz2k",
-   "title": "The Economics of Owning an EV in India (EV vs Petrol Math)",
-   "channel": "The Unit Economics",
-   "subs": 381,
-   "url": "https://www.youtube.com/watch?v=gvgIfXjsz2k",
-   "published": "2026-12-07",
-   "age_days": 8.3,
-   "minutes": 9.3,
-   "views": 169161,
-   "views_per_day": 20323,
-   "views_last_24h": 5441,
-   "outlier_x_subs": 443.99,
+   "id": "E4Vr1vA5yHk",
+   "title": "बंद दुकान से ₹2.30 लाख महीना कमाई! 😱 | Unique Economic Business Idea 2026 | Low Investment Business",
+   "channel": "WHY SMART MONEY",
+   "subs": 2410,
+   "url": "https://www.youtube.com/watch?v=E4Vr1vA5yHk",
+   "published": "2026-12-06",
+   "age_days": 9.6,
+   "minutes": 13.1,
+   "views": 117491,
+   "views_per_day": 12231,
+   "views_last_24h": 6252,
+   "outlier_x_subs": 48.75,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 73386,
+   "rising_score": 37512
+  }
+ ],
+ "rising": [
+  {
+   "id": "68u3pth5og8",
+   "title": "चोर बाजार का छुपा हुआ खेल | The Economics of चोर बाजार | Business Case Study",
+   "channel": "Ani Explainer Hindi",
+   "subs": 16000,
+   "url": "https://www.youtube.com/watch?v=68u3pth5og8",
+   "published": "2026-12-10",
+   "age_days": 5.7,
+   "minutes": 17.6,
+   "views": 499850,
+   "views_per_day": 87393,
+   "views_last_24h": 144478,
+   "outlier_x_subs": 31.24,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 524358,
+   "rising_score": 866868
+  },
+  {
+   "id": "CMBC2CTh2_k",
+   "title": "8 ऐेसे \"बोरिंग' Business जो हर महीने लाखों कमाई देते है Recurring income 💰| 2027 में सोते सोते कमाओ ",
+   "channel": "Biz Factory X",
+   "subs": 32300,
+   "url": "https://www.youtube.com/watch?v=CMBC2CTh2_k",
+   "published": "2026-12-10",
+   "age_days": 5.9,
+   "minutes": 17.8,
+   "views": 1750960,
+   "views_per_day": 299039,
+   "views_last_24h": 54788,
+   "outlier_x_subs": 54.21,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business model explained hindi",
+    "search: kitna profit hota hai business",
+    "search: startup business idea hindi"
+   ],
+   "viral_score": 1794234,
+   "rising_score": 328728
+  },
+  {
+   "id": "XhunCKYAdR8",
+   "title": "केबल वाला कैसे खत्म हुआ ? | Business Case Study",
+   "channel": "Hindi Upgrade",
+   "subs": 392,
+   "url": "https://www.youtube.com/watch?v=XhunCKYAdR8",
+   "published": "2026-12-11",
+   "age_days": 4.6,
+   "minutes": 18.6,
+   "views": 355725,
+   "views_per_day": 76767,
+   "views_last_24h": 44915,
+   "outlier_x_subs": 907.46,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 460602,
+   "rising_score": 269490
+  },
+  {
+   "id": "SPv9oKQiMT4",
+   "title": "Return किया हुआ सामान आखिर कहाँ जाता है? The Economics of Return Products",
+   "channel": "Business Toolkit Tutorial",
+   "subs": 258,
+   "url": "https://www.youtube.com/watch?v=SPv9oKQiMT4",
+   "published": "2026-12-11",
+   "age_days": 5.2,
+   "minutes": 10.0,
+   "views": 253083,
+   "views_per_day": 48715,
+   "views_last_24h": 44794,
+   "outlier_x_subs": 980.94,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india"
    ],
-   "viral_score": 121938,
-   "rising_score": 32646
+   "viral_score": 292290,
+   "rising_score": 268764
   },
   {
-   "id": "1PbSS9MiE-0",
-   "title": "500 घरों में FREE RO लगवाया, फिर भी ₹1.80 लाख महीना कमाई! 😱 | Unique Economic Business Idea",
-   "channel": "WHY SMART MONEY",
-   "subs": 2410,
-   "url": "https://www.youtube.com/watch?v=1PbSS9MiE-0",
-   "published": "2026-12-09",
-   "age_days": 6.3,
-   "minutes": 14.0,
-   "views": 59563,
-   "views_per_day": 9482,
-   "views_last_24h": 5265,
-   "outlier_x_subs": 24.71,
+   "id": "-lQRWW7fHjI",
+   "title": "₹35 लाख लगाकर ₹10 करोड़ का Project बनाने वाला Builder कितना कमाता है? Real Estate Business Model",
+   "channel": "Money Exposed",
+   "subs": 3410,
+   "url": "https://www.youtube.com/watch?v=-lQRWW7fHjI",
+   "published": "2026-12-06",
+   "age_days": 9.6,
+   "minutes": 14.3,
+   "views": 968822,
+   "views_per_day": 101409,
+   "views_last_24h": 44265,
+   "outlier_x_subs": 284.11,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business kaise kamata hai",
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 608454,
+   "rising_score": 265590
+  },
+  {
+   "id": "jLrHq2JF1pI",
+   "title": "Why Single-Screen Theatres Are Dying in India | Movie Theatre Business",
+   "channel": "Vyuham | వ్యూహం",
+   "subs": 2290,
+   "url": "https://www.youtube.com/watch?v=jLrHq2JF1pI",
+   "published": "2026-12-12",
+   "age_days": 3.6,
+   "minutes": 10.0,
+   "views": 63485,
+   "views_per_day": 17590,
+   "views_last_24h": 36512,
+   "outlier_x_subs": 27.72,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: how does business make money india"
+   ],
+   "viral_score": 105540,
+   "rising_score": 219072
+  },
+  {
+   "id": "0L6Q_2XH54w",
+   "title": "बिना दुकान खोले, बिना पैसे लगाए, सीधा कमीशन कमाओ ! 5 'कमीशन' वाले धंधे। 2027🤑",
+   "channel": "Karobar Factory",
+   "subs": 4580,
+   "url": "https://www.youtube.com/watch?v=0L6Q_2XH54w",
+   "published": "2026-12-10",
+   "age_days": 5.9,
+   "minutes": 13.6,
+   "views": 700016,
+   "views_per_day": 119550,
+   "views_last_24h": 35372,
+   "outlier_x_subs": 152.84,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 717300,
+   "rising_score": 212232
+  },
+  {
+   "id": "aGJMn-8dZ8w",
+   "title": "Bike Showroom కి అసలు Profit ఎక్కడ నుంచి వస్తుంది? | Bike Showroom Business in India",
+   "channel": "Santosh Business Talks",
+   "subs": 13200,
+   "url": "https://www.youtube.com/watch?v=aGJMn-8dZ8w",
+   "published": "2026-12-12",
+   "age_days": 3.6,
+   "minutes": 15.4,
+   "views": 160636,
+   "views_per_day": 45209,
+   "views_last_24h": 45427,
+   "outlier_x_subs": 12.17,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: how does business make money india"
+   ],
+   "viral_score": 182757,
+   "rising_score": 183638
+  },
+  {
+   "id": "24b2QTJgG2Q",
+   "title": "₹50 में Unlimited Panipuri 😱 फिर भी ठेले वाले की कमाई लाखों में कैसे? | Business Case Study",
+   "channel": "FinanceVero",
+   "subs": 685,
+   "url": "https://www.youtube.com/watch?v=24b2QTJgG2Q",
+   "published": "2026-12-10",
+   "age_days": 5.6,
+   "minutes": 10.3,
+   "views": 489405,
+   "views_per_day": 87274,
+   "views_last_24h": 26665,
+   "outlier_x_subs": 714.46,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi",
+    "search: business model explained hindi",
+    "search: economics of business india",
+    "search: how does business make money india",
+    "search: kitna profit hota hai business",
+    "search: startup business idea hindi"
+   ],
+   "viral_score": 523644,
+   "rising_score": 159990
+  },
+  {
+   "id": "HwfooM8GpeA",
+   "title": "ಡೀಲ್ ಡನ್ ಬ್ರೋ.! 500 ಬಿಲಿಯನ್ ವ್ಯಾಪಾರ ಒಪ್ಪಂದ..ರೈತರ ಕತೆ ಏನು..? India-US Trade Deal:Who Wins, Who Loses?",
+   "channel": "Media Masters",
+   "subs": 3010000,
+   "url": "https://www.youtube.com/watch?v=HwfooM8GpeA",
+   "published": "2026-12-15",
+   "age_days": 0.5,
+   "minutes": 16.8,
+   "views": 108682,
+   "views_per_day": 214726,
+   "views_last_24h": 147393,
+   "outlier_x_subs": 0.04,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 216873,
+   "rising_score": 148866
+  },
+  {
+   "id": "yHGQODmAn90",
+   "title": "India-US Trade Deal: Is 17% Tariff High or Low? Nilesh Shah with Anil Singhvi",
+   "channel": "Zee Business",
+   "subs": 6510000,
+   "url": "https://www.youtube.com/watch?v=yHGQODmAn90",
+   "published": "2026-12-15",
+   "age_days": 0.8,
+   "minutes": 9.6,
+   "views": 96375,
+   "views_per_day": 123021,
+   "views_last_24h": 123021,
+   "outlier_x_subs": 0.01,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 123328,
+   "rising_score": 123328
+  },
+  {
+   "id": "zpxoeTDMmXQ",
+   "title": "How Poor Vegetable Sellers Defeated Mukesh Ambani |  RELIANCE FRESH | BUSINESS CASE STUDY | ANIMONEY",
+   "channel": "AniMoney",
+   "subs": 15100,
+   "url": "https://www.youtube.com/watch?v=zpxoeTDMmXQ",
+   "published": "2026-12-10",
+   "age_days": 5.5,
+   "minutes": 19.1,
+   "views": 275265,
+   "views_per_day": 49733,
+   "views_last_24h": 22127,
+   "outlier_x_subs": 18.23,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 276391,
+   "rising_score": 122970
+  },
+  {
+   "id": "y_nJ0iXIfW8",
+   "title": "Outside Japanese, Inside Chinese? 😱 Sony vs TCL Case Study | By Sahil Verma",
+   "channel": "Live Hindi Facts",
+   "subs": 1030000,
+   "url": "https://www.youtube.com/watch?v=y_nJ0iXIfW8",
+   "published": "2026-12-14",
+   "age_days": 1.5,
+   "minutes": 17.2,
+   "views": 153247,
+   "views_per_day": 98884,
+   "views_last_24h": 117025,
+   "outlier_x_subs": 0.15,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 102592,
+   "rising_score": 121413
+  },
+  {
+   "id": "-kDnjWf8oeg",
+   "title": "सिर्फ 20 किलो काला नमक से रोज़ ₹3000 मुनाफा 🤑| Black Salt Business Idea | new small business idea 😱",
+   "channel": "Babu bhaiya growth ",
+   "subs": 437,
+   "url": "https://www.youtube.com/watch?v=-kDnjWf8oeg",
+   "published": "2026-12-14",
+   "age_days": 1.5,
+   "minutes": 17.6,
+   "views": 29434,
+   "views_per_day": 19762,
+   "views_last_24h": 20030,
+   "outlier_x_subs": 67.35,
    "x_channel_normal": null,
    "found_by": [
     "search: startup business idea hindi"
    ],
-   "viral_score": 56892,
-   "rising_score": 31590
+   "viral_score": 118572,
+   "rising_score": 120180
+  },
+  {
+   "id": "vxt6ogceZW0",
+   "title": "नौकरी के साथ सुबह 5-9 बजे करो ये 5 Side Business! | MORNING SIDE INCOME",
+   "channel": "iMZE DECODE",
+   "subs": 814,
+   "url": "https://www.youtube.com/watch?v=vxt6ogceZW0",
+   "published": "2026-12-08",
+   "age_days": 7.5,
+   "minutes": 9.9,
+   "views": 173648,
+   "views_per_day": 23005,
+   "views_last_24h": 19316,
+   "outlier_x_subs": 213.33,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 138030,
+   "rising_score": 115896
+  },
+  {
+   "id": "NuSrj_9rWlI",
+   "title": "ट्रैक्टर से लाखों कैसे कमाएं? बैंक EMI के बावजूद कौन फंसता है और कौन बचता है",
+   "channel": "stack talks",
+   "subs": 328,
+   "url": "https://www.youtube.com/watch?v=NuSrj_9rWlI",
+   "published": "2026-12-07",
+   "age_days": 8.5,
+   "minutes": 17.8,
+   "views": 103792,
+   "views_per_day": 12160,
+   "views_last_24h": 18894,
+   "outlier_x_subs": 316.44,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 72960,
+   "rising_score": 113364
+  },
+  {
+   "id": "eyfB3sjBQlo",
+   "title": "मोबाइल रिचार्ज दुकान कैसे बर्बाद हुई? Jio & UPI | Business Case Study",
+   "channel": "rumanshaikhog",
+   "subs": 2850,
+   "url": "https://www.youtube.com/watch?v=eyfB3sjBQlo",
+   "published": "2026-12-10",
+   "age_days": 5.5,
+   "minutes": 9.1,
+   "views": 212474,
+   "views_per_day": 38468,
+   "views_last_24h": 18656,
+   "outlier_x_subs": 74.55,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 230808,
+   "rising_score": 111936
+  },
+  {
+   "id": "8XAN_LmliG0",
+   "title": "The EASIEST Ways to Make Money With AI in 2027",
+   "channel": "Mark Tilbury",
+   "subs": 9570000,
+   "url": "https://www.youtube.com/watch?v=8XAN_LmliG0",
+   "published": "2026-12-12",
+   "age_days": 3.6,
+   "minutes": 24.1,
+   "views": 880818,
+   "views_per_day": 242669,
+   "views_last_24h": 97100,
+   "outlier_x_subs": 0.09,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: how does business make money india",
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 248129,
+   "rising_score": 99284
+  },
+  {
+   "id": "JVbzqk9P0xA",
+   "title": "Gold Spot 26 साल बाद वापस! Coca-Cola ने इसे क्यों बंद किया था?",
+   "channel": "Decode This",
+   "subs": 158,
+   "url": "https://www.youtube.com/watch?v=JVbzqk9P0xA",
+   "published": "2026-12-07",
+   "age_days": 8.8,
+   "minutes": 14.4,
+   "views": 69703,
+   "views_per_day": 7880,
+   "views_last_24h": 14846,
+   "outlier_x_subs": 441.16,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 47280,
+   "rising_score": 89076
+  },
+  {
+   "id": "jnOyVKo2KHk",
+   "title": "Ambani vs Bisleri: क्या ₹20 वाला पानी बच पाएगा? 😱",
+   "channel": "Charchit Pathak Finance",
+   "subs": 4550,
+   "url": "https://www.youtube.com/watch?v=jnOyVKo2KHk",
+   "published": "2026-12-07",
+   "age_days": 8.5,
+   "minutes": 17.8,
+   "views": 160838,
+   "views_per_day": 18834,
+   "views_last_24h": 14617,
+   "outlier_x_subs": 35.35,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 113004,
+   "rising_score": 87702
+  },
+  {
+   "id": "wvO0E8XIbGk",
+   "title": "Mumbai कैसे बना India का सबसे Powerful Business Hub? Case Study | CA Rahul Malodia",
+   "channel": "CA Rahul Malodia",
+   "subs": 6970000,
+   "url": "https://www.youtube.com/watch?v=wvO0E8XIbGk",
+   "published": "2026-12-14",
+   "age_days": 1.5,
+   "minutes": 25.6,
+   "views": 159383,
+   "views_per_day": 106899,
+   "views_last_24h": 79296,
+   "outlier_x_subs": 0.02,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi",
+    "search: economics of business india"
+   ],
+   "viral_score": 107433,
+   "rising_score": 79692
+  },
+  {
+   "id": "QoQulh78pyM",
+   "title": "77 साल दुनिया की No.1 CHEVROLET भारत में कैसे बर्बाद हुई? | ₹10,000 Cr Case Study | True Arc Hindi |",
+   "channel": "True Arc Hindi ",
+   "subs": 1150,
+   "url": "https://www.youtube.com/watch?v=QoQulh78pyM",
+   "published": "2026-12-10",
+   "age_days": 5.5,
+   "minutes": 15.2,
+   "views": 86427,
+   "views_per_day": 15680,
+   "views_last_24h": 11053,
+   "outlier_x_subs": 75.15,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 94080,
+   "rising_score": 66318
+  },
+  {
+   "id": "_dSCfSVIBQA",
+   "title": "India-US Trade Deal EXPOSED! Trump & Modi Seal a $500 Billion Mega Deal – 17% Tariff Shock।ankit sir",
+   "channel": "Ankit Avasthi Talks ",
+   "subs": 208000,
+   "url": "https://www.youtube.com/watch?v=_dSCfSVIBQA",
+   "published": "2026-12-15",
+   "age_days": 0.9,
+   "minutes": 9.4,
+   "views": 45276,
+   "views_per_day": 50809,
+   "views_last_24h": 50809,
+   "outlier_x_subs": 0.22,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 53603,
+   "rising_score": 53603
+  },
+  {
+   "id": "NdoT-FZpHBY",
+   "title": "₹10,000 से कमाई का SYSTEM बनाओ! 🤑💵💰",
+   "channel": "Karobar Factory",
+   "subs": 4580,
+   "url": "https://www.youtube.com/watch?v=NdoT-FZpHBY",
+   "published": "2026-12-12",
+   "age_days": 3.9,
+   "minutes": 11.2,
+   "views": 68700,
+   "views_per_day": 17818,
+   "views_last_24h": 11089,
+   "outlier_x_subs": 15.0,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: startup business idea hindi"
+   ],
+   "viral_score": 84635,
+   "rising_score": 52672
+  },
+  {
+   "id": "zKbk8qZU4go",
+   "title": "Why Most Trendy Cafés Shut Down in 18 Months",
+   "channel": "The Data Behind",
+   "subs": 834,
+   "url": "https://www.youtube.com/watch?v=zKbk8qZU4go",
+   "published": "2026-12-08",
+   "age_days": 7.8,
+   "minutes": 12.5,
+   "views": 65573,
+   "views_per_day": 8436,
+   "views_last_24h": 8709,
+   "outlier_x_subs": 78.62,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 50616,
+   "rising_score": 52254
+  },
+  {
+   "id": "VBYWDZ0tmGk",
+   "title": "सूरत और चांदनी चौक के बड़े व्यापारी बिना बैंक लोन के अरबों का खेल कैसे खेलते हैं?",
+   "channel": "Silent Wealth ",
+   "subs": 457,
+   "url": "https://www.youtube.com/watch?v=VBYWDZ0tmGk",
+   "published": "2026-12-06",
+   "age_days": 9.8,
+   "minutes": 10.5,
+   "views": 93724,
+   "views_per_day": 9564,
+   "views_last_24h": 8213,
+   "outlier_x_subs": 205.09,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: how does business make money india"
+   ],
+   "viral_score": 57384,
+   "rising_score": 49278
+  },
+  {
+   "id": "Pp_1VndBnMQ",
+   "title": "सिर्फ ₹2-₹5 के मार्जिन से करोड़ों का बिजनेस! 7 छोटे बिजनेस का बड़ा गणित",
+   "channel": "Dhanova Hindi",
+   "subs": 871,
+   "url": "https://www.youtube.com/watch?v=Pp_1VndBnMQ",
+   "published": "2026-12-08",
+   "age_days": 7.9,
+   "minutes": 15.7,
+   "views": 77561,
+   "views_per_day": 9861,
+   "views_last_24h": 8033,
+   "outlier_x_subs": 89.05,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 59166,
+   "rising_score": 48198
+  },
+  {
+   "id": "XWyVaIFVhWs",
+   "title": "IPL टीम हारकर भी अमीर कैसे बनती है?",
+   "channel": "DOCube",
+   "subs": 1640,
+   "url": "https://www.youtube.com/watch?v=XWyVaIFVhWs",
+   "published": "2026-12-06",
+   "age_days": 9.6,
+   "minutes": 11.2,
+   "views": 185862,
+   "views_per_day": 19404,
+   "views_last_24h": 7497,
+   "outlier_x_subs": 113.33,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india",
+    "search: how does business make money india"
+   ],
+   "viral_score": 116424,
+   "rising_score": 44982
+  },
+  {
+   "id": "WfyW4qTPIRI",
+   "title": "Khali Plot ₹9 Lakh Se ₹26 Lakh Kaise Banta Hai? | Real Estate Ka Asli Economics | Hindi Documentary",
+   "channel": "Finvestory",
+   "subs": 221,
+   "url": "https://www.youtube.com/watch?v=WfyW4qTPIRI",
+   "published": "2026-12-08",
+   "age_days": 7.6,
+   "minutes": 15.4,
+   "views": 40870,
+   "views_per_day": 5347,
+   "views_last_24h": 6299,
+   "outlier_x_subs": 184.93,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 32082,
+   "rising_score": 37794
+  },
+  {
+   "id": "E4Vr1vA5yHk",
+   "title": "बंद दुकान से ₹2.30 लाख महीना कमाई! 😱 | Unique Economic Business Idea 2026 | Low Investment Business",
+   "channel": "WHY SMART MONEY",
+   "subs": 2410,
+   "url": "https://www.youtube.com/watch?v=E4Vr1vA5yHk",
+   "published": "2026-12-06",
+   "age_days": 9.6,
+   "minutes": 13.1,
+   "views": 117491,
+   "views_per_day": 12231,
+   "views_last_24h": 6252,
+   "outlier_x_subs": 48.75,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 73386,
+   "rising_score": 37512
   }
  ],
  "fresh": [
@@ -1236,18 +1236,38 @@
    "subs": 3010000,
    "url": "https://www.youtube.com/watch?v=HwfooM8GpeA",
    "published": "2026-12-15",
-   "age_days": 0.2,
+   "age_days": 0.5,
    "minutes": 16.8,
-   "views": 60919,
-   "views_per_day": 243676,
-   "views_last_24h": 243676,
-   "outlier_x_subs": 0.02,
+   "views": 108682,
+   "views_per_day": 214726,
+   "views_last_24h": 147393,
+   "outlier_x_subs": 0.04,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india"
    ],
-   "viral_score": 244894,
-   "rising_score": 244894
+   "viral_score": 216873,
+   "rising_score": 148866
+  },
+  {
+   "id": "yHGQODmAn90",
+   "title": "India-US Trade Deal: Is 17% Tariff High or Low? Nilesh Shah with Anil Singhvi",
+   "channel": "Zee Business",
+   "subs": 6510000,
+   "url": "https://www.youtube.com/watch?v=yHGQODmAn90",
+   "published": "2026-12-15",
+   "age_days": 0.8,
+   "minutes": 9.6,
+   "views": 96375,
+   "views_per_day": 123021,
+   "views_last_24h": 123021,
+   "outlier_x_subs": 0.01,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 123328,
+   "rising_score": 123328
   },
   {
    "id": "wvO0E8XIbGk",
@@ -1256,19 +1276,19 @@
    "subs": 6970000,
    "url": "https://www.youtube.com/watch?v=wvO0E8XIbGk",
    "published": "2026-12-14",
-   "age_days": 1.2,
+   "age_days": 1.5,
    "minutes": 25.6,
-   "views": 141024,
-   "views_per_day": 120851,
-   "views_last_24h": 102469,
+   "views": 159383,
+   "views_per_day": 106899,
+   "views_last_24h": 79296,
    "outlier_x_subs": 0.02,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi",
     "search: economics of business india"
    ],
-   "viral_score": 121455,
-   "rising_score": 102981
+   "viral_score": 107433,
+   "rising_score": 79692
   },
   {
    "id": "y_nJ0iXIfW8",
@@ -1277,18 +1297,18 @@
    "subs": 1030000,
    "url": "https://www.youtube.com/watch?v=y_nJ0iXIfW8",
    "published": "2026-12-14",
-   "age_days": 1.2,
+   "age_days": 1.5,
    "minutes": 17.2,
-   "views": 108581,
-   "views_per_day": 88585,
-   "views_last_24h": 95726,
-   "outlier_x_subs": 0.11,
+   "views": 153247,
+   "views_per_day": 98884,
+   "views_last_24h": 117025,
+   "outlier_x_subs": 0.15,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 91021,
-   "rising_score": 98358
+   "viral_score": 102592,
+   "rising_score": 121413
   },
   {
    "id": "uf8Hyvbznww",
@@ -1297,18 +1317,38 @@
    "subs": 6510000,
    "url": "https://www.youtube.com/watch?v=uf8Hyvbznww",
    "published": "2026-12-15",
-   "age_days": 0.7,
+   "age_days": 1.0,
    "minutes": 5.5,
-   "views": 57098,
-   "views_per_day": 85878,
-   "views_last_24h": 16782,
+   "views": 59171,
+   "views_per_day": 59834,
+   "views_last_24h": 11529,
    "outlier_x_subs": 0.01,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india"
    ],
-   "viral_score": 86092,
-   "rising_score": 16823
+   "viral_score": 59983,
+   "rising_score": 11557
+  },
+  {
+   "id": "_dSCfSVIBQA",
+   "title": "India-US Trade Deal EXPOSED! Trump & Modi Seal a $500 Billion Mega Deal – 17% Tariff Shock।ankit sir",
+   "channel": "Ankit Avasthi Talks ",
+   "subs": 208000,
+   "url": "https://www.youtube.com/watch?v=_dSCfSVIBQA",
+   "published": "2026-12-15",
+   "age_days": 0.9,
+   "minutes": 9.4,
+   "views": 45276,
+   "views_per_day": 50809,
+   "views_last_24h": 50809,
+   "outlier_x_subs": 0.22,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 53603,
+   "rising_score": 53603
   },
   {
    "id": "YO_88QNDWrM",
@@ -1317,38 +1357,78 @@
    "subs": 92000,
    "url": "https://www.youtube.com/watch?v=YO_88QNDWrM",
    "published": "2026-12-14",
-   "age_days": 1.2,
+   "age_days": 1.5,
    "minutes": 10.0,
-   "views": 55951,
-   "views_per_day": 45905,
-   "views_last_24h": 7494,
-   "outlier_x_subs": 0.61,
+   "views": 56958,
+   "views_per_day": 36916,
+   "views_last_24h": 5275,
+   "outlier_x_subs": 0.62,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india"
    ],
-   "viral_score": 52905,
-   "rising_score": 8636
+   "viral_score": 42637,
+   "rising_score": 6092
   },
   {
    "id": "-kDnjWf8oeg",
    "title": "सिर्फ 20 किलो काला नमक से रोज़ ₹3000 मुनाफा 🤑| Black Salt Business Idea | new small business idea 😱",
    "channel": "Babu bhaiya growth ",
-   "subs": 427,
+   "subs": 437,
    "url": "https://www.youtube.com/watch?v=-kDnjWf8oeg",
    "published": "2026-12-14",
-   "age_days": 1.2,
+   "age_days": 1.5,
    "minutes": 17.6,
-   "views": 26511,
-   "views_per_day": 22750,
-   "views_last_24h": 31298,
-   "outlier_x_subs": 62.09,
+   "views": 29434,
+   "views_per_day": 19762,
+   "views_last_24h": 20030,
+   "outlier_x_subs": 67.35,
    "x_channel_normal": null,
    "found_by": [
     "search: startup business idea hindi"
    ],
-   "viral_score": 136500,
-   "rising_score": 187788
+   "viral_score": 118572,
+   "rising_score": 120180
+  },
+  {
+   "id": "y_t_4Gs0FOo",
+   "title": "4 Boring Businesses That Will Make Crores In 2027 ft. 150 CR Founder | Nitin Bajaj",
+   "channel": "Nitin Bajaj",
+   "subs": 176000,
+   "url": "https://www.youtube.com/watch?v=y_t_4Gs0FOo",
+   "published": "2026-12-14",
+   "age_days": 1.6,
+   "minutes": 11.5,
+   "views": 15088,
+   "views_per_day": 9460,
+   "views_last_24h": null,
+   "outlier_x_subs": 0.09,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: how does business make money india"
+   ],
+   "viral_score": 9672,
+   "rising_score": 0
+  },
+  {
+   "id": "mUCXI0ue2Lg",
+   "title": "Write & Earn Online in 2026 💰 | 2 Websites That Pay You for Writing (Work From Home)",
+   "channel": "Gummy Kirti 2.0🧿",
+   "subs": 13100,
+   "url": "https://www.youtube.com/watch?v=mUCXI0ue2Lg",
+   "published": "2026-12-15",
+   "age_days": 0.7,
+   "minutes": 15.2,
+   "views": 4236,
+   "views_per_day": 6244,
+   "views_last_24h": 6244,
+   "outlier_x_subs": 0.32,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: how does business make money india"
+   ],
+   "viral_score": 6743,
+   "rising_score": 6743
   },
   {
    "id": "3_8shk3myqw",
@@ -1357,38 +1437,38 @@
    "subs": 65600,
    "url": "https://www.youtube.com/watch?v=3_8shk3myqw",
    "published": "2026-12-14",
-   "age_days": 1.2,
+   "age_days": 1.5,
    "minutes": 15.3,
-   "views": 5911,
-   "views_per_day": 4976,
-   "views_last_24h": 5299,
-   "outlier_x_subs": 0.09,
+   "views": 6830,
+   "views_per_day": 4517,
+   "views_last_24h": 4053,
+   "outlier_x_subs": 0.1,
    "x_channel_normal": null,
    "found_by": [
     "search: startup business idea hindi"
    ],
-   "viral_score": 5087,
-   "rising_score": 5418
+   "viral_score": 4629,
+   "rising_score": 4154
   },
   {
    "id": "c3EutjJ6JB8",
    "title": "5 ऐसे \"बोरिंग\" Business जो हर महीने लाखों की कमाई देते है💰| 2027 मे सोते-सोते Recurring Income कमाओ",
    "channel": "FINZO",
-   "subs": 25,
+   "subs": 26,
    "url": "https://www.youtube.com/watch?v=c3EutjJ6JB8",
    "published": "2026-12-14",
-   "age_days": 1.2,
+   "age_days": 1.5,
    "minutes": 16.0,
-   "views": 4253,
-   "views_per_day": 3557,
-   "views_last_24h": 5031,
-   "outlier_x_subs": 170.12,
+   "views": 5013,
+   "views_per_day": 3298,
+   "views_last_24h": 3672,
+   "outlier_x_subs": 192.81,
    "x_channel_normal": null,
    "found_by": [
     "search: business model explained hindi"
    ],
-   "viral_score": 21342,
-   "rising_score": 30186
+   "viral_score": 19788,
+   "rising_score": 22032
   },
   {
    "id": "wim3iVMztbw",
@@ -1397,58 +1477,60 @@
    "subs": 60600,
    "url": "https://www.youtube.com/watch?v=wim3iVMztbw",
    "published": "2026-12-14",
-   "age_days": 1.6,
+   "age_days": 2.0,
    "minutes": 13.6,
-   "views": 5382,
-   "views_per_day": 3297,
-   "views_last_24h": 3073,
-   "outlier_x_subs": 0.09,
+   "views": 6238,
+   "views_per_day": 3189,
+   "views_last_24h": 2930,
+   "outlier_x_subs": 0.1,
    "x_channel_normal": null,
    "found_by": [
+    "search: business kaise kamata hai",
     "search: business model explained hindi"
    ],
-   "viral_score": 3371,
-   "rising_score": 3142
+   "viral_score": 3268,
+   "rising_score": 3003
   },
   {
    "id": "qdeUVDhEqf8",
    "title": "Can I Earn ₹600 Per Kill in Free Fire Tournament Matches?",
    "channel": "Sunny Bhai12",
-   "subs": 2420,
+   "subs": 2430,
    "url": "https://www.youtube.com/watch?v=qdeUVDhEqf8",
    "published": "2026-12-14",
-   "age_days": 1.7,
+   "age_days": 2.0,
    "minutes": 13.2,
-   "views": 4864,
-   "views_per_day": 2881,
-   "views_last_24h": null,
-   "outlier_x_subs": 2.01,
+   "views": 5109,
+   "views_per_day": 2539,
+   "views_last_24h": 756,
+   "outlier_x_subs": 2.1,
    "x_channel_normal": null,
    "found_by": [
     "search: how does business make money india"
    ],
-   "viral_score": 4328,
-   "rising_score": 0
+   "viral_score": 3871,
+   "rising_score": 1152
   },
   {
-   "id": "sn7Yct8uWJ0",
-   "title": "एक टायर बनाने में कितना खर्च आता है? फैक्ट्री मालिक की कमाई जानकर हैरान रह जाएंगे!",
-   "channel": "Business Files",
-   "subs": 198,
-   "url": "https://www.youtube.com/watch?v=sn7Yct8uWJ0",
+   "id": "Gn24m65HBwg",
+   "title": "इतना सस्ता खाना बेचकर भी ढाबे वाले कैसे कमाते हैं लाखों? 😱 | Full Business Math",
+   "channel": "PaiseBuz",
+   "subs": 5,
+   "url": "https://www.youtube.com/watch?v=Gn24m65HBwg",
    "published": "2026-12-14",
-   "age_days": 1.4,
-   "minutes": 22.7,
-   "views": 983,
-   "views_per_day": 683,
-   "views_last_24h": 669,
-   "outlier_x_subs": 4.96,
+   "age_days": 1.8,
+   "minutes": 11.4,
+   "views": 1206,
+   "views_per_day": 654,
+   "views_last_24h": null,
+   "outlier_x_subs": 241.2,
    "x_channel_normal": null,
    "found_by": [
-    "search: owner kitna kamata hai"
+    "search: business kaise kamata hai",
+    "search: business model explained hindi"
    ],
-   "viral_score": 1529,
-   "rising_score": 1498
+   "viral_score": 3924,
+   "rising_score": 0
   }
  ]
 }
