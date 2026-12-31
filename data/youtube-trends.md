@@ -1,7 +1,7 @@
 # YouTube trends — business economics (Hindi niche)
 
-**Updated:** 2026-12-31 03:59 IST  
-**Window:** pichhle 10 din ke videos · Shorts hata diye · kul 199 videos
+**Updated:** 2026-12-31 12:55 IST  
+**Window:** pichhle 10 din ke videos · Shorts hata diye · kul 207 videos
 
 Kaise padhein: *Views/day* = publish se ab tak roz ki average. *Last 24h* = pichhle ~24 ghante mein kitne naye views (ABHI ki speed).
 *Outlier* = video ne channel ke subscribers se kitne guna views liye (1x+ = topic khud kheench raha hai), aur tracked channels ke liye unke normal video se kitne guna.
@@ -10,85 +10,85 @@ Kaise padhein: *Views/day* = publish se ab tak roz ki average. *Last 24h* = pich
 
 | # | Title | Channel (subs) | Views | Views/day | Last 24h | Outlier | Age | Link |
 |---|---|---|---|---|---|---|---|---|
-| 1 | The Big Bull Crime Suspense Hindi Movie / Abhishek Bachchan, Ileana D'Cruz, Nikita, Mahesh Manjrekar | RKD Studios (2.8 Cr) | 85.5 L | 15.9 L | 9.8 L | 0.31x subs | 5.4d | https://www.youtube.com/watch?v=vf4cqBHHmzY |
-| 2 | Every Way Black Money Turns White in India. | mainstream money (5.9K) | 7.0 L | 1.9 L | - | 118.61x subs | 3.7d | https://www.youtube.com/watch?v=M2AKF6gAFQU |
-| 3 | DEFENDER वही, ENGINE वही! फिर दाम कैसे गिर गया? | The Rupee Story (4.0K) | 7.6 L | 1.8 L | 59.3K | 187.9x subs | 4.2d | https://www.youtube.com/watch?v=CTFJww-3_q8 |
-| 4 | क्यों बर्बाद हुआ Goa Tourism? / Dark Reality of Goa Tourism / Case Study | Ani Explainer Hindi (19.9K) | 10.9 L | 1.7 L | 81.6K | 54.83x subs | 6.5d | https://www.youtube.com/watch?v=JT1p6TGGCVE |
-| 5 | 2027 Can make India poor ? / Trade deals explained in Hindi/ Abhi and Niyu | Abhi and Niyu (66.4 L) | 2.7 L | 8.0 L | 8.0 L | 0.04x subs | 0.3d | https://www.youtube.com/watch?v=h4gO_Jzrjc0 |
-| 6 | How Empty Land Pays ₹1.8 Lakh Every Month / Business Case Study | Hidden Fronts (532) | 4.8 L | 1.3 L | 79.6K | 907.78x subs | 3.6d | https://www.youtube.com/watch?v=qeY0mVQUX_0 |
-| 7 | Parle-G का अंत? / Mukesh Ambani’s Masterplan / Parle-G vs Independence / Case Study | Ani Explainer Hindi (19.9K) | 3.8 L | 1.0 L | 1.4 L | 18.87x subs | 3.6d | https://www.youtube.com/watch?v=p02pJRXU2Zo |
-| 8 | धान की पराली से प्लेट बनाओ!  / मशीन की असली कीमत, खर्च और मुनाफा / Paper Plate Business | AgroMoney Mindset (38.3K) | 6.6 L | 1.0 L | 34.7K | 17.3x subs | 6.5d | https://www.youtube.com/watch?v=6TiQOy-dupE |
-| 9 | 🚨Chor Bazaar SECRET Market Network /  Economics of Chor Bazaar / Business Case Study / VR Facts | V R Facts In Telugu (18.2 L) | 6.1 L | 4.8 L | 4.4 L | 0.33x subs | 1.3d | https://www.youtube.com/watch?v=ivYkg5kX7qg |
-| 10 | Marriage Garden Ka Malik Itna Cash Kaise Chhapta Hai? (Asli Hisaab) | Ajay Tyagi (1.3K) | 6.2 L | 74.6K | 37.6K | 474.02x subs | 8.3d | https://www.youtube.com/watch?v=l6ZM3wkBBCU |
-| 11 | Same College,15 Years Later: / Government Job vs Startup vs Abroad vs Business / Business Case Study | Saanjh Explanation (11.5K) | 2.7 L | 63.2K | 2.6K | 23.89x subs | 4.3d | https://www.youtube.com/watch?v=dkHo0OsCqnM |
-| 12 | Real Life in Dharavi: Inside India's LARGEST Slum and Its Hidden $1 BILLION Economy | Unseen Life (1.8K) | 1.5 L | 61.7K | 26.4K | 83.08x subs | 2.4d | https://www.youtube.com/watch?v=Fy2NarJ0Dgc |
-| 13 | A ₹2 Crore Khakhra Business at 19? Ashneer Grover Has Questions | Mesa School of Business (42.6K) | 5.6 L | 84.2K | 24.2K | 13.17x subs | 6.7d | https://www.youtube.com/watch?v=a8pu04ZkMIo |
-| 14 | What Did Dunzo, Big Bazaar & Unacademy Get Wrong? / WTF is the Other Side of Entrepreneurship? | Nikhil Kamath (24.0 L) | 4.7 L | 3.4 L | 3.4 L | 0.19x subs | 1.4d | https://www.youtube.com/watch?v=C4VIsUxa5lI |
-| 15 | Peyush Bansal On Startup, IPO, Business, Money & India / Lenskart / FO604 Raj Shamani | Raj Shamani (2.4 Cr) | 25.1 L | 3.0 L | 64.5K | 0.1x subs | 8.3d | https://www.youtube.com/watch?v=EOikDa1Yuho |
-| 16 | Vantara के पीछे Trillion-Dollar का राज़: क्या है Ambani का असली प्लान? | Money Mechanism  (19.4K) | 3.6 L | 44.0K | 39.4K | 18.8x subs | 8.3d | https://www.youtube.com/watch?v=s2nXJ9pmb64 |
-| 17 | First Trade 28th December 2026: Zee Business Live / Share Market Live Updates / Stock Market News | Zee Business (65.2 L) | 5.8 L | 2.3 L | 1.9K | 0.09x subs | 2.5d | https://www.youtube.com/watch?v=5lZuxn6CgUY |
-| 18 | 1 बार ख़रीदो, 100 बार कमाओ! 💰 किराए पर देने वाले 7 धंधे / Rental Business Ideas in Hindi | NukkadMunafa (2.2K) | 2.4 L | 38.3K | 2.6K | 113.26x subs | 6.4d | https://www.youtube.com/watch?v=UsPsAYn0es4 |
-| 19 | एक कबाड़ी ने ₹3 करोड़ लगाकर रेलवे की 'कबाड़ ट्रेन और पुरानी पटरियाँ' क्यों ख़रीदीं? / #docomentry   | Rupee Files $ (2.3K) | 2.1 L | 36.4K | - | 90.66x subs | 5.7d | https://www.youtube.com/watch?v=U9Ct9ZoT5yc |
-| 20 | Volkswagen का Double Game! 😱 Virtus vs Slavia / BUSINESS CASE STUDY | Charchit Pathak Finance (7.5K) | 1.6 L | 35.6K | 21.8K | 21.07x subs | 4.4d | https://www.youtube.com/watch?v=GVxE7Uno8WA |
-| 21 | 5 Aisay Karobar Jo Ghar Baithay Aapko Paisay Bana Kar Dein | Reality Explainer (2.5K) | 3.2 L | 34.1K | 17.8K | 129.52x subs | 9.4d | https://www.youtube.com/watch?v=sU9_clWfMDM |
-| 22 | Why India's Billionaires Are Buying British Cricket Teams | Vick Explains (663) | 2.8 L | 33.5K | 9.4K | 416.67x subs | 8.2d | https://www.youtube.com/watch?v=FUjmhXKVpMI |
-| 23 | दूध ₹55 में बेचें या पनीर ₹400 में? / Paneer Business का असली हिसाब | Ram Explains Business (1.8K) | 1.4 L | 32.8K | 24.9K | 79.67x subs | 4.4d | https://www.youtube.com/watch?v=M330iFcwXCo |
-| 24 | आख़िर Goa को बर्बाद कौन कर रहा है ? / The Dark Reality Of Goa Tourism / Business Case Study | Wealth Doc (109) | 63.8K | 29.4K | 27.9K | 585.44x subs | 2.2d | https://www.youtube.com/watch?v=GLMNig969FM |
-| 25 | फ़्री अनाज बाँटकर राशन डीलर पैसा कैसे कमाता है? / Ration Dealer Commission & Income | Ram Explains Business (1.8K) | 2.2 L | 29.1K | 61.6K | 119.96x subs | 7.4d | https://www.youtube.com/watch?v=bW8pyKVDvJA |
-| 26 | How Much Money Did We Make in 2026? My Last Income Reveal | warikoo (72.1 L) | 7.3 L | 1.7 L | 60.1K | 0.1x subs | 4.3d | https://www.youtube.com/watch?v=nzZpubTCXZQ |
-| 27 | Why Delhivery Bought 1,000 Volvo Trucks / Business Case Study | Anshuman Dubey (1.6K) | 2.8 L | 28.7K | 9.7K | 172.89x subs | 9.7d | https://www.youtube.com/watch?v=Bn3syDmxMA4 |
-| 28 | Why Ambani Can't Beat Airtel? / BUSINESS CASE STUDY | Charchit Pathak Finance (7.5K) | 2.4 L | 26.0K | 49.1K | 32.76x subs | 9.4d | https://www.youtube.com/watch?v=AQO9DRA0x9k |
-| 29 | चाय वालों को सामान सप्लाई करने का बिज़नेस: कितना पैसा लगेगा, कितनी कमाई? / Full Calculation | धंधे का सच (371) | 1.4 L | 24.8K | 4.3K | 364.99x subs | 5.5d | https://www.youtube.com/watch?v=mVWOiPpb6JY |
-| 30 | 150 सब्ज़ी के ठेलों के बीच 10 फुट के खाली खोखे ने रोज़ ₹10,000 कैसे कमाए? / Business Case Study | Money Blueprint  (622) | 1.6 L | 24.6K | 5.0K | 256.66x subs | 6.5d | https://www.youtube.com/watch?v=YKP-nZwUYW8 |
+| 1 | The Big Bull Crime Suspense Hindi Movie / Abhishek Bachchan, Ileana D'Cruz, Nikita, Mahesh Manjrekar | RKD Studios (2.8 Cr) | 86.6 L | 15.1 L | 9.4 L | 0.31x subs | 5.7d | https://www.youtube.com/watch?v=vf4cqBHHmzY |
+| 2 | Expressway Ne Highway Dhabaon Ko Kaise Barbaad Kiya? / Business Case Study | DocuVerse (788) | 4.2 L | 2.2 L | - | 528.64x subs | 1.9d | https://www.youtube.com/watch?v=TDEFgV86I04 |
+| 3 | Every Way Black Money Turns White in India. | mainstream money (5.9K) | 7.0 L | 1.7 L | 43.6K | 118.32x subs | 4.1d | https://www.youtube.com/watch?v=M2AKF6gAFQU |
+| 4 | DEFENDER वही, ENGINE वही! फिर दाम कैसे गिर गया? | The Rupee Story (4.1K) | 7.8 L | 1.7 L | 62.7K | 191.31x subs | 4.6d | https://www.youtube.com/watch?v=CTFJww-3_q8 |
+| 5 | क्यों बर्बाद हुआ Goa Tourism? / Dark Reality of Goa Tourism / Case Study | Ani Explainer Hindi (19.9K) | 11.0 L | 1.6 L | 69.1K | 55.3x subs | 6.9d | https://www.youtube.com/watch?v=JT1p6TGGCVE |
+| 6 | How Empty Land Pays ₹1.8 Lakh Every Month / Business Case Study | Hidden Fronts (550) | 4.9 L | 1.2 L | 65.3K | 898.51x subs | 4.0d | https://www.youtube.com/watch?v=qeY0mVQUX_0 |
+| 7 | Parle-G का अंत? / Mukesh Ambani’s Masterplan / Parle-G vs Independence / Case Study | Ani Explainer Hindi (19.9K) | 4.0 L | 1.0 L | 1.4 L | 20.3x subs | 4.0d | https://www.youtube.com/watch?v=p02pJRXU2Zo |
+| 8 | 2027 Can make India poor ? / Trade deals explained in Hindi/ Abhi and Niyu | Abhi and Niyu (66.4 L) | 3.9 L | 5.6 L | 3.4 L | 0.06x subs | 0.7d | https://www.youtube.com/watch?v=h4gO_Jzrjc0 |
+| 9 | धान की पराली से प्लेट बनाओ!  / मशीन की असली कीमत, खर्च और मुनाफा / Paper Plate Business | AgroMoney Mindset (38.3K) | 6.7 L | 98.4K | 33.4K | 17.52x subs | 6.8d | https://www.youtube.com/watch?v=6TiQOy-dupE |
+| 10 | Marriage Garden Ka Malik Itna Cash Kaise Chhapta Hai? (Asli Hisaab) | Ajay Tyagi (1.3K) | 6.3 L | 72.0K | 35.5K | 470.99x subs | 8.7d | https://www.youtube.com/watch?v=l6ZM3wkBBCU |
+| 11 | 🚨Chor Bazaar SECRET Market Network /  Economics of Chor Bazaar / Business Case Study / VR Facts | V R Facts In Telugu (18.2 L) | 6.5 L | 4.0 L | 2.9 L | 0.36x subs | 1.7d | https://www.youtube.com/watch?v=ivYkg5kX7qg |
+| 12 | Same College,15 Years Later: / Government Job vs Startup vs Abroad vs Business / Business Case Study | Saanjh Explanation (11.5K) | 2.8 L | 58.3K | 2.7K | 23.92x subs | 4.7d | https://www.youtube.com/watch?v=dkHo0OsCqnM |
+| 13 | A ₹2 Crore Khakhra Business at 19? Ashneer Grover Has Questions | Mesa School of Business (42.7K) | 5.6 L | 80.2K | 23.1K | 13.22x subs | 7.0d | https://www.youtube.com/watch?v=a8pu04ZkMIo |
+| 14 | Real Life in Dharavi: Inside India's LARGEST Slum and Its Hidden $1 BILLION Economy | Unseen Life (1.8K) | 1.5 L | 53.7K | 17.5K | 83.33x subs | 2.8d | https://www.youtube.com/watch?v=Fy2NarJ0Dgc |
+| 15 | What Did Dunzo, Big Bazaar & Unacademy Get Wrong? / WTF is the Other Side of Entrepreneurship? | Nikhil Kamath (24.0 L) | 5.2 L | 3.0 L | 2.6 L | 0.22x subs | 1.7d | https://www.youtube.com/watch?v=C4VIsUxa5lI |
+| 16 | Peyush Bansal On Startup, IPO, Business, Money & India / Lenskart / FO604 Raj Shamani | Raj Shamani (2.4 Cr) | 25.2 L | 2.9 L | 63.0K | 0.11x subs | 8.7d | https://www.youtube.com/watch?v=EOikDa1Yuho |
+| 17 | Vantara के पीछे Trillion-Dollar का राज़: क्या है Ambani का असली प्लान? | Money Mechanism  (19.4K) | 3.7 L | 43.0K | 28.6K | 19.22x subs | 8.7d | https://www.youtube.com/watch?v=s2nXJ9pmb64 |
+| 18 | 1 बार ख़रीदो, 100 बार कमाओ! 💰 किराए पर देने वाले 7 धंधे / Rental Business Ideas in Hindi | NukkadMunafa (2.2K) | 2.4 L | 36.2K | 2.2K | 112.86x subs | 6.8d | https://www.youtube.com/watch?v=UsPsAYn0es4 |
+| 19 | एक कबाड़ी ने ₹3 करोड़ लगाकर रेलवे की 'कबाड़ ट्रेन और पुरानी पटरियाँ' क्यों ख़रीदीं? / #docomentry   | Rupee Files $ (2.3K) | 2.2 L | 36.0K | 64.2K | 95.56x subs | 6.1d | https://www.youtube.com/watch?v=U9Ct9ZoT5yc |
+| 20 | First Trade 28th December 2026: Zee Business Live / Share Market Live Updates / Stock Market News | Zee Business (65.2 L) | 5.8 L | 2.0 L | 1.8K | 0.09x subs | 2.9d | https://www.youtube.com/watch?v=5lZuxn6CgUY |
+| 21 | Volkswagen का Double Game! 😱 Virtus vs Slavia / BUSINESS CASE STUDY | Charchit Pathak Finance (7.5K) | 1.6 L | 33.4K | 18.2K | 21.32x subs | 4.8d | https://www.youtube.com/watch?v=GVxE7Uno8WA |
+| 22 | 5 Aisay Karobar Jo Ghar Baithay Aapko Paisay Bana Kar Dein | Reality Explainer (2.5K) | 3.2 L | 33.1K | 17.3K | 129.25x subs | 9.7d | https://www.youtube.com/watch?v=sU9_clWfMDM |
+| 23 | Why India's Billionaires Are Buying British Cricket Teams | Vick Explains (689) | 2.8 L | 32.4K | 10.3K | 405.2x subs | 8.6d | https://www.youtube.com/watch?v=FUjmhXKVpMI |
+| 24 | दूध ₹55 में बेचें या पनीर ₹400 में? / Paneer Business का असली हिसाब | Ram Explains Business (1.8K) | 1.5 L | 30.9K | 21.4K | 80.02x subs | 4.7d | https://www.youtube.com/watch?v=M330iFcwXCo |
+| 25 | फ़्री अनाज बाँटकर राशन डीलर पैसा कैसे कमाता है? / Ration Dealer Commission & Income | Ram Explains Business (1.8K) | 2.3 L | 29.7K | 55.8K | 126.22x subs | 7.8d | https://www.youtube.com/watch?v=bW8pyKVDvJA |
+| 26 | आख़िर Goa को बर्बाद कौन कर रहा है ? / The Dark Reality Of Goa Tourism / Business Case Study | Wealth Doc (114) | 69.7K | 27.4K | 26.0K | 611.17x subs | 2.5d | https://www.youtube.com/watch?v=GLMNig969FM |
+| 27 | How Much Money Did We Make in 2026? My Last Income Reveal | warikoo (72.1 L) | 7.4 L | 1.6 L | 55.3K | 0.1x subs | 4.7d | https://www.youtube.com/watch?v=nzZpubTCXZQ |
+| 28 | Why Ambani Can't Beat Airtel? / BUSINESS CASE STUDY | Charchit Pathak Finance (7.5K) | 2.5 L | 25.9K | 50.0K | 33.73x subs | 9.8d | https://www.youtube.com/watch?v=AQO9DRA0x9k |
+| 29 | सिर्फ ₹7 रुपये लगाओ 😱 रोज ₹1500 कमाओ / आलू बेचने का जबरदस्त Business Idea / Potato Business 2027 | Deepu business idea 2.0 (912) | 93.8K | 24.6K | - | 102.88x subs | 3.8d | https://www.youtube.com/watch?v=voIkEghb36c |
+| 30 | 150 सब्ज़ी के ठेलों के बीच 10 फुट के खाली खोखे ने रोज़ ₹10,000 कैसे कमाए? / Business Case Study | Money Blueprint  (631) | 1.6 L | 23.5K | 5.0K | 254.93x subs | 6.8d | https://www.youtube.com/watch?v=YKP-nZwUYW8 |
 
 ## B. Abhi tezi se badh rahe (pichhle ~24 ghante ki speed se rank)
 
 | # | Title | Channel (subs) | Views | Last 24h | Views/day | Outlier | Age | Link |
 |---|---|---|---|---|---|---|---|---|
-| 1 | The Big Bull Crime Suspense Hindi Movie / Abhishek Bachchan, Ileana D'Cruz, Nikita, Mahesh Manjrekar | RKD Studios (2.8 Cr) | 85.5 L | 9.8 L | 15.9 L | 0.31x subs | 5.4d | https://www.youtube.com/watch?v=vf4cqBHHmzY |
-| 2 | Parle-G का अंत? / Mukesh Ambani’s Masterplan / Parle-G vs Independence / Case Study | Ani Explainer Hindi (19.9K) | 3.8 L | 1.4 L | 1.0 L | 18.87x subs | 3.6d | https://www.youtube.com/watch?v=p02pJRXU2Zo |
-| 3 | 2027 Can make India poor ? / Trade deals explained in Hindi/ Abhi and Niyu | Abhi and Niyu (66.4 L) | 2.7 L | 8.0 L | 8.0 L | 0.04x subs | 0.3d | https://www.youtube.com/watch?v=h4gO_Jzrjc0 |
-| 4 | क्यों बर्बाद हुआ Goa Tourism? / Dark Reality of Goa Tourism / Case Study | Ani Explainer Hindi (19.9K) | 10.9 L | 81.6K | 1.7 L | 54.83x subs | 6.5d | https://www.youtube.com/watch?v=JT1p6TGGCVE |
-| 5 | How Empty Land Pays ₹1.8 Lakh Every Month / Business Case Study | Hidden Fronts (532) | 4.8 L | 79.6K | 1.3 L | 907.78x subs | 3.6d | https://www.youtube.com/watch?v=qeY0mVQUX_0 |
-| 6 | 🚨Chor Bazaar SECRET Market Network /  Economics of Chor Bazaar / Business Case Study / VR Facts | V R Facts In Telugu (18.2 L) | 6.1 L | 4.4 L | 4.8 L | 0.33x subs | 1.3d | https://www.youtube.com/watch?v=ivYkg5kX7qg |
-| 7 | फ़्री अनाज बाँटकर राशन डीलर पैसा कैसे कमाता है? / Ration Dealer Commission & Income | Ram Explains Business (1.8K) | 2.2 L | 61.6K | 29.1K | 119.96x subs | 7.4d | https://www.youtube.com/watch?v=bW8pyKVDvJA |
-| 8 | DEFENDER वही, ENGINE वही! फिर दाम कैसे गिर गया? | The Rupee Story (4.0K) | 7.6 L | 59.3K | 1.8 L | 187.9x subs | 4.2d | https://www.youtube.com/watch?v=CTFJww-3_q8 |
-| 9 | What Did Dunzo, Big Bazaar & Unacademy Get Wrong? / WTF is the Other Side of Entrepreneurship? | Nikhil Kamath (24.0 L) | 4.7 L | 3.4 L | 3.4 L | 0.19x subs | 1.4d | https://www.youtube.com/watch?v=C4VIsUxa5lI |
-| 10 | Why Ambani Can't Beat Airtel? / BUSINESS CASE STUDY | Charchit Pathak Finance (7.5K) | 2.4 L | 49.1K | 26.0K | 32.76x subs | 9.4d | https://www.youtube.com/watch?v=AQO9DRA0x9k |
-| 11 | Marriage Garden Ka Malik Itna Cash Kaise Chhapta Hai? (Asli Hisaab) | Ajay Tyagi (1.3K) | 6.2 L | 37.6K | 74.6K | 474.02x subs | 8.3d | https://www.youtube.com/watch?v=l6ZM3wkBBCU |
-| 12 | Vantara के पीछे Trillion-Dollar का राज़: क्या है Ambani का असली प्लान? | Money Mechanism  (19.4K) | 3.6 L | 39.4K | 44.0K | 18.8x subs | 8.3d | https://www.youtube.com/watch?v=s2nXJ9pmb64 |
-| 13 | धान की पराली से प्लेट बनाओ!  / मशीन की असली कीमत, खर्च और मुनाफा / Paper Plate Business | AgroMoney Mindset (38.3K) | 6.6 L | 34.7K | 1.0 L | 17.3x subs | 6.5d | https://www.youtube.com/watch?v=6TiQOy-dupE |
-| 14 | आख़िर Goa को बर्बाद कौन कर रहा है ? / The Dark Reality Of Goa Tourism / Business Case Study | Wealth Doc (109) | 63.8K | 27.9K | 29.4K | 585.44x subs | 2.2d | https://www.youtube.com/watch?v=GLMNig969FM |
-| 15 | Real Life in Dharavi: Inside India's LARGEST Slum and Its Hidden $1 BILLION Economy | Unseen Life (1.8K) | 1.5 L | 26.4K | 61.7K | 83.08x subs | 2.4d | https://www.youtube.com/watch?v=Fy2NarJ0Dgc |
-| 16 | दूध ₹55 में बेचें या पनीर ₹400 में? / Paneer Business का असली हिसाब | Ram Explains Business (1.8K) | 1.4 L | 24.9K | 32.8K | 79.67x subs | 4.4d | https://www.youtube.com/watch?v=M330iFcwXCo |
-| 17 | Volkswagen का Double Game! 😱 Virtus vs Slavia / BUSINESS CASE STUDY | Charchit Pathak Finance (7.5K) | 1.6 L | 21.8K | 35.6K | 21.07x subs | 4.4d | https://www.youtube.com/watch?v=GVxE7Uno8WA |
-| 18 | How JioHotstar Changed the Economics of Indian Streaming Forever | Vick Explains (663) | 1.2 L | 19.3K | 18.9K | 176.0x subs | 6.2d | https://www.youtube.com/watch?v=3M5CFPoKW2g |
-| 19 | 5 Aisay Karobar Jo Ghar Baithay Aapko Paisay Bana Kar Dein | Reality Explainer (2.5K) | 3.2 L | 17.8K | 34.1K | 129.52x subs | 9.4d | https://www.youtube.com/watch?v=sU9_clWfMDM |
-| 20 | A ₹2 Crore Khakhra Business at 19? Ashneer Grover Has Questions | Mesa School of Business (42.6K) | 5.6 L | 24.2K | 84.2K | 13.17x subs | 6.7d | https://www.youtube.com/watch?v=a8pu04ZkMIo |
-| 21 | ₹10 का समोसा 😱 फिर भी हलवाई लाखों कैसे कमाता है? / Business Case Study | Munafology (708) | 1.3 L | 14.0K | 19.7K | 183.04x subs | 6.6d | https://www.youtube.com/watch?v=cEBiZqMCfNw |
-| 22 | 2027 का आर्थिक तूफान! 2027 की तैयारी जरूरी! #vijaysardana #year2027 #2027 #economics #trader #india | Vijay Sardana INSIGHTS (7.6 L) | 4.2 L | 64.3K | 1.3 L | 0.55x subs | 3.3d | https://www.youtube.com/watch?v=cmDGsR0TkSE |
-| 23 | Same Car, Two Logos, Different Prices / Baleno vs Glanza / Toyota's Business Strategy | Vyuham | వ్యూహం (3.4K) | 1.2 L | 12.0K | 15.3K | 34.65x subs | 7.8d | https://www.youtube.com/watch?v=u3MKxaZ_jXE |
-| 24 | Bank ने Scam समझ लिया😯10 दिन लगातार हर रोज आए 1 Crore? / Wali Rahmani Podcast Hindi, Ajay Ajmera | Ajmera Fashion - Synthetic Saree Manufacturer (9.6 L) | 58.2K | 69.3K | 40.5K | 0.06x subs | 1.4d | https://www.youtube.com/watch?v=mL-V_CiHFYM |
-| 25 | How Gujarat's Money CONTROLS India?? / upGrad | upGrad (4.1 L) | 86.5K | 64.8K | 64.8K | 0.21x subs | 1.3d | https://www.youtube.com/watch?v=5Hd01vGt-xo |
-| 26 | Free Entry, Free AC… ಆದ್ರೂ Mall ಗಳು ಕೋಟಿ ಕೋಟಿ ಹೇಗೆ ಗಳಿಸ್ತಾವೆ? | Angel investments (5.8 L) | 6.7 L | 52.1K | 90.9K | 1.17x subs | 7.4d | https://www.youtube.com/watch?v=S7YdT-MFwV0 |
-| 27 | Peyush Bansal On Startup, IPO, Business, Money & India / Lenskart / FO604 Raj Shamani | Raj Shamani (2.4 Cr) | 25.1 L | 64.5K | 3.0 L | 0.1x subs | 8.3d | https://www.youtube.com/watch?v=EOikDa1Yuho |
-| 28 | How Much Money Did We Make in 2026? My Last Income Reveal | warikoo (72.1 L) | 7.3 L | 60.1K | 1.7 L | 0.1x subs | 4.3d | https://www.youtube.com/watch?v=nzZpubTCXZQ |
-| 29 | 99% of Rich People Do This: Money-Making Habits & Opportunities / CA Neeraj Arora | Prakhar Gupta (29.4 L) | 6.4 L | 56.1K | 1.2 L | 0.22x subs | 5.3d | https://www.youtube.com/watch?v=NKFpb-sSI-Q |
-| 30 | Why Delhivery Bought 1,000 Volvo Trucks / Business Case Study | Anshuman Dubey (1.6K) | 2.8 L | 9.7K | 28.7K | 172.89x subs | 9.7d | https://www.youtube.com/watch?v=Bn3syDmxMA4 |
+| 1 | The Big Bull Crime Suspense Hindi Movie / Abhishek Bachchan, Ileana D'Cruz, Nikita, Mahesh Manjrekar | RKD Studios (2.8 Cr) | 86.6 L | 9.4 L | 15.1 L | 0.31x subs | 5.7d | https://www.youtube.com/watch?v=vf4cqBHHmzY |
+| 2 | Parle-G का अंत? / Mukesh Ambani’s Masterplan / Parle-G vs Independence / Case Study | Ani Explainer Hindi (19.9K) | 4.0 L | 1.4 L | 1.0 L | 20.3x subs | 4.0d | https://www.youtube.com/watch?v=p02pJRXU2Zo |
+| 3 | क्यों बर्बाद हुआ Goa Tourism? / Dark Reality of Goa Tourism / Case Study | Ani Explainer Hindi (19.9K) | 11.0 L | 69.1K | 1.6 L | 55.3x subs | 6.9d | https://www.youtube.com/watch?v=JT1p6TGGCVE |
+| 4 | How Empty Land Pays ₹1.8 Lakh Every Month / Business Case Study | Hidden Fronts (550) | 4.9 L | 65.3K | 1.2 L | 898.51x subs | 4.0d | https://www.youtube.com/watch?v=qeY0mVQUX_0 |
+| 5 | एक कबाड़ी ने ₹3 करोड़ लगाकर रेलवे की 'कबाड़ ट्रेन और पुरानी पटरियाँ' क्यों ख़रीदीं? / #docomentry   | Rupee Files $ (2.3K) | 2.2 L | 64.2K | 36.0K | 95.56x subs | 6.1d | https://www.youtube.com/watch?v=U9Ct9ZoT5yc |
+| 6 | DEFENDER वही, ENGINE वही! फिर दाम कैसे गिर गया? | The Rupee Story (4.1K) | 7.8 L | 62.7K | 1.7 L | 191.31x subs | 4.6d | https://www.youtube.com/watch?v=CTFJww-3_q8 |
+| 7 | 2027 Can make India poor ? / Trade deals explained in Hindi/ Abhi and Niyu | Abhi and Niyu (66.4 L) | 3.9 L | 3.4 L | 5.6 L | 0.06x subs | 0.7d | https://www.youtube.com/watch?v=h4gO_Jzrjc0 |
+| 8 | फ़्री अनाज बाँटकर राशन डीलर पैसा कैसे कमाता है? / Ration Dealer Commission & Income | Ram Explains Business (1.8K) | 2.3 L | 55.8K | 29.7K | 126.22x subs | 7.8d | https://www.youtube.com/watch?v=bW8pyKVDvJA |
+| 9 | 🚨Chor Bazaar SECRET Market Network /  Economics of Chor Bazaar / Business Case Study / VR Facts | V R Facts In Telugu (18.2 L) | 6.5 L | 2.9 L | 4.0 L | 0.36x subs | 1.7d | https://www.youtube.com/watch?v=ivYkg5kX7qg |
+| 10 | Why Ambani Can't Beat Airtel? / BUSINESS CASE STUDY | Charchit Pathak Finance (7.5K) | 2.5 L | 50.0K | 25.9K | 33.73x subs | 9.8d | https://www.youtube.com/watch?v=AQO9DRA0x9k |
+| 11 | What Did Dunzo, Big Bazaar & Unacademy Get Wrong? / WTF is the Other Side of Entrepreneurship? | Nikhil Kamath (24.0 L) | 5.2 L | 2.6 L | 3.0 L | 0.22x subs | 1.7d | https://www.youtube.com/watch?v=C4VIsUxa5lI |
+| 12 | Every Way Black Money Turns White in India. | mainstream money (5.9K) | 7.0 L | 43.6K | 1.7 L | 118.32x subs | 4.1d | https://www.youtube.com/watch?v=M2AKF6gAFQU |
+| 13 | Marriage Garden Ka Malik Itna Cash Kaise Chhapta Hai? (Asli Hisaab) | Ajay Tyagi (1.3K) | 6.3 L | 35.5K | 72.0K | 470.99x subs | 8.7d | https://www.youtube.com/watch?v=l6ZM3wkBBCU |
+| 14 | धान की पराली से प्लेट बनाओ!  / मशीन की असली कीमत, खर्च और मुनाफा / Paper Plate Business | AgroMoney Mindset (38.3K) | 6.7 L | 33.4K | 98.4K | 17.52x subs | 6.8d | https://www.youtube.com/watch?v=6TiQOy-dupE |
+| 15 | Vantara के पीछे Trillion-Dollar का राज़: क्या है Ambani का असली प्लान? | Money Mechanism  (19.4K) | 3.7 L | 28.6K | 43.0K | 19.22x subs | 8.7d | https://www.youtube.com/watch?v=s2nXJ9pmb64 |
+| 16 | आख़िर Goa को बर्बाद कौन कर रहा है ? / The Dark Reality Of Goa Tourism / Business Case Study | Wealth Doc (114) | 69.7K | 26.0K | 27.4K | 611.17x subs | 2.5d | https://www.youtube.com/watch?v=GLMNig969FM |
+| 17 | How JioHotstar Changed the Economics of Indian Streaming Forever | Vick Explains (689) | 1.2 L | 22.5K | 18.9K | 179.64x subs | 6.5d | https://www.youtube.com/watch?v=3M5CFPoKW2g |
+| 18 | दूध ₹55 में बेचें या पनीर ₹400 में? / Paneer Business का असली हिसाब | Ram Explains Business (1.8K) | 1.5 L | 21.4K | 30.9K | 80.02x subs | 4.7d | https://www.youtube.com/watch?v=M330iFcwXCo |
+| 19 | Volkswagen का Double Game! 😱 Virtus vs Slavia / BUSINESS CASE STUDY | Charchit Pathak Finance (7.5K) | 1.6 L | 18.2K | 33.4K | 21.32x subs | 4.8d | https://www.youtube.com/watch?v=GVxE7Uno8WA |
+| 20 | Real Life in Dharavi: Inside India's LARGEST Slum and Its Hidden $1 BILLION Economy | Unseen Life (1.8K) | 1.5 L | 17.5K | 53.7K | 83.33x subs | 2.8d | https://www.youtube.com/watch?v=Fy2NarJ0Dgc |
+| 21 | 5 Aisay Karobar Jo Ghar Baithay Aapko Paisay Bana Kar Dein | Reality Explainer (2.5K) | 3.2 L | 17.3K | 33.1K | 129.25x subs | 9.7d | https://www.youtube.com/watch?v=sU9_clWfMDM |
+| 22 | A ₹2 Crore Khakhra Business at 19? Ashneer Grover Has Questions | Mesa School of Business (42.7K) | 5.6 L | 23.1K | 80.2K | 13.22x subs | 7.0d | https://www.youtube.com/watch?v=a8pu04ZkMIo |
+| 23 | ₹10 का समोसा 😱 फिर भी हलवाई लाखों कैसे कमाता है? / Business Case Study | Munafology (718) | 1.3 L | 13.6K | 18.8K | 182.32x subs | 7.0d | https://www.youtube.com/watch?v=cEBiZqMCfNw |
+| 24 | Free Entry, Free AC… ಆದ್ರೂ Mall ಗಳು ಕೋಟಿ ಕೋಟಿ ಹೇಗೆ ಗಳಿಸ್ತಾವೆ? | Angel investments (5.8 L) | 6.8 L | 52.3K | 88.1K | 1.19x subs | 7.8d | https://www.youtube.com/watch?v=S7YdT-MFwV0 |
+| 25 | Same Car, Two Logos, Different Prices / Baleno vs Glanza / Toyota's Business Strategy | Vyuham | వ్యూహం (3.5K) | 1.2 L | 11.2K | 15.0K | 35.29x subs | 8.1d | https://www.youtube.com/watch?v=u3MKxaZ_jXE |
+| 26 | Peyush Bansal On Startup, IPO, Business, Money & India / Lenskart / FO604 Raj Shamani | Raj Shamani (2.4 Cr) | 25.2 L | 63.0K | 2.9 L | 0.11x subs | 8.7d | https://www.youtube.com/watch?v=EOikDa1Yuho |
+| 27 | Bank ने Scam समझ लिया😯10 दिन लगातार हर रोज आए 1 Crore? / Wali Rahmani Podcast Hindi, Ajay Ajmera | Ajmera Fashion - Synthetic Saree Manufacturer (9.6 L) | 77.8K | 63.2K | 43.0K | 0.08x subs | 1.8d | https://www.youtube.com/watch?v=mL-V_CiHFYM |
+| 28 | Why India's Billionaires Are Buying British Cricket Teams | Vick Explains (689) | 2.8 L | 10.3K | 32.4K | 405.2x subs | 8.6d | https://www.youtube.com/watch?v=FUjmhXKVpMI |
+| 29 | 2027 का आर्थिक तूफान! 2027 की तैयारी जरूरी! #vijaysardana #year2027 #2027 #economics #trader #india | Vijay Sardana INSIGHTS (7.6 L) | 4.3 L | 51.3K | 1.2 L | 0.57x subs | 3.6d | https://www.youtube.com/watch?v=cmDGsR0TkSE |
+| 30 | How Much Money Did We Make in 2026? My Last Income Reveal | warikoo (72.1 L) | 7.4 L | 55.3K | 1.6 L | 0.1x subs | 4.7d | https://www.youtube.com/watch?v=nzZpubTCXZQ |
 
 ## C. Bilkul naye (48 ghante ke andar publish)
 
 | # | Title | Channel (subs) | Views | Views/day | Outlier | Age | Link |
 |---|---|---|---|---|---|---|---|
-| 1 | 2027 Can make India poor ? / Trade deals explained in Hindi/ Abhi and Niyu | Abhi and Niyu (66.4 L) | 2.7 L | 8.0 L | 0.04x subs | 0.3d | https://www.youtube.com/watch?v=h4gO_Jzrjc0 |
-| 2 | 🚨Chor Bazaar SECRET Market Network /  Economics of Chor Bazaar / Business Case Study / VR Facts | V R Facts In Telugu (18.2 L) | 6.1 L | 4.8 L | 0.33x subs | 1.3d | https://www.youtube.com/watch?v=ivYkg5kX7qg |
-| 3 | What Did Dunzo, Big Bazaar & Unacademy Get Wrong? / WTF is the Other Side of Entrepreneurship? | Nikhil Kamath (24.0 L) | 4.7 L | 3.4 L | 0.19x subs | 1.4d | https://www.youtube.com/watch?v=C4VIsUxa5lI |
-| 4 | How Gujarat's Money CONTROLS India?? / upGrad | upGrad (4.1 L) | 86.5K | 64.8K | 0.21x subs | 1.3d | https://www.youtube.com/watch?v=5Hd01vGt-xo |
-| 5 | Bank ने Scam समझ लिया😯10 दिन लगातार हर रोज आए 1 Crore? / Wali Rahmani Podcast Hindi, Ajay Ajmera | Ajmera Fashion - Synthetic Saree Manufacturer (9.6 L) | 58.2K | 40.5K | 0.06x subs | 1.4d | https://www.youtube.com/watch?v=mL-V_CiHFYM |
-| 6 | 😱One Short = ₹85,000? 💰My Complete Earning Breakdown❗️ YouTube Shorts Can Make You Money💵#ytshorts | Manasi Dumps 𐙚 (93.9K) | 20.1K | 13.8K | 0.21x subs | 1.5d | https://www.youtube.com/watch?v=ESqSsXdeCCE |
-| 7 | I Tried Selling AI Business Profile to Indian Markets  | Ram Goyal (62) | 13.8K | 8.0K | 222.32x subs | 1.7d | https://www.youtube.com/watch?v=baCROv3GEG0 |
-| 8 | एक ट्रक महीने में कितना कमाता है? ₹4 लाख की कमाई में मालिक को कितना बचता है? / Truck Business  | Dilkhush Toons (78) | 852 | 460 | 10.92x subs | 1.8d | https://www.youtube.com/watch?v=cshbVSqCz5s |
-| 9 | दूध डेयरी का मालिक महीने में कितना कमाता है? 😱 1000 लीटर दूध का पूरा हिसाब / Dairy Business Profit | Money Samjho (199) | 426 | 263 | 2.14x subs | 1.6d | https://www.youtube.com/watch?v=7UXcanOnc7g |
+| 1 | 2027 Can make India poor ? / Trade deals explained in Hindi/ Abhi and Niyu | Abhi and Niyu (66.4 L) | 3.9 L | 5.6 L | 0.06x subs | 0.7d | https://www.youtube.com/watch?v=h4gO_Jzrjc0 |
+| 2 | 🚨Chor Bazaar SECRET Market Network /  Economics of Chor Bazaar / Business Case Study / VR Facts | V R Facts In Telugu (18.2 L) | 6.5 L | 4.0 L | 0.36x subs | 1.7d | https://www.youtube.com/watch?v=ivYkg5kX7qg |
+| 3 | What Did Dunzo, Big Bazaar & Unacademy Get Wrong? / WTF is the Other Side of Entrepreneurship? | Nikhil Kamath (24.0 L) | 5.2 L | 3.0 L | 0.22x subs | 1.7d | https://www.youtube.com/watch?v=C4VIsUxa5lI |
+| 4 | Expressway Ne Highway Dhabaon Ko Kaise Barbaad Kiya? / Business Case Study | DocuVerse (788) | 4.2 L | 2.2 L | 528.64x subs | 1.9d | https://www.youtube.com/watch?v=TDEFgV86I04 |
+| 5 | How Gujarat's Money CONTROLS India?? / upGrad | upGrad (4.1 L) | 92.7K | 54.4K | 0.22x subs | 1.7d | https://www.youtube.com/watch?v=5Hd01vGt-xo |
+| 6 | Bank ने Scam समझ लिया😯10 दिन लगातार हर रोज आए 1 Crore? / Wali Rahmani Podcast Hindi, Ajay Ajmera | Ajmera Fashion - Synthetic Saree Manufacturer (9.6 L) | 77.8K | 43.0K | 0.08x subs | 1.8d | https://www.youtube.com/watch?v=mL-V_CiHFYM |
+| 7 | 😱One Short = ₹85,000? 💰My Complete Earning Breakdown❗️ YouTube Shorts Can Make You Money💵#ytshorts | Manasi Dumps 𐙚 (94.0K) | 21.2K | 11.6K | 0.23x subs | 1.8d | https://www.youtube.com/watch?v=ESqSsXdeCCE |
+| 8 | OLX Free Hai, Phir $992 Million Kaise? / OLX Business Model in Urdu | BizDecoded (104) | 4.1K | 2.4K | 39.17x subs | 1.7d | https://www.youtube.com/watch?v=pWfzSPZvwE8 |
+| 9 | दूध डेयरी का मालिक महीने में कितना कमाता है? 😱 1000 लीटर दूध का पूरा हिसाब / Dairy Business Profit | Money Samjho (199) | 433 | 217 | 2.18x subs | 2.0d | https://www.youtube.com/watch?v=7UXcanOnc7g |
 
 ---
 Queries: business case study hindi, business kaise kamata hai, owner kitna kamata hai, business model explained hindi, kitna profit hota hai business, startup business idea hindi, economics of business india, how does business make money india  
