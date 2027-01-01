@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:40:17.227814+00:00",
+ "updated": "2027-01-01T16:56:14.178240+00:00",
  "days": 10,
  "viral": [
   {
@@ -9,78 +9,98 @@
    "subs": 28000000,
    "url": "https://www.youtube.com/watch?v=vf4cqBHHmzY",
    "published": "2026-12-25",
-   "age_days": 6.8,
+   "age_days": 7.1,
    "minutes": 150.3,
-   "views": 9459311,
-   "views_per_day": 1399917,
-   "views_last_24h": 790137,
-   "outlier_x_subs": 0.34,
+   "views": 9814348,
+   "views_per_day": 1373956,
+   "views_last_24h": 941102,
+   "outlier_x_subs": 0.35,
    "x_channel_normal": null,
    "found_by": [
     "search: how does business make money india"
    ],
-   "viral_score": 1518909,
-   "rising_score": 857298
+   "viral_score": 1494177,
+   "rising_score": 1023448
   },
   {
    "id": "TDEFgV86I04",
    "title": "Expressway Ne Highway Dhabaon Ko Kaise Barbaad Kiya? | Business Case Study",
    "channel": "DocuVerse",
-   "subs": 958,
+   "subs": 1020,
    "url": "https://www.youtube.com/watch?v=TDEFgV86I04",
    "published": "2026-12-29",
-   "age_days": 2.9,
+   "age_days": 3.3,
    "minutes": 7.8,
-   "views": 582059,
-   "views_per_day": 201296,
-   "views_last_24h": 163801,
-   "outlier_x_subs": 607.58,
+   "views": 625167,
+   "views_per_day": 190737,
+   "views_last_24h": 136549,
+   "outlier_x_subs": 612.91,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 1207776,
-   "rising_score": 982806
+   "viral_score": 1144422,
+   "rising_score": 819294
+  },
+  {
+   "id": "86ywMdeotx4",
+   "title": "I Tried Selling AI to Cafes in India",
+   "channel": "Aryan",
+   "subs": 21400,
+   "url": "https://www.youtube.com/watch?v=86ywMdeotx4",
+   "published": "2026-12-26",
+   "age_days": 6.2,
+   "minutes": 12.8,
+   "views": 1098061,
+   "views_per_day": 176606,
+   "views_last_24h": null,
+   "outlier_x_subs": 51.31,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: how does business make money india"
+   ],
+   "viral_score": 1059636,
+   "rising_score": 0
   },
   {
    "id": "M2AKF6gAFQU",
    "title": "Every Way Black Money Turns White in India.",
    "channel": "mainstream money",
-   "subs": 6310,
+   "subs": 6640,
    "url": "https://www.youtube.com/watch?v=M2AKF6gAFQU",
    "published": "2026-12-27",
-   "age_days": 5.1,
+   "age_days": 5.5,
    "minutes": 25.1,
-   "views": 748492,
-   "views_per_day": 146043,
-   "views_last_24h": 45207,
-   "outlier_x_subs": 118.62,
+   "views": 774647,
+   "views_per_day": 140558,
+   "views_last_24h": 56910,
+   "outlier_x_subs": 116.66,
    "x_channel_normal": null,
    "found_by": [
     "search: how does business make money india"
    ],
-   "viral_score": 876258,
-   "rising_score": 271242
+   "viral_score": 843348,
+   "rising_score": 341460
   },
   {
    "id": "CTFJww-3_q8",
    "title": "DEFENDER वही, ENGINE वही! फिर दाम कैसे गिर गया?",
    "channel": "The Rupee Story",
-   "subs": 4160,
+   "subs": 4200,
    "url": "https://www.youtube.com/watch?v=CTFJww-3_q8",
    "published": "2026-12-26",
-   "age_days": 5.6,
+   "age_days": 6.0,
    "minutes": 17.3,
-   "views": 820600,
-   "views_per_day": 145706,
-   "views_last_24h": 41540,
-   "outlier_x_subs": 197.26,
+   "views": 837140,
+   "views_per_day": 139107,
+   "views_last_24h": 45732,
+   "outlier_x_subs": 199.32,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india"
    ],
-   "viral_score": 874236,
-   "rising_score": 249240
+   "viral_score": 834642,
+   "rising_score": 274392
   },
   {
    "id": "JT1p6TGGCVE",
@@ -89,38 +109,39 @@
    "subs": 20100,
    "url": "https://www.youtube.com/watch?v=JT1p6TGGCVE",
    "published": "2026-12-24",
-   "age_days": 7.9,
+   "age_days": 8.3,
    "minutes": 18.9,
-   "views": 1126887,
-   "views_per_day": 142203,
-   "views_last_24h": 26053,
-   "outlier_x_subs": 56.06,
+   "views": 1134997,
+   "views_per_day": 136573,
+   "views_last_24h": 22804,
+   "outlier_x_subs": 56.47,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 853218,
-   "rising_score": 156318
+   "viral_score": 819438,
+   "rising_score": 136824
   },
   {
    "id": "qeY0mVQUX_0",
    "title": "How Empty Land Pays ₹1.8 Lakh Every Month | Business Case Study",
    "channel": "Hidden Fronts",
-   "subs": 590,
+   "subs": 609,
    "url": "https://www.youtube.com/watch?v=qeY0mVQUX_0",
    "published": "2026-12-27",
-   "age_days": 5.0,
+   "age_days": 5.4,
    "minutes": 15.6,
-   "views": 531448,
-   "views_per_day": 107008,
-   "views_last_24h": 36888,
-   "outlier_x_subs": 900.76,
+   "views": 546006,
+   "views_per_day": 102009,
+   "views_last_24h": 35427,
+   "outlier_x_subs": 896.56,
    "x_channel_normal": null,
    "found_by": [
-    "search: business case study hindi"
+    "search: business case study hindi",
+    "search: kitna profit hota hai business"
    ],
-   "viral_score": 642048,
-   "rising_score": 221328
+   "viral_score": 612054,
+   "rising_score": 212562
   },
   {
    "id": "p02pJRXU2Zo",
@@ -129,61 +150,38 @@
    "subs": 20100,
    "url": "https://www.youtube.com/watch?v=p02pJRXU2Zo",
    "published": "2026-12-27",
-   "age_days": 5.0,
+   "age_days": 5.4,
    "minutes": 19.9,
-   "views": 488490,
-   "views_per_day": 98011,
-   "views_last_24h": 83689,
-   "outlier_x_subs": 24.3,
+   "views": 518178,
+   "views_per_day": 96493,
+   "views_last_24h": 91325,
+   "outlier_x_subs": 25.78,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 588066,
-   "rising_score": 502134
+   "viral_score": 578958,
+   "rising_score": 547950
   },
   {
    "id": "6TiQOy-dupE",
    "title": "धान की पराली से प्लेट बनाओ!  | मशीन की असली कीमत, खर्च और मुनाफा | Paper Plate Business",
    "channel": "AgroMoney Mindset",
-   "subs": 38400,
+   "subs": 38500,
    "url": "https://www.youtube.com/watch?v=6TiQOy-dupE",
    "published": "2026-12-24",
-   "age_days": 7.8,
+   "age_days": 8.2,
    "minutes": 12.3,
-   "views": 697925,
-   "views_per_day": 89102,
-   "views_last_24h": 26580,
-   "outlier_x_subs": 18.18,
+   "views": 710837,
+   "views_per_day": 86487,
+   "views_last_24h": 31053,
+   "outlier_x_subs": 18.46,
    "x_channel_normal": null,
    "found_by": [
     "search: kitna profit hota hai business"
    ],
-   "viral_score": 494070,
-   "rising_score": 147386
-  },
-  {
-   "id": "l6ZM3wkBBCU",
-   "title": "Marriage Garden Ka Malik Itna Cash Kaise Chhapta Hai? (Asli Hisaab)",
-   "channel": "Ajay Tyagi",
-   "subs": 1360,
-   "url": "https://www.youtube.com/watch?v=l6ZM3wkBBCU",
-   "published": "2026-12-22",
-   "age_days": 9.7,
-   "minutes": 13.1,
-   "views": 656946,
-   "views_per_day": 67663,
-   "views_last_24h": 30220,
-   "outlier_x_subs": 483.05,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi",
-    "search: economics of business india",
-    "search: how does business make money india",
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 405978,
-   "rising_score": 181320
+   "viral_score": 485624,
+   "rising_score": 174362
   },
   {
    "id": "h4gO_Jzrjc0",
@@ -192,38 +190,78 @@
    "subs": 6640000,
    "url": "https://www.youtube.com/watch?v=h4gO_Jzrjc0",
    "published": "2026-12-30",
-   "age_days": 1.7,
+   "age_days": 2.1,
    "minutes": 22.2,
-   "views": 642968,
-   "views_per_day": 374834,
-   "views_last_24h": 247198,
+   "views": 694198,
+   "views_per_day": 330348,
+   "views_last_24h": 186106,
    "outlier_x_subs": 0.1,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india"
    ],
-   "viral_score": 384204,
-   "rising_score": 253377
+   "viral_score": 338606,
+   "rising_score": 190758
   },
   {
    "id": "a8pu04ZkMIo",
    "title": "A ₹2 Crore Khakhra Business at 19? Ashneer Grover Has Questions",
    "channel": "Mesa School of Business",
-   "subs": 42900,
+   "subs": 43000,
    "url": "https://www.youtube.com/watch?v=a8pu04ZkMIo",
    "published": "2026-12-24",
-   "age_days": 8.0,
+   "age_days": 8.4,
    "minutes": 13.5,
-   "views": 579132,
-   "views_per_day": 71955,
-   "views_last_24h": 14601,
-   "outlier_x_subs": 13.5,
+   "views": 585811,
+   "views_per_day": 69453,
+   "views_last_24h": 14784,
+   "outlier_x_subs": 13.62,
    "x_channel_normal": null,
    "found_by": [
     "search: how does business make money india"
    ],
-   "viral_score": 314803,
-   "rising_score": 63879
+   "viral_score": 305940,
+   "rising_score": 65123
+  },
+  {
+   "id": "xqFVTDWK0Mg",
+   "title": "🥔 एक बोरी आलू से आलू पाउडर बनाकर महीने का ₹6 लाख कमाओ? 🤑 | Potato Powder Business Idea",
+   "channel": "Babu bhaiya growth ",
+   "subs": 999,
+   "url": "https://www.youtube.com/watch?v=xqFVTDWK0Mg",
+   "published": "2026-12-31",
+   "age_days": 1.1,
+   "minutes": 16.1,
+   "views": 54579,
+   "views_per_day": 48139,
+   "views_last_24h": 48139,
+   "outlier_x_subs": 54.63,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 288834,
+   "rising_score": 288834
+  },
+  {
+   "id": "C4VIsUxa5lI",
+   "title": "What Did Dunzo, Big Bazaar & Unacademy Get Wrong? | WTF is the Other Side of Entrepreneurship?",
+   "channel": "Nikhil Kamath",
+   "subs": 2400000,
+   "url": "https://www.youtube.com/watch?v=C4VIsUxa5lI",
+   "published": "2026-12-29",
+   "age_days": 3.1,
+   "minutes": 151.2,
+   "views": 830231,
+   "views_per_day": 264140,
+   "views_last_24h": 231867,
+   "outlier_x_subs": 0.35,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: how does business make money india"
+   ],
+   "viral_score": 287252,
+   "rising_score": 252155
   },
   {
    "id": "ivYkg5kX7qg",
@@ -232,18 +270,18 @@
    "subs": 1820000,
    "url": "https://www.youtube.com/watch?v=ivYkg5kX7qg",
    "published": "2026-12-29",
-   "age_days": 2.7,
+   "age_days": 3.0,
    "minutes": 16.9,
-   "views": 752502,
-   "views_per_day": 282769,
-   "views_last_24h": 99301,
-   "outlier_x_subs": 0.41,
+   "views": 777899,
+   "views_per_day": 255278,
+   "views_last_24h": 82168,
+   "outlier_x_subs": 0.43,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india"
    ],
-   "viral_score": 311752,
-   "rising_score": 109479
+   "viral_score": 282720,
+   "rising_score": 91001
   },
   {
    "id": "dkHo0OsCqnM",
@@ -252,78 +290,78 @@
    "subs": 11500,
    "url": "https://www.youtube.com/watch?v=dkHo0OsCqnM",
    "published": "2026-12-26",
-   "age_days": 5.7,
+   "age_days": 6.1,
    "minutes": 17.3,
-   "views": 279525,
-   "views_per_day": 48792,
-   "views_last_24h": 4423,
-   "outlier_x_subs": 24.31,
+   "views": 282770,
+   "views_per_day": 46242,
+   "views_last_24h": 6691,
+   "outlier_x_subs": 24.59,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 292752,
-   "rising_score": 26538
+   "viral_score": 277452,
+   "rising_score": 40146
   },
   {
-   "id": "C4VIsUxa5lI",
-   "title": "What Did Dunzo, Big Bazaar & Unacademy Get Wrong? | WTF is the Other Side of Entrepreneurship?",
-   "channel": "Nikhil Kamath",
-   "subs": 2400000,
-   "url": "https://www.youtube.com/watch?v=C4VIsUxa5lI",
-   "published": "2026-12-29",
-   "age_days": 2.8,
-   "minutes": 151.2,
-   "views": 728318,
-   "views_per_day": 264164,
-   "views_last_24h": 209374,
-   "outlier_x_subs": 0.3,
+   "id": "mHrVmcn_VFg",
+   "title": "हारने वाली Team भी करोड़ों कैसे कमाती है? 😱 | IPL 2027 Business Model",
+   "channel": "Asli Hisaab 2D",
+   "subs": 1820,
+   "url": "https://www.youtube.com/watch?v=mHrVmcn_VFg",
+   "published": "2026-12-23",
+   "age_days": 9.1,
+   "minutes": 14.0,
+   "views": 363961,
+   "views_per_day": 39978,
+   "views_last_24h": null,
+   "outlier_x_subs": 199.98,
    "x_channel_normal": null,
    "found_by": [
-    "search: how does business make money india"
+    "search: kitna profit hota hai business"
    ],
-   "viral_score": 283976,
-   "rising_score": 225077
+   "viral_score": 239868,
+   "rising_score": 0
   },
   {
-   "id": "EOikDa1Yuho",
-   "title": "Peyush Bansal On Startup, IPO, Business, Money & India | Lenskart | FO604 Raj Shamani",
-   "channel": "Raj Shamani",
-   "subs": 23900000,
-   "url": "https://www.youtube.com/watch?v=EOikDa1Yuho",
-   "published": "2026-12-22",
-   "age_days": 9.7,
-   "minutes": 249.0,
-   "views": 2567276,
-   "views_per_day": 265722,
-   "views_last_24h": 46023,
-   "outlier_x_subs": 0.11,
+   "id": "U9Ct9ZoT5yc",
+   "title": "एक कबाड़ी ने ₹3 करोड़ लगाकर रेलवे की 'कबाड़ ट्रेन और पुरानी पटरियाँ' क्यों ख़रीदीं? | #docomentry  ",
+   "channel": "Rupee Files $",
+   "subs": 2330,
+   "url": "https://www.youtube.com/watch?v=U9Ct9ZoT5yc",
+   "published": "2026-12-25",
+   "age_days": 7.5,
+   "minutes": 9.5,
+   "views": 297840,
+   "views_per_day": 39884,
+   "views_last_24h": 54561,
+   "outlier_x_subs": 127.83,
    "x_channel_normal": null,
    "found_by": [
-    "search: how does business make money india"
+    "search: business case study hindi"
    ],
-   "viral_score": 273029,
-   "rising_score": 47288
+   "viral_score": 239304,
+   "rising_score": 327366
   },
   {
    "id": "DPxj9I9dDh8",
    "title": "जितने डॉलर उधार लिए, वो कहाँ गए? अब आगे क्या? India external debt, India dollar debt, foreign debt",
    "channel": "Vijay Sardana INSIGHTS",
-   "subs": 763000,
+   "subs": 764000,
    "url": "https://www.youtube.com/watch?v=DPxj9I9dDh8",
    "published": "2026-12-30",
-   "age_days": 2.0,
+   "age_days": 2.4,
    "minutes": 15.9,
-   "views": 467442,
-   "views_per_day": 228163,
-   "views_last_24h": 73327,
-   "outlier_x_subs": 0.61,
+   "views": 488532,
+   "views_per_day": 200646,
+   "views_last_24h": 66150,
+   "outlier_x_subs": 0.64,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india"
    ],
-   "viral_score": 262957,
-   "rising_score": 84509
+   "viral_score": 232749,
+   "rising_score": 76734
   },
   {
    "id": "Fy2NarJ0Dgc",
@@ -332,58 +370,18 @@
    "subs": 1820,
    "url": "https://www.youtube.com/watch?v=Fy2NarJ0Dgc",
    "published": "2026-12-28",
-   "age_days": 3.8,
+   "age_days": 4.2,
    "minutes": 25.0,
-   "views": 151428,
-   "views_per_day": 39647,
-   "views_last_24h": 593,
-   "outlier_x_subs": 83.2,
+   "views": 151580,
+   "views_per_day": 36044,
+   "views_last_24h": 450,
+   "outlier_x_subs": 83.29,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india"
    ],
-   "viral_score": 237882,
-   "rising_score": 3558
-  },
-  {
-   "id": "s2nXJ9pmb64",
-   "title": "The Trillion-Dollar Secret Behind Anant Ambani's Vantara | What's Really Going On?",
-   "channel": "Money Mechanism ",
-   "subs": 19400,
-   "url": "https://www.youtube.com/watch?v=s2nXJ9pmb64",
-   "published": "2026-12-22",
-   "age_days": 9.7,
-   "minutes": 13.3,
-   "views": 385398,
-   "views_per_day": 39812,
-   "views_last_24h": 12428,
-   "outlier_x_subs": 19.87,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 237578,
-   "rising_score": 74164
-  },
-  {
-   "id": "U9Ct9ZoT5yc",
-   "title": "एक कबाड़ी ने ₹3 करोड़ लगाकर रेलवे की 'कबाड़ ट्रेन और पुरानी पटरियाँ' क्यों ख़रीदीं? | #docomentry  ",
-   "channel": "Rupee Files $",
-   "subs": 2310,
-   "url": "https://www.youtube.com/watch?v=U9Ct9ZoT5yc",
-   "published": "2026-12-25",
-   "age_days": 7.1,
-   "minutes": 9.5,
-   "views": 275432,
-   "views_per_day": 38895,
-   "views_last_24h": 56025,
-   "outlier_x_subs": 119.23,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 233370,
-   "rising_score": 336150
+   "viral_score": 216264,
+   "rising_score": 2700
   },
   {
    "id": "uTgmRoWRjvs",
@@ -392,98 +390,118 @@
    "subs": 301000,
    "url": "https://www.youtube.com/watch?v=uTgmRoWRjvs",
    "published": "2026-12-30",
-   "age_days": 1.7,
+   "age_days": 2.1,
    "minutes": 11.5,
-   "views": 281298,
-   "views_per_day": 163130,
-   "views_last_24h": 259408,
-   "outlier_x_subs": 0.93,
+   "views": 317359,
+   "views_per_day": 150374,
+   "views_last_24h": 195695,
+   "outlier_x_subs": 1.05,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 201057,
-   "rising_score": 319720
+   "viral_score": 189847,
+   "rising_score": 247064
   },
   {
    "id": "UsPsAYn0es4",
    "title": "1 बार ख़रीदो, 100 बार कमाओ! 💰 किराए पर देने वाले 7 धंधे | Rental Business Ideas in Hindi",
    "channel": "NukkadMunafa",
-   "subs": 2200,
+   "subs": 2220,
    "url": "https://www.youtube.com/watch?v=UsPsAYn0es4",
    "published": "2026-12-24",
-   "age_days": 7.8,
+   "age_days": 8.2,
    "minutes": 13.6,
-   "views": 246406,
-   "views_per_day": 31693,
-   "views_last_24h": 1476,
-   "outlier_x_subs": 112.0,
+   "views": 246962,
+   "views_per_day": 30262,
+   "views_last_24h": 1365,
+   "outlier_x_subs": 111.24,
    "x_channel_normal": null,
    "found_by": [
     "search: kitna profit hota hai business"
    ],
-   "viral_score": 190158,
-   "rising_score": 8856
-  },
-  {
-   "id": "FUjmhXKVpMI",
-   "title": "Why India's Billionaires Are Buying British Cricket Teams",
-   "channel": "Vick Explains",
-   "subs": 785,
-   "url": "https://www.youtube.com/watch?v=FUjmhXKVpMI",
-   "published": "2026-12-22",
-   "age_days": 9.6,
-   "minutes": 19.6,
-   "views": 291762,
-   "views_per_day": 30308,
-   "views_last_24h": 12449,
-   "outlier_x_subs": 371.67,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 181848,
-   "rising_score": 74694
+   "viral_score": 181572,
+   "rising_score": 8190
   },
   {
    "id": "bW8pyKVDvJA",
    "title": "फ़्री अनाज बाँटकर राशन डीलर पैसा कैसे कमाता है? | Ration Dealer Commission & Income",
    "channel": "Ram Explains Business",
-   "subs": 1870,
+   "subs": 1890,
    "url": "https://www.youtube.com/watch?v=bW8pyKVDvJA",
    "published": "2026-12-23",
-   "age_days": 8.8,
+   "age_days": 9.2,
    "minutes": 14.6,
-   "views": 259739,
-   "views_per_day": 29525,
-   "views_last_24h": 28466,
-   "outlier_x_subs": 138.9,
+   "views": 268521,
+   "views_per_day": 29240,
+   "views_last_24h": 22471,
+   "outlier_x_subs": 142.07,
    "x_channel_normal": null,
    "found_by": [
     "search: business kaise kamata hai"
    ],
-   "viral_score": 177150,
-   "rising_score": 170796
+   "viral_score": 175440,
+   "rising_score": 134826
   },
   {
    "id": "GVxE7Uno8WA",
    "title": "Volkswagen का Double Game! 😱 Virtus vs Slavia | BUSINESS CASE STUDY",
    "channel": "Charchit Pathak Finance",
-   "subs": 7630,
+   "subs": 7690,
    "url": "https://www.youtube.com/watch?v=GVxE7Uno8WA",
    "published": "2026-12-26",
-   "age_days": 5.8,
+   "age_days": 6.2,
    "minutes": 17.2,
-   "views": 168955,
-   "views_per_day": 29136,
-   "views_last_24h": 8725,
-   "outlier_x_subs": 22.14,
+   "views": 171470,
+   "views_per_day": 27724,
+   "views_last_24h": 8463,
+   "outlier_x_subs": 22.3,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 174816,
-   "rising_score": 52350
+   "viral_score": 166344,
+   "rising_score": 50778
+  },
+  {
+   "id": "M330iFcwXCo",
+   "title": "दूध ₹55 में बेचें या पनीर ₹400 में? | Paneer Business का असली हिसाब",
+   "channel": "Ram Explains Business",
+   "subs": 1890,
+   "url": "https://www.youtube.com/watch?v=M330iFcwXCo",
+   "published": "2026-12-26",
+   "age_days": 6.1,
+   "minutes": 12.3,
+   "views": 168456,
+   "views_per_day": 27458,
+   "views_last_24h": 15409,
+   "outlier_x_subs": 89.13,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 164748,
+   "rising_score": 92454
+  },
+  {
+   "id": "I5dYFhOJU_E",
+   "title": "Bolero Pickup में 1 गलत Body लगवाकर मालिक कैसे डूबता है? | 5 Body का सामान और असली कमाई",
+   "channel": "ProfitMantra",
+   "subs": 2140,
+   "url": "https://www.youtube.com/watch?v=I5dYFhOJU_E",
+   "published": "2026-12-28",
+   "age_days": 4.5,
+   "minutes": 8.1,
+   "views": 112891,
+   "views_per_day": 25271,
+   "views_last_24h": null,
+   "outlier_x_subs": 52.75,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 151626,
+   "rising_score": 0
   },
   {
    "id": "Mj33pv87Ngo",
@@ -492,38 +510,38 @@
    "subs": 6520000,
    "url": "https://www.youtube.com/watch?v=Mj33pv87Ngo",
    "published": "2026-12-29",
-   "age_days": 2.9,
+   "age_days": 3.3,
    "minutes": 530.3,
-   "views": 477339,
-   "views_per_day": 166133,
-   "views_last_24h": null,
+   "views": 477867,
+   "views_per_day": 146616,
+   "views_last_24h": 1367,
    "outlier_x_subs": 0.07,
    "x_channel_normal": null,
    "found_by": [
     "search: kitna profit hota hai business"
    ],
-   "viral_score": 169040,
-   "rising_score": 0
+   "viral_score": 149181,
+   "rising_score": 1390
   },
   {
-   "id": "M330iFcwXCo",
-   "title": "दूध ₹55 में बेचें या पनीर ₹400 में? | Paneer Business का असली हिसाब",
-   "channel": "Ram Explains Business",
-   "subs": 1870,
-   "url": "https://www.youtube.com/watch?v=M330iFcwXCo",
-   "published": "2026-12-26",
-   "age_days": 5.7,
-   "minutes": 12.3,
-   "views": 160782,
-   "views_per_day": 27967,
-   "views_last_24h": 14203,
-   "outlier_x_subs": 85.98,
+   "id": "voIkEghb36c",
+   "title": "सिर्फ ₹7 रुपये लगाओ 😱 रोज ₹1500 कमाओ | आलू बेचने का जबरदस्त Business Idea | Potato Business 2027",
+   "channel": "Deepu business idea 2.0",
+   "subs": 1130,
+   "url": "https://www.youtube.com/watch?v=voIkEghb36c",
+   "published": "2026-12-27",
+   "age_days": 5.2,
+   "minutes": 12.8,
+   "views": 122973,
+   "views_per_day": 23575,
+   "views_last_24h": 19347,
+   "outlier_x_subs": 108.83,
    "x_channel_normal": null,
    "found_by": [
     "search: kitna profit hota hai business"
    ],
-   "viral_score": 167802,
-   "rising_score": 85218
+   "viral_score": 141450,
+   "rising_score": 116082
   },
   {
    "id": "5lZuxn6CgUY",
@@ -532,59 +550,19 @@
    "subs": 6520000,
    "url": "https://www.youtube.com/watch?v=5lZuxn6CgUY",
    "published": "2026-12-28",
-   "age_days": 3.9,
+   "age_days": 4.3,
    "minutes": 532.0,
-   "views": 583303,
-   "views_per_day": 150530,
-   "views_last_24h": 983,
+   "views": 583551,
+   "views_per_day": 136949,
+   "views_last_24h": 890,
    "outlier_x_subs": 0.09,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india",
     "search: kitna profit hota hai business"
    ],
-   "viral_score": 153916,
-   "rising_score": 1005
-  },
-  {
-   "id": "voIkEghb36c",
-   "title": "सिर्फ ₹7 रुपये लगाओ 😱 रोज ₹1500 कमाओ | आलू बेचने का जबरदस्त Business Idea | Potato Business 2027",
-   "channel": "Deepu business idea 2.0",
-   "subs": 1060,
-   "url": "https://www.youtube.com/watch?v=voIkEghb36c",
-   "published": "2026-12-27",
-   "age_days": 4.8,
-   "minutes": 12.8,
-   "views": 113934,
-   "views_per_day": 23588,
-   "views_last_24h": 19902,
-   "outlier_x_subs": 107.48,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 141528,
-   "rising_score": 119412
-  },
-  {
-   "id": "GLMNig969FM",
-   "title": "आख़िर Goa को बर्बाद कौन कर रहा है ? | The Dark Reality Of Goa Tourism | Business Case Study",
-   "channel": "Wealth Doc",
-   "subs": 132,
-   "url": "https://www.youtube.com/watch?v=GLMNig969FM",
-   "published": "2026-12-28",
-   "age_days": 3.6,
-   "minutes": 21.1,
-   "views": 83035,
-   "views_per_day": 23379,
-   "views_last_24h": 13225,
-   "outlier_x_subs": 629.05,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 140274,
-   "rising_score": 79350
+   "viral_score": 140030,
+   "rising_score": 910
   },
   {
    "id": "nzZpubTCXZQ",
@@ -593,41 +571,41 @@
    "subs": 7210000,
    "url": "https://www.youtube.com/watch?v=nzZpubTCXZQ",
    "published": "2026-12-26",
-   "age_days": 5.7,
+   "age_days": 6.1,
    "minutes": 35.1,
-   "views": 779108,
-   "views_per_day": 136317,
-   "views_last_24h": 41163,
+   "views": 798369,
+   "views_per_day": 130848,
+   "views_last_24h": 44854,
    "outlier_x_subs": 0.11,
    "x_channel_normal": null,
    "found_by": [
     "search: how does business make money india"
    ],
-   "viral_score": 140065,
-   "rising_score": 42294
+   "viral_score": 134446,
+   "rising_score": 46087
+  },
+  {
+   "id": "NM0T8m7FY_s",
+   "title": "Surmai Fish Aakhir Itni Mehengi Kyun? | Why Is Kingfish So Expensive in India? | TAB SE AB",
+   "channel": "TAB SE AB",
+   "subs": 686,
+   "url": "https://www.youtube.com/watch?v=NM0T8m7FY_s",
+   "published": "2026-12-28",
+   "age_days": 4.5,
+   "minutes": 12.0,
+   "views": 100112,
+   "views_per_day": 22187,
+   "views_last_24h": null,
+   "outlier_x_subs": 145.94,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 133122,
+   "rising_score": 0
   }
  ],
  "rising": [
-  {
-   "id": "TDEFgV86I04",
-   "title": "Expressway Ne Highway Dhabaon Ko Kaise Barbaad Kiya? | Business Case Study",
-   "channel": "DocuVerse",
-   "subs": 958,
-   "url": "https://www.youtube.com/watch?v=TDEFgV86I04",
-   "published": "2026-12-29",
-   "age_days": 2.9,
-   "minutes": 7.8,
-   "views": 582059,
-   "views_per_day": 201296,
-   "views_last_24h": 163801,
-   "outlier_x_subs": 607.58,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 1207776,
-   "rising_score": 982806
-  },
   {
    "id": "vf4cqBHHmzY",
    "title": "The Big Bull Crime Suspense Hindi Movie | Abhishek Bachchan, Ileana D'Cruz, Nikita, Mahesh Manjrekar",
@@ -635,18 +613,38 @@
    "subs": 28000000,
    "url": "https://www.youtube.com/watch?v=vf4cqBHHmzY",
    "published": "2026-12-25",
-   "age_days": 6.8,
+   "age_days": 7.1,
    "minutes": 150.3,
-   "views": 9459311,
-   "views_per_day": 1399917,
-   "views_last_24h": 790137,
-   "outlier_x_subs": 0.34,
+   "views": 9814348,
+   "views_per_day": 1373956,
+   "views_last_24h": 941102,
+   "outlier_x_subs": 0.35,
    "x_channel_normal": null,
    "found_by": [
     "search: how does business make money india"
    ],
-   "viral_score": 1518909,
-   "rising_score": 857298
+   "viral_score": 1494177,
+   "rising_score": 1023448
+  },
+  {
+   "id": "TDEFgV86I04",
+   "title": "Expressway Ne Highway Dhabaon Ko Kaise Barbaad Kiya? | Business Case Study",
+   "channel": "DocuVerse",
+   "subs": 1020,
+   "url": "https://www.youtube.com/watch?v=TDEFgV86I04",
+   "published": "2026-12-29",
+   "age_days": 3.3,
+   "minutes": 7.8,
+   "views": 625167,
+   "views_per_day": 190737,
+   "views_last_24h": 136549,
+   "outlier_x_subs": 612.91,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 1144422,
+   "rising_score": 819294
   },
   {
    "id": "p02pJRXU2Zo",
@@ -655,118 +653,98 @@
    "subs": 20100,
    "url": "https://www.youtube.com/watch?v=p02pJRXU2Zo",
    "published": "2026-12-27",
-   "age_days": 5.0,
+   "age_days": 5.4,
    "minutes": 19.9,
-   "views": 488490,
-   "views_per_day": 98011,
-   "views_last_24h": 83689,
-   "outlier_x_subs": 24.3,
+   "views": 518178,
+   "views_per_day": 96493,
+   "views_last_24h": 91325,
+   "outlier_x_subs": 25.78,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 588066,
-   "rising_score": 502134
-  },
-  {
-   "id": "U9Ct9ZoT5yc",
-   "title": "एक कबाड़ी ने ₹3 करोड़ लगाकर रेलवे की 'कबाड़ ट्रेन और पुरानी पटरियाँ' क्यों ख़रीदीं? | #docomentry  ",
-   "channel": "Rupee Files $",
-   "subs": 2310,
-   "url": "https://www.youtube.com/watch?v=U9Ct9ZoT5yc",
-   "published": "2026-12-25",
-   "age_days": 7.1,
-   "minutes": 9.5,
-   "views": 275432,
-   "views_per_day": 38895,
-   "views_last_24h": 56025,
-   "outlier_x_subs": 119.23,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 233370,
-   "rising_score": 336150
-  },
-  {
-   "id": "uTgmRoWRjvs",
-   "title": "क्यों बंद हुआ 9X ?  The Dark Reality Behind India's Lost TV Channel | Business Case Study",
-   "channel": "Rajnikant Sharma",
-   "subs": 301000,
-   "url": "https://www.youtube.com/watch?v=uTgmRoWRjvs",
-   "published": "2026-12-30",
-   "age_days": 1.7,
-   "minutes": 11.5,
-   "views": 281298,
-   "views_per_day": 163130,
-   "views_last_24h": 259408,
-   "outlier_x_subs": 0.93,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 201057,
-   "rising_score": 319720
+   "viral_score": 578958,
+   "rising_score": 547950
   },
   {
    "id": "M2AKF6gAFQU",
    "title": "Every Way Black Money Turns White in India.",
    "channel": "mainstream money",
-   "subs": 6310,
+   "subs": 6640,
    "url": "https://www.youtube.com/watch?v=M2AKF6gAFQU",
    "published": "2026-12-27",
-   "age_days": 5.1,
+   "age_days": 5.5,
    "minutes": 25.1,
-   "views": 748492,
-   "views_per_day": 146043,
-   "views_last_24h": 45207,
-   "outlier_x_subs": 118.62,
+   "views": 774647,
+   "views_per_day": 140558,
+   "views_last_24h": 56910,
+   "outlier_x_subs": 116.66,
    "x_channel_normal": null,
    "found_by": [
     "search: how does business make money india"
    ],
-   "viral_score": 876258,
-   "rising_score": 271242
+   "viral_score": 843348,
+   "rising_score": 341460
   },
   {
-   "id": "h4gO_Jzrjc0",
-   "title": "2027 Can make India poor ? | Trade deals explained in Hindi| Abhi and Niyu",
-   "channel": "Abhi and Niyu",
-   "subs": 6640000,
-   "url": "https://www.youtube.com/watch?v=h4gO_Jzrjc0",
-   "published": "2026-12-30",
-   "age_days": 1.7,
-   "minutes": 22.2,
-   "views": 642968,
-   "views_per_day": 374834,
-   "views_last_24h": 247198,
-   "outlier_x_subs": 0.1,
+   "id": "U9Ct9ZoT5yc",
+   "title": "एक कबाड़ी ने ₹3 करोड़ लगाकर रेलवे की 'कबाड़ ट्रेन और पुरानी पटरियाँ' क्यों ख़रीदीं? | #docomentry  ",
+   "channel": "Rupee Files $",
+   "subs": 2330,
+   "url": "https://www.youtube.com/watch?v=U9Ct9ZoT5yc",
+   "published": "2026-12-25",
+   "age_days": 7.5,
+   "minutes": 9.5,
+   "views": 297840,
+   "views_per_day": 39884,
+   "views_last_24h": 54561,
+   "outlier_x_subs": 127.83,
    "x_channel_normal": null,
    "found_by": [
-    "search: economics of business india"
+    "search: business case study hindi"
    ],
-   "viral_score": 384204,
-   "rising_score": 253377
+   "viral_score": 239304,
+   "rising_score": 327366
+  },
+  {
+   "id": "xqFVTDWK0Mg",
+   "title": "🥔 एक बोरी आलू से आलू पाउडर बनाकर महीने का ₹6 लाख कमाओ? 🤑 | Potato Powder Business Idea",
+   "channel": "Babu bhaiya growth ",
+   "subs": 999,
+   "url": "https://www.youtube.com/watch?v=xqFVTDWK0Mg",
+   "published": "2026-12-31",
+   "age_days": 1.1,
+   "minutes": 16.1,
+   "views": 54579,
+   "views_per_day": 48139,
+   "views_last_24h": 48139,
+   "outlier_x_subs": 54.63,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 288834,
+   "rising_score": 288834
   },
   {
    "id": "CTFJww-3_q8",
    "title": "DEFENDER वही, ENGINE वही! फिर दाम कैसे गिर गया?",
    "channel": "The Rupee Story",
-   "subs": 4160,
+   "subs": 4200,
    "url": "https://www.youtube.com/watch?v=CTFJww-3_q8",
    "published": "2026-12-26",
-   "age_days": 5.6,
+   "age_days": 6.0,
    "minutes": 17.3,
-   "views": 820600,
-   "views_per_day": 145706,
-   "views_last_24h": 41540,
-   "outlier_x_subs": 197.26,
+   "views": 837140,
+   "views_per_day": 139107,
+   "views_last_24h": 45732,
+   "outlier_x_subs": 199.32,
    "x_channel_normal": null,
    "found_by": [
     "search: economics of business india"
    ],
-   "viral_score": 874236,
-   "rising_score": 249240
+   "viral_score": 834642,
+   "rising_score": 274392
   },
   {
    "id": "C4VIsUxa5lI",
@@ -775,483 +753,18 @@
    "subs": 2400000,
    "url": "https://www.youtube.com/watch?v=C4VIsUxa5lI",
    "published": "2026-12-29",
-   "age_days": 2.8,
+   "age_days": 3.1,
    "minutes": 151.2,
-   "views": 728318,
-   "views_per_day": 264164,
-   "views_last_24h": 209374,
-   "outlier_x_subs": 0.3,
+   "views": 830231,
+   "views_per_day": 264140,
+   "views_last_24h": 231867,
+   "outlier_x_subs": 0.35,
    "x_channel_normal": null,
    "found_by": [
     "search: how does business make money india"
    ],
-   "viral_score": 283976,
-   "rising_score": 225077
-  },
-  {
-   "id": "qeY0mVQUX_0",
-   "title": "How Empty Land Pays ₹1.8 Lakh Every Month | Business Case Study",
-   "channel": "Hidden Fronts",
-   "subs": 590,
-   "url": "https://www.youtube.com/watch?v=qeY0mVQUX_0",
-   "published": "2026-12-27",
-   "age_days": 5.0,
-   "minutes": 15.6,
-   "views": 531448,
-   "views_per_day": 107008,
-   "views_last_24h": 36888,
-   "outlier_x_subs": 900.76,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 642048,
-   "rising_score": 221328
-  },
-  {
-   "id": "l6ZM3wkBBCU",
-   "title": "Marriage Garden Ka Malik Itna Cash Kaise Chhapta Hai? (Asli Hisaab)",
-   "channel": "Ajay Tyagi",
-   "subs": 1360,
-   "url": "https://www.youtube.com/watch?v=l6ZM3wkBBCU",
-   "published": "2026-12-22",
-   "age_days": 9.7,
-   "minutes": 13.1,
-   "views": 656946,
-   "views_per_day": 67663,
-   "views_last_24h": 30220,
-   "outlier_x_subs": 483.05,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi",
-    "search: economics of business india",
-    "search: how does business make money india",
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 405978,
-   "rising_score": 181320
-  },
-  {
-   "id": "bW8pyKVDvJA",
-   "title": "फ़्री अनाज बाँटकर राशन डीलर पैसा कैसे कमाता है? | Ration Dealer Commission & Income",
-   "channel": "Ram Explains Business",
-   "subs": 1870,
-   "url": "https://www.youtube.com/watch?v=bW8pyKVDvJA",
-   "published": "2026-12-23",
-   "age_days": 8.8,
-   "minutes": 14.6,
-   "views": 259739,
-   "views_per_day": 29525,
-   "views_last_24h": 28466,
-   "outlier_x_subs": 138.9,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business kaise kamata hai"
-   ],
-   "viral_score": 177150,
-   "rising_score": 170796
-  },
-  {
-   "id": "3M5CFPoKW2g",
-   "title": "How JioHotstar Changed the Economics of Indian Streaming Forever",
-   "channel": "Vick Explains",
-   "subs": 785,
-   "url": "https://www.youtube.com/watch?v=3M5CFPoKW2g",
-   "published": "2026-12-24",
-   "age_days": 7.6,
-   "minutes": 19.6,
-   "views": 150109,
-   "views_per_day": 19881,
-   "views_last_24h": 26070,
-   "outlier_x_subs": 191.22,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 119286,
-   "rising_score": 156420
-  },
-  {
-   "id": "JT1p6TGGCVE",
-   "title": "क्यों बर्बाद हुआ Goa Tourism? | Dark Reality of Goa Tourism | Case Study",
-   "channel": "Ani Explainer Hindi",
-   "subs": 20100,
-   "url": "https://www.youtube.com/watch?v=JT1p6TGGCVE",
-   "published": "2026-12-24",
-   "age_days": 7.9,
-   "minutes": 18.9,
-   "views": 1126887,
-   "views_per_day": 142203,
-   "views_last_24h": 26053,
-   "outlier_x_subs": 56.06,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 853218,
-   "rising_score": 156318
-  },
-  {
-   "id": "6TiQOy-dupE",
-   "title": "धान की पराली से प्लेट बनाओ!  | मशीन की असली कीमत, खर्च और मुनाफा | Paper Plate Business",
-   "channel": "AgroMoney Mindset",
-   "subs": 38400,
-   "url": "https://www.youtube.com/watch?v=6TiQOy-dupE",
-   "published": "2026-12-24",
-   "age_days": 7.8,
-   "minutes": 12.3,
-   "views": 697925,
-   "views_per_day": 89102,
-   "views_last_24h": 26580,
-   "outlier_x_subs": 18.18,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 494070,
-   "rising_score": 147386
-  },
-  {
-   "id": "voIkEghb36c",
-   "title": "सिर्फ ₹7 रुपये लगाओ 😱 रोज ₹1500 कमाओ | आलू बेचने का जबरदस्त Business Idea | Potato Business 2027",
-   "channel": "Deepu business idea 2.0",
-   "subs": 1060,
-   "url": "https://www.youtube.com/watch?v=voIkEghb36c",
-   "published": "2026-12-27",
-   "age_days": 4.8,
-   "minutes": 12.8,
-   "views": 113934,
-   "views_per_day": 23588,
-   "views_last_24h": 19902,
-   "outlier_x_subs": 107.48,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 141528,
-   "rising_score": 119412
-  },
-  {
-   "id": "ivYkg5kX7qg",
-   "title": "🚨Chor Bazaar SECRET Market Network |  Economics of Chor Bazaar | Business Case Study | VR Facts",
-   "channel": "V R Facts In Telugu",
-   "subs": 1820000,
-   "url": "https://www.youtube.com/watch?v=ivYkg5kX7qg",
-   "published": "2026-12-29",
-   "age_days": 2.7,
-   "minutes": 16.9,
-   "views": 752502,
-   "views_per_day": 282769,
-   "views_last_24h": 99301,
-   "outlier_x_subs": 0.41,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 311752,
-   "rising_score": 109479
-  },
-  {
-   "id": "mL-V_CiHFYM",
-   "title": "Bank ने Scam समझ लिया😯10 दिन लगातार हर रोज आए 1 Crore? | Wali Rahmani Podcast Hindi, Ajay Ajmera",
-   "channel": "Ajmera Fashion - Synthetic Saree Manufacturer",
-   "subs": 959000,
-   "url": "https://www.youtube.com/watch?v=mL-V_CiHFYM",
-   "published": "2026-12-29",
-   "age_days": 2.8,
-   "minutes": 120.5,
-   "views": 177286,
-   "views_per_day": 62883,
-   "views_last_24h": 98454,
-   "outlier_x_subs": 0.18,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: owner kitna kamata hai"
-   ],
-   "viral_score": 65712,
-   "rising_score": 102884
-  },
-  {
-   "id": "M330iFcwXCo",
-   "title": "दूध ₹55 में बेचें या पनीर ₹400 में? | Paneer Business का असली हिसाब",
-   "channel": "Ram Explains Business",
-   "subs": 1870,
-   "url": "https://www.youtube.com/watch?v=M330iFcwXCo",
-   "published": "2026-12-26",
-   "age_days": 5.7,
-   "minutes": 12.3,
-   "views": 160782,
-   "views_per_day": 27967,
-   "views_last_24h": 14203,
-   "outlier_x_subs": 85.98,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: kitna profit hota hai business"
-   ],
-   "viral_score": 167802,
-   "rising_score": 85218
-  },
-  {
-   "id": "DPxj9I9dDh8",
-   "title": "जितने डॉलर उधार लिए, वो कहाँ गए? अब आगे क्या? India external debt, India dollar debt, foreign debt",
-   "channel": "Vijay Sardana INSIGHTS",
-   "subs": 763000,
-   "url": "https://www.youtube.com/watch?v=DPxj9I9dDh8",
-   "published": "2026-12-30",
-   "age_days": 2.0,
-   "minutes": 15.9,
-   "views": 467442,
-   "views_per_day": 228163,
-   "views_last_24h": 73327,
-   "outlier_x_subs": 0.61,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 262957,
-   "rising_score": 84509
-  },
-  {
-   "id": "GLMNig969FM",
-   "title": "आख़िर Goa को बर्बाद कौन कर रहा है ? | The Dark Reality Of Goa Tourism | Business Case Study",
-   "channel": "Wealth Doc",
-   "subs": 132,
-   "url": "https://www.youtube.com/watch?v=GLMNig969FM",
-   "published": "2026-12-28",
-   "age_days": 3.6,
-   "minutes": 21.1,
-   "views": 83035,
-   "views_per_day": 23379,
-   "views_last_24h": 13225,
-   "outlier_x_subs": 629.05,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 140274,
-   "rising_score": 79350
-  },
-  {
-   "id": "FUjmhXKVpMI",
-   "title": "Why India's Billionaires Are Buying British Cricket Teams",
-   "channel": "Vick Explains",
-   "subs": 785,
-   "url": "https://www.youtube.com/watch?v=FUjmhXKVpMI",
-   "published": "2026-12-22",
-   "age_days": 9.6,
-   "minutes": 19.6,
-   "views": 291762,
-   "views_per_day": 30308,
-   "views_last_24h": 12449,
-   "outlier_x_subs": 371.67,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 181848,
-   "rising_score": 74694
-  },
-  {
-   "id": "s2nXJ9pmb64",
-   "title": "The Trillion-Dollar Secret Behind Anant Ambani's Vantara | What's Really Going On?",
-   "channel": "Money Mechanism ",
-   "subs": 19400,
-   "url": "https://www.youtube.com/watch?v=s2nXJ9pmb64",
-   "published": "2026-12-22",
-   "age_days": 9.7,
-   "minutes": 13.3,
-   "views": 385398,
-   "views_per_day": 39812,
-   "views_last_24h": 12428,
-   "outlier_x_subs": 19.87,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 237578,
-   "rising_score": 74164
-  },
-  {
-   "id": "wfgXu501LCU",
-   "title": "The Harsh Truth Behind Make in India",
-   "channel": "Standard Meridian",
-   "subs": 2140,
-   "url": "https://www.youtube.com/watch?v=wfgXu501LCU",
-   "published": "2026-12-29",
-   "age_days": 3.0,
-   "minutes": 15.2,
-   "views": 58772,
-   "views_per_day": 19821,
-   "views_last_24h": 11922,
-   "outlier_x_subs": 27.46,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: how does business make money india"
-   ],
-   "viral_score": 118926,
-   "rising_score": 71532
-  },
-  {
-   "id": "a8pu04ZkMIo",
-   "title": "A ₹2 Crore Khakhra Business at 19? Ashneer Grover Has Questions",
-   "channel": "Mesa School of Business",
-   "subs": 42900,
-   "url": "https://www.youtube.com/watch?v=a8pu04ZkMIo",
-   "published": "2026-12-24",
-   "age_days": 8.0,
-   "minutes": 13.5,
-   "views": 579132,
-   "views_per_day": 71955,
-   "views_last_24h": 14601,
-   "outlier_x_subs": 13.5,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: how does business make money india"
-   ],
-   "viral_score": 314803,
-   "rising_score": 63879
-  },
-  {
-   "id": "S7YdT-MFwV0",
-   "title": "Free Entry, Free AC… ಆದ್ರೂ Mall ಗಳು ಕೋಟಿ ಕೋಟಿ ಹೇಗೆ ಗಳಿಸ್ತಾವೆ?",
-   "channel": "Angel investments",
-   "subs": 575000,
-   "url": "https://www.youtube.com/watch?v=S7YdT-MFwV0",
-   "published": "2026-12-23",
-   "age_days": 8.8,
-   "minutes": 21.1,
-   "views": 727645,
-   "views_per_day": 82924,
-   "views_last_24h": 43513,
-   "outlier_x_subs": 1.27,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: how does business make money india"
-   ],
-   "viral_score": 109252,
-   "rising_score": 57328
-  },
-  {
-   "id": "GVxE7Uno8WA",
-   "title": "Volkswagen का Double Game! 😱 Virtus vs Slavia | BUSINESS CASE STUDY",
-   "channel": "Charchit Pathak Finance",
-   "subs": 7630,
-   "url": "https://www.youtube.com/watch?v=GVxE7Uno8WA",
-   "published": "2026-12-26",
-   "age_days": 5.8,
-   "minutes": 17.2,
-   "views": 168955,
-   "views_per_day": 29136,
-   "views_last_24h": 8725,
-   "outlier_x_subs": 22.14,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 174816,
-   "rising_score": 52350
-  },
-  {
-   "id": "N79m7V_cC_c",
-   "title": "Why Did Anant Ambani REALLY Build Vantara? | Vantara Decoded",
-   "channel": "Empire Decoded",
-   "subs": 3880,
-   "url": "https://www.youtube.com/watch?v=N79m7V_cC_c",
-   "published": "2026-12-30",
-   "age_days": 1.8,
-   "minutes": 31.2,
-   "views": 19220,
-   "views_per_day": 10512,
-   "views_last_24h": 22005,
-   "outlier_x_subs": 4.95,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: business case study hindi"
-   ],
-   "viral_score": 23520,
-   "rising_score": 49236
-  },
-  {
-   "id": "EOikDa1Yuho",
-   "title": "Peyush Bansal On Startup, IPO, Business, Money & India | Lenskart | FO604 Raj Shamani",
-   "channel": "Raj Shamani",
-   "subs": 23900000,
-   "url": "https://www.youtube.com/watch?v=EOikDa1Yuho",
-   "published": "2026-12-22",
-   "age_days": 9.7,
-   "minutes": 249.0,
-   "views": 2567276,
-   "views_per_day": 265722,
-   "views_last_24h": 46023,
-   "outlier_x_subs": 0.11,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: how does business make money india"
-   ],
-   "viral_score": 273029,
-   "rising_score": 47288
-  },
-  {
-   "id": "u3MKxaZ_jXE",
-   "title": "Same Car, Two Logos, Different Prices | Baleno vs Glanza | Toyota's Business Strategy",
-   "channel": "Vyuham | వ్యూహం",
-   "subs": 3510,
-   "url": "https://www.youtube.com/watch?v=u3MKxaZ_jXE",
-   "published": "2026-12-23",
-   "age_days": 9.2,
-   "minutes": 10.3,
-   "views": 129157,
-   "views_per_day": 14109,
-   "views_last_24h": 7318,
-   "outlier_x_subs": 36.8,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: how does business make money india"
-   ],
-   "viral_score": 84654,
-   "rising_score": 43908
-  }
- ],
- "fresh": [
-  {
-   "id": "h4gO_Jzrjc0",
-   "title": "2027 Can make India poor ? | Trade deals explained in Hindi| Abhi and Niyu",
-   "channel": "Abhi and Niyu",
-   "subs": 6640000,
-   "url": "https://www.youtube.com/watch?v=h4gO_Jzrjc0",
-   "published": "2026-12-30",
-   "age_days": 1.7,
-   "minutes": 22.2,
-   "views": 642968,
-   "views_per_day": 374834,
-   "views_last_24h": 247198,
-   "outlier_x_subs": 0.1,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 384204,
-   "rising_score": 253377
-  },
-  {
-   "id": "DPxj9I9dDh8",
-   "title": "जितने डॉलर उधार लिए, वो कहाँ गए? अब आगे क्या? India external debt, India dollar debt, foreign debt",
-   "channel": "Vijay Sardana INSIGHTS",
-   "subs": 763000,
-   "url": "https://www.youtube.com/watch?v=DPxj9I9dDh8",
-   "published": "2026-12-30",
-   "age_days": 2.0,
-   "minutes": 15.9,
-   "views": 467442,
-   "views_per_day": 228163,
-   "views_last_24h": 73327,
-   "outlier_x_subs": 0.61,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 262957,
-   "rising_score": 84509
+   "viral_score": 287252,
+   "rising_score": 252155
   },
   {
    "id": "uTgmRoWRjvs",
@@ -1260,58 +773,462 @@
    "subs": 301000,
    "url": "https://www.youtube.com/watch?v=uTgmRoWRjvs",
    "published": "2026-12-30",
-   "age_days": 1.7,
+   "age_days": 2.1,
    "minutes": 11.5,
-   "views": 281298,
-   "views_per_day": 163130,
-   "views_last_24h": 259408,
-   "outlier_x_subs": 0.93,
+   "views": 317359,
+   "views_per_day": 150374,
+   "views_last_24h": 195695,
+   "outlier_x_subs": 1.05,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 201057,
-   "rising_score": 319720
-  },
-  {
-   "id": "dIBjubbMk28",
-   "title": "পাল্টা একশনে ভারত? India Imposes New Tariffs on Bangladesh Jute Exports | ₹10,000 Cr Industry crisis",
-   "channel": "Indian Defence News Bangla",
-   "subs": 288000,
-   "url": "https://www.youtube.com/watch?v=dIBjubbMk28",
-   "published": "2026-12-30",
-   "age_days": 1.8,
-   "minutes": 15.6,
-   "views": 167639,
-   "views_per_day": 95042,
-   "views_last_24h": 14046,
-   "outlier_x_subs": 0.58,
-   "x_channel_normal": null,
-   "found_by": [
-    "search: economics of business india"
-   ],
-   "viral_score": 108823,
-   "rising_score": 16082
+   "viral_score": 189847,
+   "rising_score": 247064
   },
   {
    "id": "N79m7V_cC_c",
    "title": "Why Did Anant Ambani REALLY Build Vantara? | Vantara Decoded",
    "channel": "Empire Decoded",
-   "subs": 3880,
+   "subs": 4010,
    "url": "https://www.youtube.com/watch?v=N79m7V_cC_c",
    "published": "2026-12-30",
-   "age_days": 1.8,
+   "age_days": 2.2,
    "minutes": 31.2,
-   "views": 19220,
-   "views_per_day": 10512,
-   "views_last_24h": 22005,
-   "outlier_x_subs": 4.95,
+   "views": 55666,
+   "views_per_day": 25137,
+   "views_last_24h": 49790,
+   "outlier_x_subs": 13.88,
    "x_channel_normal": null,
    "found_by": [
     "search: business case study hindi"
    ],
-   "viral_score": 23520,
-   "rising_score": 49236
+   "viral_score": 112362,
+   "rising_score": 222561
+  },
+  {
+   "id": "qeY0mVQUX_0",
+   "title": "How Empty Land Pays ₹1.8 Lakh Every Month | Business Case Study",
+   "channel": "Hidden Fronts",
+   "subs": 609,
+   "url": "https://www.youtube.com/watch?v=qeY0mVQUX_0",
+   "published": "2026-12-27",
+   "age_days": 5.4,
+   "minutes": 15.6,
+   "views": 546006,
+   "views_per_day": 102009,
+   "views_last_24h": 35427,
+   "outlier_x_subs": 896.56,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi",
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 612054,
+   "rising_score": 212562
+  },
+  {
+   "id": "h4gO_Jzrjc0",
+   "title": "2027 Can make India poor ? | Trade deals explained in Hindi| Abhi and Niyu",
+   "channel": "Abhi and Niyu",
+   "subs": 6640000,
+   "url": "https://www.youtube.com/watch?v=h4gO_Jzrjc0",
+   "published": "2026-12-30",
+   "age_days": 2.1,
+   "minutes": 22.2,
+   "views": 694198,
+   "views_per_day": 330348,
+   "views_last_24h": 186106,
+   "outlier_x_subs": 0.1,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 338606,
+   "rising_score": 190758
+  },
+  {
+   "id": "6TiQOy-dupE",
+   "title": "धान की पराली से प्लेट बनाओ!  | मशीन की असली कीमत, खर्च और मुनाफा | Paper Plate Business",
+   "channel": "AgroMoney Mindset",
+   "subs": 38500,
+   "url": "https://www.youtube.com/watch?v=6TiQOy-dupE",
+   "published": "2026-12-24",
+   "age_days": 8.2,
+   "minutes": 12.3,
+   "views": 710837,
+   "views_per_day": 86487,
+   "views_last_24h": 31053,
+   "outlier_x_subs": 18.46,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 485624,
+   "rising_score": 174362
+  },
+  {
+   "id": "3M5CFPoKW2g",
+   "title": "How JioHotstar Changed the Economics of Indian Streaming Forever",
+   "channel": "Vick Explains",
+   "subs": 826,
+   "url": "https://www.youtube.com/watch?v=3M5CFPoKW2g",
+   "published": "2026-12-24",
+   "age_days": 7.9,
+   "minutes": 19.6,
+   "views": 159266,
+   "views_per_day": 20067,
+   "views_last_24h": 27608,
+   "outlier_x_subs": 192.82,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 120402,
+   "rising_score": 165648
+  },
+  {
+   "id": "JT1p6TGGCVE",
+   "title": "क्यों बर्बाद हुआ Goa Tourism? | Dark Reality of Goa Tourism | Case Study",
+   "channel": "Ani Explainer Hindi",
+   "subs": 20100,
+   "url": "https://www.youtube.com/watch?v=JT1p6TGGCVE",
+   "published": "2026-12-24",
+   "age_days": 8.3,
+   "minutes": 18.9,
+   "views": 1134997,
+   "views_per_day": 136573,
+   "views_last_24h": 22804,
+   "outlier_x_subs": 56.47,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 819438,
+   "rising_score": 136824
+  },
+  {
+   "id": "bW8pyKVDvJA",
+   "title": "फ़्री अनाज बाँटकर राशन डीलर पैसा कैसे कमाता है? | Ration Dealer Commission & Income",
+   "channel": "Ram Explains Business",
+   "subs": 1890,
+   "url": "https://www.youtube.com/watch?v=bW8pyKVDvJA",
+   "published": "2026-12-23",
+   "age_days": 9.2,
+   "minutes": 14.6,
+   "views": 268521,
+   "views_per_day": 29240,
+   "views_last_24h": 22471,
+   "outlier_x_subs": 142.07,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business kaise kamata hai"
+   ],
+   "viral_score": 175440,
+   "rising_score": 134826
+  },
+  {
+   "id": "voIkEghb36c",
+   "title": "सिर्फ ₹7 रुपये लगाओ 😱 रोज ₹1500 कमाओ | आलू बेचने का जबरदस्त Business Idea | Potato Business 2027",
+   "channel": "Deepu business idea 2.0",
+   "subs": 1130,
+   "url": "https://www.youtube.com/watch?v=voIkEghb36c",
+   "published": "2026-12-27",
+   "age_days": 5.2,
+   "minutes": 12.8,
+   "views": 122973,
+   "views_per_day": 23575,
+   "views_last_24h": 19347,
+   "outlier_x_subs": 108.83,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 141450,
+   "rising_score": 116082
+  },
+  {
+   "id": "mL-V_CiHFYM",
+   "title": "Bank ने Scam समझ लिया😯10 दिन लगातार हर रोज आए 1 Crore? | Wali Rahmani Podcast Hindi, Ajay Ajmera",
+   "channel": "Ajmera Fashion - Synthetic Saree Manufacturer",
+   "subs": 960000,
+   "url": "https://www.youtube.com/watch?v=mL-V_CiHFYM",
+   "published": "2026-12-29",
+   "age_days": 3.2,
+   "minutes": 120.5,
+   "views": 215900,
+   "views_per_day": 67355,
+   "views_last_24h": 98004,
+   "outlier_x_subs": 0.22,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: owner kitna kamata hai"
+   ],
+   "viral_score": 71059,
+   "rising_score": 103394
+  },
+  {
+   "id": "M330iFcwXCo",
+   "title": "दूध ₹55 में बेचें या पनीर ₹400 में? | Paneer Business का असली हिसाब",
+   "channel": "Ram Explains Business",
+   "subs": 1890,
+   "url": "https://www.youtube.com/watch?v=M330iFcwXCo",
+   "published": "2026-12-26",
+   "age_days": 6.1,
+   "minutes": 12.3,
+   "views": 168456,
+   "views_per_day": 27458,
+   "views_last_24h": 15409,
+   "outlier_x_subs": 89.13,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 164748,
+   "rising_score": 92454
+  },
+  {
+   "id": "ivYkg5kX7qg",
+   "title": "🚨Chor Bazaar SECRET Market Network |  Economics of Chor Bazaar | Business Case Study | VR Facts",
+   "channel": "V R Facts In Telugu",
+   "subs": 1820000,
+   "url": "https://www.youtube.com/watch?v=ivYkg5kX7qg",
+   "published": "2026-12-29",
+   "age_days": 3.0,
+   "minutes": 16.9,
+   "views": 777899,
+   "views_per_day": 255278,
+   "views_last_24h": 82168,
+   "outlier_x_subs": 0.43,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 282720,
+   "rising_score": 91001
+  },
+  {
+   "id": "DPxj9I9dDh8",
+   "title": "जितने डॉलर उधार लिए, वो कहाँ गए? अब आगे क्या? India external debt, India dollar debt, foreign debt",
+   "channel": "Vijay Sardana INSIGHTS",
+   "subs": 764000,
+   "url": "https://www.youtube.com/watch?v=DPxj9I9dDh8",
+   "published": "2026-12-30",
+   "age_days": 2.4,
+   "minutes": 15.9,
+   "views": 488532,
+   "views_per_day": 200646,
+   "views_last_24h": 66150,
+   "outlier_x_subs": 0.64,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 232749,
+   "rising_score": 76734
+  },
+  {
+   "id": "S7YdT-MFwV0",
+   "title": "Free Entry, Free AC… ಆದ್ರೂ Mall ಗಳು ಕೋಟಿ ಕೋಟಿ ಹೇಗೆ ಗಳಿಸ್ತಾವೆ?",
+   "channel": "Angel investments",
+   "subs": 575000,
+   "url": "https://www.youtube.com/watch?v=S7YdT-MFwV0",
+   "published": "2026-12-23",
+   "age_days": 9.2,
+   "minutes": 21.1,
+   "views": 754558,
+   "views_per_day": 82367,
+   "views_last_24h": 54469,
+   "outlier_x_subs": 1.31,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: how does business make money india"
+   ],
+   "viral_score": 109342,
+   "rising_score": 72307
+  },
+  {
+   "id": "a8pu04ZkMIo",
+   "title": "A ₹2 Crore Khakhra Business at 19? Ashneer Grover Has Questions",
+   "channel": "Mesa School of Business",
+   "subs": 43000,
+   "url": "https://www.youtube.com/watch?v=a8pu04ZkMIo",
+   "published": "2026-12-24",
+   "age_days": 8.4,
+   "minutes": 13.5,
+   "views": 585811,
+   "views_per_day": 69453,
+   "views_last_24h": 14784,
+   "outlier_x_subs": 13.62,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: how does business make money india"
+   ],
+   "viral_score": 305940,
+   "rising_score": 65123
+  },
+  {
+   "id": "GLMNig969FM",
+   "title": "आख़िर Goa को बर्बाद कौन कर रहा है ? | The Dark Reality Of Goa Tourism | Business Case Study",
+   "channel": "Wealth Doc",
+   "subs": 138,
+   "url": "https://www.youtube.com/watch?v=GLMNig969FM",
+   "published": "2026-12-28",
+   "age_days": 3.9,
+   "minutes": 21.1,
+   "views": 86545,
+   "views_per_day": 21978,
+   "views_last_24h": 10362,
+   "outlier_x_subs": 627.14,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 131868,
+   "rising_score": 62172
+  },
+  {
+   "id": "wfgXu501LCU",
+   "title": "The Harsh Truth Behind Make in India",
+   "channel": "Standard Meridian",
+   "subs": 2150,
+   "url": "https://www.youtube.com/watch?v=wfgXu501LCU",
+   "published": "2026-12-29",
+   "age_days": 3.4,
+   "minutes": 15.2,
+   "views": 60996,
+   "views_per_day": 18201,
+   "views_last_24h": 9557,
+   "outlier_x_subs": 28.37,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: how does business make money india"
+   ],
+   "viral_score": 109206,
+   "rising_score": 57342
+  },
+  {
+   "id": "GVxE7Uno8WA",
+   "title": "Volkswagen का Double Game! 😱 Virtus vs Slavia | BUSINESS CASE STUDY",
+   "channel": "Charchit Pathak Finance",
+   "subs": 7690,
+   "url": "https://www.youtube.com/watch?v=GVxE7Uno8WA",
+   "published": "2026-12-26",
+   "age_days": 6.2,
+   "minutes": 17.2,
+   "views": 171470,
+   "views_per_day": 27724,
+   "views_last_24h": 8463,
+   "outlier_x_subs": 22.3,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business case study hindi"
+   ],
+   "viral_score": 166344,
+   "rising_score": 50778
+  },
+  {
+   "id": "Y7TcWMBgQr4",
+   "title": "बिल्डर 1 बिल्डिंग बनाकर कितने करोड़ कमाता है? | Real Estate Business Explained | BizHunt",
+   "channel": "BizHunt",
+   "subs": 151,
+   "url": "https://www.youtube.com/watch?v=Y7TcWMBgQr4",
+   "published": "2026-12-23",
+   "age_days": 9.6,
+   "minutes": 7.0,
+   "views": 38389,
+   "views_per_day": 3998,
+   "views_last_24h": 8385,
+   "outlier_x_subs": 254.23,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: business kaise kamata hai"
+   ],
+   "viral_score": 23988,
+   "rising_score": 50310
+  },
+  {
+   "id": "NKFpb-sSI-Q",
+   "title": "99% of Rich People Do This: Money-Making Habits & Opportunities | CA Neeraj Arora",
+   "channel": "Prakhar Gupta",
+   "subs": 2950000,
+   "url": "https://www.youtube.com/watch?v=NKFpb-sSI-Q",
+   "published": "2026-12-25",
+   "age_days": 7.1,
+   "minutes": 101.7,
+   "views": 711821,
+   "views_per_day": 100830,
+   "views_last_24h": 46682,
+   "outlier_x_subs": 0.24,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: how does business make money india",
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 106879,
+   "rising_score": 49482
+  },
+  {
+   "id": "cmDGsR0TkSE",
+   "title": "2027 का आर्थिक तूफान! 2027 की तैयारी जरूरी! #vijaysardana #year2027 #2027 #economics #trader #india",
+   "channel": "Vijay Sardana INSIGHTS",
+   "subs": 764000,
+   "url": "https://www.youtube.com/watch?v=cmDGsR0TkSE",
+   "published": "2026-12-27",
+   "age_days": 5.0,
+   "minutes": 36.9,
+   "views": 484921,
+   "views_per_day": 96500,
+   "views_last_24h": 39825,
+   "outlier_x_subs": 0.63,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: economics of business india"
+   ],
+   "viral_score": 111698,
+   "rising_score": 46097
+  },
+  {
+   "id": "nzZpubTCXZQ",
+   "title": "How Much Money Did We Make in 2026? My Last Income Reveal",
+   "channel": "warikoo",
+   "subs": 7210000,
+   "url": "https://www.youtube.com/watch?v=nzZpubTCXZQ",
+   "published": "2026-12-26",
+   "age_days": 6.1,
+   "minutes": 35.1,
+   "views": 798369,
+   "views_per_day": 130848,
+   "views_last_24h": 44854,
+   "outlier_x_subs": 0.11,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: how does business make money india"
+   ],
+   "viral_score": 134446,
+   "rising_score": 46087
+  }
+ ],
+ "fresh": [
+  {
+   "id": "xqFVTDWK0Mg",
+   "title": "🥔 एक बोरी आलू से आलू पाउडर बनाकर महीने का ₹6 लाख कमाओ? 🤑 | Potato Powder Business Idea",
+   "channel": "Babu bhaiya growth ",
+   "subs": 999,
+   "url": "https://www.youtube.com/watch?v=xqFVTDWK0Mg",
+   "published": "2026-12-31",
+   "age_days": 1.1,
+   "minutes": 16.1,
+   "views": 54579,
+   "views_per_day": 48139,
+   "views_last_24h": 48139,
+   "outlier_x_subs": 54.63,
+   "x_channel_normal": null,
+   "found_by": [
+    "search: kitna profit hota hai business"
+   ],
+   "viral_score": 288834,
+   "rising_score": 288834
   },
   {
    "id": "Qu80yfXG0vg",
@@ -1320,18 +1237,18 @@
    "subs": 3110,
    "url": "https://www.youtube.com/watch?v=Qu80yfXG0vg",
    "published": "2026-12-31",
-   "age_days": 0.9,
+   "age_days": 1.2,
    "minutes": 22.0,
-   "views": 152,
-   "views_per_day": 176,
-   "views_last_24h": 227,
-   "outlier_x_subs": 0.05,
+   "views": 216,
+   "views_per_day": 173,
+   "views_last_24h": 203,
+   "outlier_x_subs": 0.07,
    "x_channel_normal": null,
    "found_by": [
     "search: owner kitna kamata hai"
    ],
-   "viral_score": 178,
-   "rising_score": 229
+   "viral_score": 176,
+   "rising_score": 206
   }
  ]
 }
